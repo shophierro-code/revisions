@@ -9,8 +9,8 @@ for s in idx['sessions']:
     for b in d['blocks']:
         for st in b['steps']:
             steps[st['id']] = st
-import os
 SHOOT = set(filter(None, os.environ.get('SHOOT', '').split(',')))
+FR = os.environ.get('FR') == '1'   # FR=1: also open the French help on every answered screen
 SAMPLE = ("The writer uses the verb hurled which suggests that the wind is very violent and aggressive, "
           "as if it is attacking the little station. This makes the reader feel that Mina and the people on the "
           "train are in real danger, and it creates tension.")
@@ -32,8 +32,8 @@ def run(vw, vh, n_sessions, shot_dir=None, label='', wrong_every=4):
         page.wait_for_timeout(300)
         shot_n = [0]
         def check(tag, shoot=False):
-            sc = page.evaluate("()=>{const b=document.querySelector('.fit');const i=b&&b.firstElementChild;return {scroll:b?b.classList.contains('scroll'):null,k:i?parseFloat(getComputedStyle(i).getPropertyValue('--k')):1}}")
-            if sc['scroll']: out['scroll'].append(tag)
+            sc = page.evaluate("()=>{const b=document.querySelector('.fit');const i=b&&b.firstElementChild;return {scroll:b?b.classList.contains('scroll'):null,over:b?b.scrollHeight-b.clientHeight:0,k:i?parseFloat(getComputedStyle(i).getPropertyValue('--k')):1}}")
+            if sc['scroll']: out['scroll'].append(f"{tag}:+{sc['over']}px")
             out['minK'] = min(out['minK'], sc['k'] or 1)
             if shot_dir and shoot:
                 shot_n[0] += 1
@@ -54,7 +54,22 @@ def run(vw, vh, n_sessions, shot_dir=None, label='', wrong_every=4):
                 stid = fi.get_attribute('data-step'); typ = fi.get_attribute('data-type')
                 first_time = typ not in shot_seen
                 check(f's{sn+1}_{stid}', shoot=(first_time and sn == 0) or stid in SHOOT)
+                if typ == 'read':
+                    # open the word list, reveal one word, close it, then tap a word of the text (known or unknown)
+                    if page.query_selector('[data-a="gloss"]'):
+                        page.click('[data-a="gloss"]'); page.wait_for_timeout(60)
+                        page.click('.sh [data-a="gl"][data-v="0"]'); page.wait_for_timeout(60)
+                        if shot_dir and sn == 0: page.screenshot(path=f'{shot_dir}/{label}89_gloss_sheet.png')
+                        page.click('.sh .btn[data-a="closeSheet"]'); page.wait_for_timeout(60)
+                    ws = page.query_selector_all('.extract .w')
+                    for w in ws[5:]:
+                        if len(w.inner_text()) >= 6: w.click(); break
+                    page.wait_for_timeout(60)
+                    check(f's{sn+1}_{stid}_words', shoot=(sn == 0) or stid in SHOOT)
                 if page.query_selector('.bar [data-a="next"]'):
+                    fb = page.query_selector('.frb') if FR else None
+                    if fb:
+                        fb.click(); page.wait_for_timeout(40); check(f's{sn+1}_{stid}_FR', shoot=stid in SHOOT)
                     page.click('.bar [data-a="next"]'); continue
                 st = steps.get(stid, {})
                 if typ in ('mcq', 'tf'):
@@ -112,8 +127,29 @@ def run(vw, vh, n_sessions, shot_dir=None, label='', wrong_every=4):
             page.click('.bar [data-a="go"][data-v="home"]')
             page.wait_for_timeout(200)
             check(f'home_after_s{sn+1}', shoot=(sn == 0))
-        for v in ('path', 'cards'):
+        for v in ('path', 'cards', 'lex'):
             page.click(f'.nav [data-v="{v}"]'); page.wait_for_timeout(150); check(v, True)
+        # lexicon: both lists, a word sheet, a search, then the review of hard words
+        out['lex'] = page.evaluate("()=>{const s=JSON.parse(localStorage.getItem('setlist.v1'));const l=Object.values(s.lex||{});return {words:l.length,hard:l.filter(e=>e.st==='hard').length,pending:l.filter(e=>e.st==='pending').length,withX:l.filter(e=>e.x).length}}")
+        for f in ('all', 'hard'):
+            if page.query_selector(f'[data-a="lexF"][data-v="{f}"]'):
+                page.click(f'[data-a="lexF"][data-v="{f}"]'); page.wait_for_timeout(80); check(f'lex_{f}', True)
+        if page.query_selector('.lxr'):
+            page.click('.lxr'); page.wait_for_timeout(120)
+            if shot_dir: page.screenshot(path=f'{shot_dir}/{label}90_lex_sheet.png')
+            page.click('.sh [data-a="closeSheet"]'); page.wait_for_timeout(60)
+        if page.query_selector('#lxq'):
+            page.fill('#lxq', 'stu'); page.wait_for_timeout(120); check('lex_search', True); page.fill('#lxq', ''); page.wait_for_timeout(60)
+        if page.query_selector('[data-a="lexReview"]'):
+            page.click('[data-a="lexReview"]'); page.wait_for_timeout(120)
+            for _ in range(40):
+                fi = page.query_selector('.fitin')
+                if not fi or page.query_selector('.nav'): break
+                check('lexrev_' + (fi.get_attribute('data-type') or ''), shoot=False)
+                if page.query_selector('.bar [data-a="next"]'): page.click('.bar [data-a="next"]')
+                elif page.query_selector('.opt[data-a="rpick"]'): page.click('.opt[data-a="rpick"]')
+                page.wait_for_timeout(40)
+            out['lex_after_review_view'] = page.evaluate("()=>document.querySelector('.nav button.on')?.dataset.v")
         br.close()
     return out
 

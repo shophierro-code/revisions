@@ -17,9 +17,13 @@ never from the code.
 - `content/sessions/sNN.json` — one file per session: **2 blocks of about 25 min**. The app
   appends a 10-minute spaced-repetition "encore" automatically (block `cards` + Arabic deck).
 - `content/arabic.json` — Arabic vocabulary deck, 4 new words per session.
+- `content/lexicon.json` — `{v, words: {key: {en, fr, x, e?}}}`: explanations for words of the texts
+  that are neither flashcards nor glossary words. When the student taps such a word, the app shows
+  it from here; if it is missing, the word waits in her lexicon until you add it (see below).
 - `tools/validate.py <repo>` — structural checks (run before every push).
-- `tools/e2e.py W H N` — headless end-to-end run of N sessions (needs `python3 -m http.server 8765`
-  in the repo root and Chrome at `/usr/bin/google-chrome`).
+- `tools/e2e.py W H N` — headless end-to-end run of N sessions, lexicon included (needs
+  `python3 -m http.server 8765` in the repo root and Chrome at `/usr/bin/google-chrome`). `FR=1` also opens
+  the French help on every answered screen. The `scroll` list must stay empty.
 - `tools/decode_bilan.py` — decodes the data code of an e-mail report.
 
 ## Session file
@@ -30,11 +34,20 @@ never from the code.
 
 BLOCK: `id` (`<subj>-NN`, e.g. `bio-02`), `subject` (english | biology | chemistry | physics |
 maths | business | psychology), `title` (EN), `titleFr`, `minutes` (25), `goalsFr` (3 short goals),
-optional `text` `{title, body, gloss: [[word, fr], …]}` (paragraphs separated by `\n`), `steps`, `cards`.
+optional `text` `{title, body, gloss: [GLOSS, …]}` (paragraphs separated by `\n`), `steps`, `cards`.
 
-`cards`: 6–7 flashcards `{id: "<blockId>:kN", f: English term, b: short French meaning}`.
+`cards`: 6–7 flashcards `{id: "<blockId>:kN", f: English term, b: short French meaning,
+x: French explanation (1–2 sentences: meaning, nuance, usage, false friend if any), e: English example
+(ideally the sentence from the lesson or text)}`. Every card goes into the student's lexicon.
+
+GLOSS (8–10 per text, the words most likely to block her): `{w: word as written in the text, fr: short
+French meaning, x: French explanation}`, or `{w, fr, k: "<card id>"}` when a flashcard already explains
+the word (no duplicate entry). The example sentence is taken from the text automatically.
 
 ## Step types (every step has a unique `id`)
+
+All question types (`mcq`, `tf`, `input`, `match`, `order`) accept `lex: [ids]`: lexicon entries (card ids or
+`w:<gloss word in lower case>`) marked « À revoir » when she answers wrong. Put it on every vocabulary question.
 
 | type | fields |
 |---|---|
@@ -83,6 +96,16 @@ Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee
 - If the reports show high scores with little FR use, raise the difficulty further; if scores
   drop, add scaffolding (examples, hints), but never simplify the English itself.
 
+### Lexicon (onglet « Lexique »)
+
+- Her lexicon grows by itself: the flashcards and glossary words of every finished track, plus any
+  word she taps in a text. A word becomes « À revoir » when she looks it up, answers a linked question
+  wrong (`lex`) or fails it in a review; it then comes back in the reviews until she knows it.
+- Each entry shows the French meaning, the French explanation `x` and the English example `e`, so every
+  card and glossary word needs a real explanation, written for a 14-year-old French speaker.
+- Words she tapped that the app could not explain arrive in the report (`state.ask`): add each one to
+  `content/lexicon.json` with the meaning that fits its sentence, then bump `v` in `content/index.json`.
+
 ### Format
 
 - One block ≈ 25 min: 3–5 cards, 7–10 auto-marked items, 1 short written task.
@@ -102,4 +125,6 @@ Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee
 
 `{sid, n, started, finished, blocks: {<blockId>: {t: seconds, res: {stepId: {ok, a}}, w: {stepId:
 {text, checks, words}}, flags: [card ids marked "pas compris"], fr: FR-button uses, xp}, "rev-sNN":
-{items: [[cardId, ok]]}}, state: {xp, streak, deck: {cardId: [box, due, n, ok]}, cards, arIdx, done}}`
+{items: [[cardId, ok]]}}, state: {xp, streak, deck: {cardId: [box, due, n, ok]}, cards, arIdx, done,
+lex: {entryId: [status, lookups, errors, dateAdded]}, ask: [[word, sentence, source, subject]], lexViews}}`
+(lexicon status: `n` new, `h` à revoir, `o` acquis, `p` asked, explanation still missing).

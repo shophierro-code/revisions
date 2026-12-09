@@ -15,47 +15,111 @@
       ],
       "steps": [
         {
-          "type": "card", "id": "bio-01-c1", "figure": "airway",
-          "title": "The route to the alveoli", "titleFr": "Le chemin jusqu'aux alvéoles",
+          "type": "card",
+          "id": "bio-01-c1",
+          "figure": "airway",
+          "title": "The route to the alveoli",
+          "titleFr": "Le chemin jusqu'aux alvéoles",
           "en": "Air enters through the nose or mouth and passes down the **trachea**, a tube held open by C-shaped rings of **cartilage**. The trachea divides into two **bronchi**, one leading to each lung. Each bronchus branches repeatedly into ever narrower **bronchioles**, which end in clusters of microscopic air sacs, the **alveoli**: the site of gas exchange.",
           "fr": "L'air entre par le nez ou la bouche et descend dans la **trachée**, un tube maintenu ouvert par des anneaux de **cartilage** en forme de C. La trachée se divise en deux **bronches**, une vers chaque poumon. Chaque bronche se ramifie encore et encore en **bronchioles** de plus en plus fines, qui se terminent par des grappes de minuscules sacs d'air, les **alvéoles** : c'est là qu'ont lieu les échanges gazeux.",
-          "keywords": [["trachea", "trachée"], ["cartilage", "cartilage"], ["bronchi (singular: bronchus)", "bronches"], ["alveoli (singular: alveolus)", "alvéoles"]]
+          "keywords": [
+            [
+              "trachea",
+              "trachée"
+            ],
+            [
+              "cartilage",
+              "cartilage"
+            ],
+            [
+              "bronchi (singular: bronchus)",
+              "bronches"
+            ],
+            [
+              "alveoli (singular: alveolus)",
+              "alvéoles"
+            ]
+          ]
         },
         {
-          "type": "order", "id": "bio-01-o1",
+          "type": "order",
+          "id": "bio-01-o1",
           "q": "Put these structures in the order that inhaled air passes through them.",
           "qFr": "Remets ces structures dans l'ordre où l'air inspiré les traverse.",
-          "items": ["trachea", "bronchus", "bronchiole", "alveolus"],
+          "items": [
+            "trachea",
+            "bronchus",
+            "bronchiole",
+            "alveolus"
+          ],
           "explain": "Trachea → bronchus → bronchiole → alveolus: the airways branch and narrow until they reach the air sacs where gas exchange takes place.",
           "explainFr": "Trachée → bronche → bronchiole → alvéole : les voies respiratoires se ramifient et s'affinent jusqu'aux sacs d'air où ont lieu les échanges gazeux."
         },
         {
-          "type": "card", "id": "bio-01-c2", "figure": "alveolus",
-          "title": "Diffusion down a concentration gradient", "titleFr": "La diffusion selon un gradient de concentration",
+          "type": "card",
+          "id": "bio-01-c2",
+          "figure": "alveolus",
+          "title": "Diffusion down a concentration gradient",
+          "titleFr": "La diffusion selon un gradient de concentration",
           "en": "Gas exchange happens by **diffusion**: the net movement of particles from a region of **higher concentration** to one of **lower concentration**. Blood arriving at the lungs is low in oxygen and rich in carbon dioxide, so oxygen diffuses from the alveolar air **into** the blood, while CO₂ diffuses **out** into the alveoli and is exhaled. Diffusion is **passive**: it needs no energy from respiration.",
           "fr": "Les échanges gazeux se font par **diffusion** : le déplacement global de particules d'une zone de **forte** vers une zone de **plus faible concentration**. Le sang qui arrive aux poumons est pauvre en oxygène et riche en CO₂ : l'oxygène diffuse **vers** le sang, le CO₂ **hors** du sang, puis il est expiré. La diffusion est **passive** : elle ne demande pas d'énergie.",
-          "keywords": [["net movement", "déplacement global"], ["concentration gradient", "gradient de concentration"], ["passive", "passif (sans énergie)"], ["to exhale", "expirer"]]
+          "keywords": [
+            [
+              "net movement",
+              "déplacement global"
+            ],
+            [
+              "concentration gradient",
+              "gradient de concentration"
+            ],
+            [
+              "passive",
+              "passif (sans énergie)"
+            ],
+            [
+              "to exhale",
+              "expirer"
+            ]
+          ]
         },
         {
-          "type": "mcq", "id": "bio-01-q1",
+          "type": "mcq",
+          "id": "bio-01-q1",
           "q": "Which statement correctly describes what happens in the alveoli?",
           "qFr": "Quelle affirmation décrit correctement ce qui se passe dans les alvéoles ?",
-          "options": ["Oxygen diffuses into the blood, where its concentration is lower.", "Oxygen is actively pumped into the blood, using energy from respiration.", "Carbon dioxide diffuses into the blood, where its concentration is lower.", "Oxygen enters the blood only while you are breathing out."],
+          "options": [
+            "Oxygen diffuses into the blood, where its concentration is lower.",
+            "Oxygen is actively pumped into the blood, using energy from respiration.",
+            "Carbon dioxide diffuses into the blood, where its concentration is lower.",
+            "Oxygen enters the blood only while you are breathing out."
+          ],
           "answer": 0,
           "explain": "Diffusion is passive and always runs down a concentration gradient. The blood arriving at the lungs is oxygen-poor, so oxygen moves into it, while carbon dioxide moves the other way, out of the blood.",
-          "explainFr": "La diffusion est passive et se fait toujours selon le gradient de concentration. Le sang qui arrive aux poumons est pauvre en oxygène : l'oxygène y entre, tandis que le dioxyde de carbone fait le chemin inverse, hors du sang."
+          "explainFr": "La diffusion est passive et se fait toujours selon le gradient de concentration. Le sang qui arrive aux poumons est pauvre en oxygène : l'oxygène y entre, tandis que le dioxyde de carbone fait le chemin inverse, hors du sang.",
+          "lex": [
+            "bio-01:k5"
+          ]
         },
         {
-          "type": "input", "id": "bio-01-i1",
+          "type": "input",
+          "id": "bio-01-i1",
           "q": "Emphysema destroys the thin walls between neighbouring alveoli, so many small air sacs merge into fewer, larger ones. Which feature of the lungs does this reduce? (two words)",
           "qFr": "L'emphysème détruit les fines parois entre alvéoles voisines : beaucoup de petits sacs d'air fusionnent en sacs moins nombreux mais plus grands. Quelle caractéristique des poumons cela réduit-il ? (deux mots)",
-          "answers": ["surface area", "the surface area", "surface area for gas exchange", "surface area for diffusion", "alveolar surface area"],
+          "answers": [
+            "surface area",
+            "the surface area",
+            "surface area for gas exchange",
+            "surface area for diffusion",
+            "alveolar surface area"
+          ],
           "explain": "Many small alveoli have a far larger total surface area than a few large ones. With less surface area, less oxygen can diffuse into the blood at once, so people with emphysema become breathless.",
           "explainFr": "Beaucoup de petites alvéoles ont une surface totale bien plus grande que quelques grandes. Avec moins de surface d'échange, moins d'oxygène peut diffuser en même temps vers le sang : les personnes atteintes d'emphysème s'essoufflent."
         },
         {
-          "type": "card", "id": "bio-01-c3",
-          "title": "How the alveoli are adapted", "titleFr": "Comment les alvéoles sont adaptées",
+          "type": "card",
+          "id": "bio-01-c3",
+          "title": "How the alveoli are adapted",
+          "titleFr": "Comment les alvéoles sont adaptées",
           "en": "A classic exam question: how are the alveoli **adapted** for efficient gas exchange? Each feature speeds up diffusion:",
           "fr": "Question d'examen classique : comment les alvéoles sont-elles **adaptées** à des échanges gazeux efficaces ? Chaque caractéristique accélère la diffusion :",
           "points": [
@@ -70,36 +134,86 @@
             "**Riche irrigation sanguine** : les capillaires emportent l'oxygène et maintiennent un **fort gradient de concentration**",
             "**Paroi humide** : les gaz se dissolvent avant de diffuser"
           ],
-          "keywords": [["adapted", "adapté"], ["diffusion distance", "distance de diffusion"], ["capillary network", "réseau de capillaires"], ["steep gradient", "fort gradient"]]
+          "keywords": [
+            [
+              "adapted",
+              "adapté"
+            ],
+            [
+              "diffusion distance",
+              "distance de diffusion"
+            ],
+            [
+              "capillary network",
+              "réseau de capillaires"
+            ],
+            [
+              "steep gradient",
+              "fort gradient"
+            ]
+          ]
         },
         {
-          "type": "mcq", "id": "bio-01-q2",
+          "type": "mcq",
+          "id": "bio-01-q2",
           "q": "In pulmonary fibrosis, scar tissue thickens the alveolar walls. Why does this leave patients short of breath?",
           "qFr": "Dans la fibrose pulmonaire, du tissu cicatriciel épaissit les parois des alvéoles. Pourquoi les patients sont-ils essoufflés ?",
-          "options": ["The diffusion distance increases, so less oxygen enters the blood each second.", "The concentration gradient becomes steeper, which slows diffusion down.", "Oxygen must now be actively transported, which uses up energy.", "The surface area increases, so oxygen spreads too thinly."],
+          "options": [
+            "The diffusion distance increases, so less oxygen enters the blood each second.",
+            "The concentration gradient becomes steeper, which slows diffusion down.",
+            "Oxygen must now be actively transported, which uses up energy.",
+            "The surface area increases, so oxygen spreads too thinly."
+          ],
           "answer": 0,
           "explain": "Thicker walls mean that oxygen has further to travel, so diffusion is slower. A steeper gradient would actually speed diffusion up, and gas exchange remains passive.",
-          "explainFr": "Des parois plus épaisses obligent l'oxygène à parcourir une plus grande distance : la diffusion est plus lente. Un gradient plus fort accélérerait au contraire la diffusion, et les échanges gazeux restent passifs."
+          "explainFr": "Des parois plus épaisses obligent l'oxygène à parcourir une plus grande distance : la diffusion est plus lente. Un gradient plus fort accélérerait au contraire la diffusion, et les échanges gazeux restent passifs.",
+          "lex": [
+            "bio-01:k4"
+          ]
         },
         {
-          "type": "tf", "id": "bio-01-t1",
+          "type": "tf",
+          "id": "bio-01-t1",
           "q": "True or false? If blood stopped flowing through the lung capillaries, oxygen would keep diffusing into it at the same rate.",
           "qFr": "Vrai ou faux ? Si le sang cessait de circuler dans les capillaires des poumons, l'oxygène continuerait d'y diffuser au même rythme.",
           "answer": false,
           "explain": "False. Still blood would soon fill with oxygen, and the concentrations on either side of the wall would even out. With no concentration gradient, net diffusion stops. Constant blood flow is what keeps the gradient steep.",
-          "explainFr": "Faux. Un sang immobile se chargerait vite en oxygène, et les concentrations des deux côtés de la paroi s'égaliseraient. Sans gradient de concentration, la diffusion nette s'arrête. C'est la circulation continue du sang qui maintient un fort gradient."
+          "explainFr": "Faux. Un sang immobile se chargerait vite en oxygène, et les concentrations des deux côtés de la paroi s'égaliseraient. Sans gradient de concentration, la diffusion nette s'arrête. C'est la circulation continue du sang qui maintient un fort gradient.",
+          "lex": [
+            "bio-01:k3"
+          ]
         },
         {
-          "type": "match", "id": "bio-01-m1",
+          "type": "match",
+          "id": "bio-01-m1",
           "q": "Match each feature of the alveoli to the way it speeds up gas exchange.",
           "qFr": "Associe chaque caractéristique des alvéoles à la façon dont elle accélère les échanges gazeux.",
-          "pairs": [["Hundreds of millions of alveoli", "Large surface area"], ["Walls one cell thick", "Short diffusion distance"], ["Dense capillary network", "Steep concentration gradient"], ["Moist lining", "Gases dissolve first"]],
+          "pairs": [
+            [
+              "Hundreds of millions of alveoli",
+              "Large surface area"
+            ],
+            [
+              "Walls one cell thick",
+              "Short diffusion distance"
+            ],
+            [
+              "Dense capillary network",
+              "Steep concentration gradient"
+            ],
+            [
+              "Moist lining",
+              "Gases dissolve first"
+            ]
+          ],
           "explain": "Each adaptation either increases the area available, shortens the distance or keeps the gradient steep, and all three speed up diffusion.",
           "explainFr": "Chaque adaptation augmente la surface disponible, raccourcit la distance ou maintient un fort gradient : les trois accélèrent la diffusion."
         },
         {
-          "type": "card", "id": "bio-01-c4",
-          "title": "Inhaled versus exhaled air", "titleFr": "Air inspiré et air expiré",
+          "type": "card",
+          "id": "bio-01-c4",
+          "title": "Inhaled versus exhaled air",
+          "titleFr": "Air inspiré et air expiré",
           "en": "Comparing the air you breathe in and out reveals gas exchange at work:",
           "fr": "Comparer l'air que tu inspires et celui que tu expires montre les échanges gazeux à l'œuvre :",
           "points": [
@@ -114,28 +228,54 @@
             "L'air expiré est plus chaud et contient beaucoup plus de **vapeur d'eau**",
             "Test du CO₂ : on fait buller le gaz dans de l'**eau de chaux**, qui devient **laiteuse**"
           ],
-          "keywords": [["inhaled / exhaled", "inspiré / expiré"], ["water vapour", "vapeur d'eau"], ["limewater", "eau de chaux"]]
+          "keywords": [
+            [
+              "inhaled / exhaled",
+              "inspiré / expiré"
+            ],
+            [
+              "water vapour",
+              "vapeur d'eau"
+            ],
+            [
+              "limewater",
+              "eau de chaux"
+            ]
+          ]
         },
         {
-          "type": "mcq", "id": "bio-01-q3",
+          "type": "mcq",
+          "id": "bio-01-q3",
           "q": "Inhaled air contains about 21% oxygen, yet exhaled air still contains about 16%. What can you conclude?",
           "qFr": "L'air inspiré contient environ 21 % d'oxygène, et pourtant l'air expiré en contient encore environ 16 %. Que peux-tu en conclure ?",
-          "options": ["Only a fraction of the inhaled oxygen diffuses into the blood.", "The lungs produce extra oxygen as you breathe out.", "The body's cells do not actually need oxygen.", "Most of the inhaled oxygen is turned into water vapour."],
+          "options": [
+            "Only a fraction of the inhaled oxygen diffuses into the blood.",
+            "The lungs produce extra oxygen as you breathe out.",
+            "The body's cells do not actually need oxygen.",
+            "Most of the inhaled oxygen is turned into water vapour."
+          ],
           "answer": 0,
           "explain": "Only about a quarter of the oxygen you breathe in is absorbed during each breath; the rest is breathed out again. That is why rescue breaths work: exhaled air still contains plenty of oxygen.",
           "explainFr": "Seul environ un quart de l'oxygène inspiré est absorbé à chaque respiration ; le reste est rejeté. C'est pour ça que le bouche-à-bouche fonctionne : l'air expiré contient encore beaucoup d'oxygène."
         },
         {
-          "type": "mcq", "id": "bio-01-q4",
+          "type": "mcq",
+          "id": "bio-01-q4",
           "q": "A student breathes in through one tube of limewater and out through another. Which result shows that exhaled air contains more carbon dioxide?",
           "qFr": "Un élève inspire à travers un tube d'eau de chaux et expire à travers un autre. Quel résultat montre que l'air expiré contient plus de dioxyde de carbone ?",
-          "options": ["The limewater in the exhaled-air tube turns milky much sooner.", "The limewater in the inhaled-air tube turns milky much sooner.", "Both tubes stay clear, because limewater only detects oxygen.", "Both tubes turn milky at exactly the same time."],
+          "options": [
+            "The limewater in the exhaled-air tube turns milky much sooner.",
+            "The limewater in the inhaled-air tube turns milky much sooner.",
+            "Both tubes stay clear, because limewater only detects oxygen.",
+            "Both tubes turn milky at exactly the same time."
+          ],
           "answer": 0,
           "explain": "Carbon dioxide turns limewater milky. The tube receiving exhaled air (about 4% CO₂) clouds far sooner than the one receiving inhaled air (about 0.04%).",
           "explainFr": "Le dioxyde de carbone rend l'eau de chaux laiteuse. Le tube qui reçoit l'air expiré (environ 4 % de CO₂) se trouble bien plus vite que celui qui reçoit l'air inspiré (environ 0,04 %)."
         },
         {
-          "type": "write", "id": "bio-01-w1",
+          "type": "write",
+          "id": "bio-01-w1",
           "q": "Explain how the alveoli are adapted for efficient gas exchange. [4 marks]",
           "qFr": "Explique comment les alvéoles sont adaptées à des échanges gazeux efficaces. [4 points]",
           "hint": "Give four features, and link each one to diffusion: “…, which…” or “…, so…”.",
@@ -151,13 +291,55 @@
         }
       ],
       "cards": [
-        {"id": "bio-01:k1", "f": "alveoli", "b": "alvéoles (sacs d'air où ont lieu les échanges gazeux)"},
-        {"id": "bio-01:k2", "f": "bronchioles", "b": "bronchioles (fines ramifications des bronches)"},
-        {"id": "bio-01:k3", "f": "concentration gradient", "b": "gradient de concentration (différence entre deux zones)"},
-        {"id": "bio-01:k4", "f": "diffusion distance", "b": "distance que les gaz doivent parcourir"},
-        {"id": "bio-01:k5", "f": "passive", "b": "passif : ne demande pas d'énergie"},
-        {"id": "bio-01:k6", "f": "limewater", "b": "eau de chaux (devient laiteuse avec le CO₂)"},
-        {"id": "bio-01:k7", "f": "emphysema", "b": "emphysème (destruction des parois des alvéoles)"}
+        {
+          "id": "bio-01:k1",
+          "f": "alveoli",
+          "b": "alvéoles (sacs d'air où ont lieu les échanges gazeux)",
+          "x": "Les alvéoles pulmonaires : de minuscules sacs d'air au bout des bronchioles, entourés de capillaires. C'est là que l'oxygène passe dans le sang.",
+          "e": "Gas exchange takes place in the alveoli."
+        },
+        {
+          "id": "bio-01:k2",
+          "f": "bronchioles",
+          "b": "bronchioles (fines ramifications des bronches)",
+          "x": "Les plus fines ramifications des bronches, comme les dernières branches d'un arbre : elles conduisent l'air jusqu'aux alvéoles.",
+          "e": "Each bronchus branches into narrower bronchioles."
+        },
+        {
+          "id": "bio-01:k3",
+          "f": "concentration gradient",
+          "b": "gradient de concentration (différence entre deux zones)",
+          "x": "La différence de concentration entre deux zones. Plus elle est forte (« steep »), plus la diffusion est rapide.",
+          "e": "Blood flow keeps a steep concentration gradient."
+        },
+        {
+          "id": "bio-01:k4",
+          "f": "diffusion distance",
+          "b": "distance que les gaz doivent parcourir",
+          "x": "La distance que les gaz doivent traverser : la paroi de l'alvéole puis celle du capillaire. Plus elle est courte, plus la diffusion est rapide.",
+          "e": "Thin walls give a short diffusion distance."
+        },
+        {
+          "id": "bio-01:k5",
+          "f": "passive",
+          "b": "passif : ne demande pas d'énergie",
+          "x": "Qui se fait tout seul, sans dépenser d'énergie. La diffusion est passive ; le transport actif, lui, consomme de l'énergie.",
+          "e": "Diffusion is passive: it needs no energy from respiration."
+        },
+        {
+          "id": "bio-01:k6",
+          "f": "limewater",
+          "b": "eau de chaux (devient laiteuse avec le CO₂)",
+          "x": "L'eau de chaux, le réactif qui détecte le dioxyde de carbone : elle devient laiteuse quand on y fait buller du CO₂.",
+          "e": "Limewater turns milky when carbon dioxide bubbles through it."
+        },
+        {
+          "id": "bio-01:k7",
+          "f": "emphysema",
+          "b": "emphysème (destruction des parois des alvéoles)",
+          "x": "L'emphysème : une maladie, souvent due au tabac, qui détruit les parois entre les alvéoles. La surface d'échange diminue et on s'essouffle.",
+          "e": "Emphysema reduces the surface area for gas exchange."
+        }
       ]
     },
     {
@@ -174,28 +356,105 @@
       "text": {
         "title": "The Shamal",
         "body": "By noon the sky had curdled. The blue that had hung over the dunes all morning thickened into a sour, yellowish haze, and the sun shrank to a pale coin that gave no warmth. Then the shamal arrived — not with a roar but with a hiss, as though the desert itself were exhaling.\nSand needled the windows of the stranded bus. It found every seam and hairline crack, sifting in to settle on the seats in fine, patient drifts. The driver had stopped pretending to check his phone.\nNoor pressed her palm to the glass. Somewhere beyond it lay the highway, the city, her mother's kitchen with its stubborn smell of cardamom — all of it erased, as cleanly as chalk from a board.\n“It'll blow itself out,” someone said, too brightly.\nNobody answered. Outside, the storm went on rewriting the world, patiently, grain by grain.",
-        "gloss": [["curdled", "avait tourné (comme du lait), s'était caillé"], ["haze", "voile, brume"], ["shamal", "vent du nord-ouest qui soulève le sable dans le Golfe"], ["needled", "piquait comme des aiguilles"], ["stranded", "bloqué, immobilisé"], ["seam", "joint, jointure"], ["sifting", "s'infiltrant en fine poussière"], ["drifts", "petits amas (de sable)"], ["stubborn", "tenace, obstiné"], ["too brightly", "avec un entrain forcé"]]
+        "gloss": [
+          {
+            "w": "curdled",
+            "fr": "avait tourné (comme du lait), s'était caillé",
+            "k": "en-01:k2"
+          },
+          {
+            "w": "haze",
+            "fr": "voile, brume",
+            "x": "Un voile flou dans l'air, fait de poussière, de fumée ou de chaleur, qui empêche de voir net."
+          },
+          {
+            "w": "shamal",
+            "fr": "vent du nord-ouest du Golfe",
+            "x": "Vent fort et sec du nord-ouest qui souffle sur le Golfe et soulève des tempêtes de sable."
+          },
+          {
+            "w": "needled",
+            "fr": "piquait comme des aiguilles",
+            "x": "De « needle » (aiguille) : piquer de petits coups vifs et répétés. Au figuré, « to needle someone » : asticoter, provoquer."
+          },
+          {
+            "w": "stranded",
+            "fr": "bloqué, immobilisé",
+            "k": "en-01:k3"
+          },
+          {
+            "w": "seam",
+            "fr": "joint, couture",
+            "x": "La ligne où deux pièces se rejoignent : une couture sur un vêtement, un joint entre deux plaques."
+          },
+          {
+            "w": "sifting",
+            "fr": "s'infiltrant en fine poussière",
+            "x": "« To sift » : tamiser. Le sable passe partout, lentement et finement, comme de la farine dans un tamis."
+          },
+          {
+            "w": "drifts",
+            "fr": "petits amas (de sable, de neige)",
+            "x": "Des tas formés par le vent, comme les congères. « A snowdrift » : une congère."
+          },
+          {
+            "w": "stubborn",
+            "fr": "tenace, obstiné",
+            "x": "Qui refuse de céder. Pour une odeur ou une tache : qui persiste et ne part pas. Pour une personne : têtu, plutôt négatif."
+          },
+          {
+            "w": "too brightly",
+            "fr": "avec un entrain forcé",
+            "x": "« Brightly » : gaiement. « Too » montre l'excès : la gaieté sonne faux, la personne essaie de se rassurer."
+          }
+        ]
       },
       "steps": [
         {
-          "type": "card", "id": "en-01-c1",
-          "title": "Denotation and connotation", "titleFr": "Dénotation et connotation",
+          "type": "card",
+          "id": "en-01-c1",
+          "title": "Denotation and connotation",
+          "titleFr": "Dénotation et connotation",
           "en": "A word's **denotation** is its dictionary meaning; its **connotations** are the associations and feelings it carries. “Determined”, “stubborn” and “obstinate” all describe someone who refuses to give up, yet “determined” sounds admirable, “stubborn” mildly critical and “obstinate” openly hostile. Examiners reward answers that pin down these **shades of meaning** precisely, rather than calling a word “effective”.",
           "fr": "La **dénotation** d'un mot, c'est son sens de dictionnaire ; ses **connotations**, ce sont les associations et les sentiments qu'il transporte. « Determined », « stubborn » et « obstinate » décrivent tous quelqu'un qui refuse d'abandonner, mais « determined » est admiratif (déterminé), « stubborn » un peu critique (têtu) et « obstinate » franchement hostile (obstiné, buté). Les correcteurs récompensent les réponses qui cernent précisément ces **nuances**, au lieu de dire qu'un mot est « efficace ».",
-          "keywords": [["denotation", "dénotation (sens littéral)"], ["connotation", "connotation (ce que le mot évoque)"], ["shade of meaning", "nuance"]]
+          "keywords": [
+            [
+              "denotation",
+              "dénotation (sens littéral)"
+            ],
+            [
+              "connotation",
+              "connotation (ce que le mot évoque)"
+            ],
+            [
+              "shade of meaning",
+              "nuance"
+            ]
+          ]
         },
         {
-          "type": "mcq", "id": "en-01-q1",
+          "type": "mcq",
+          "id": "en-01-q1",
           "q": "Which word describes someone careful with money in the most critical way?",
           "qFr": "Quel mot décrit de la façon la plus critique quelqu'un qui fait attention à son argent ?",
-          "options": ["thrifty", "frugal", "economical", "stingy"],
+          "options": [
+            "thrifty",
+            "frugal",
+            "economical",
+            "stingy"
+          ],
           "answer": 3,
           "explain": "“Stingy” implies meanness: an unwillingness to spend or share, even when it would be right to. “Thrifty” is approving, “frugal” suggests a simple, modest way of life, and “economical” is fairly neutral.",
-          "explainFr": "« Stingy » (radin) suggère la mesquinerie : refuser de dépenser ou de partager, même quand ce serait juste. « Thrifty » (économe) est élogieux, « frugal » évoque une vie simple et sobre, et « economical » est plutôt neutre."
+          "explainFr": "« Stingy » (radin) suggère la mesquinerie : refuser de dépenser ou de partager, même quand ce serait juste. « Thrifty » (économe) est élogieux, « frugal » évoque une vie simple et sobre, et « economical » est plutôt neutre.",
+          "lex": [
+            "en-01:k4"
+          ]
         },
         {
-          "type": "card", "id": "en-01-c2",
-          "title": "Imagery: four methods to spot", "titleFr": "Les images : quatre procédés à repérer",
+          "type": "card",
+          "id": "en-01-c2",
+          "title": "Imagery: four methods to spot",
+          "titleFr": "Les images : quatre procédés à repérer",
           "en": "**Imagery** makes the abstract concrete and shapes our response:",
           "fr": "Les **images** rendent concret ce qui est abstrait et orientent notre réaction :",
           "points": [
@@ -211,91 +470,188 @@
             "**Champ lexical** : des mots liés → « siège », « embuscade », « retraite » font d'une dispute de famille une guerre"
           ]
         },
-        {"type": "read", "id": "en-01-r1"},
         {
-          "type": "mcq", "id": "en-01-q2", "ref": "text",
+          "type": "read",
+          "id": "en-01-r1"
+        },
+        {
+          "type": "mcq",
+          "id": "en-01-q2",
+          "ref": "text",
           "quote": "“By noon the sky had curdled.”",
           "q": "What does the verb “curdled” suggest about the sky?",
           "qFr": "Que suggère le verbe « curdled » à propos du ciel ?",
-          "options": ["It has turned thick and sour, like milk going off.", "It has darkened suddenly, as it does just before a thunderstorm.", "It has cleared, revealing a deeper and more intense blue.", "It has started to swirl rapidly, like water down a drain."],
+          "options": [
+            "It has turned thick and sour, like milk going off.",
+            "It has darkened suddenly, as it does just before a thunderstorm.",
+            "It has cleared, revealing a deeper and more intense blue.",
+            "It has started to swirl rapidly, like water down a drain."
+          ],
           "answer": 0,
           "explain": "Milk curdles when it turns sour and lumpy. The metaphor makes the clear blue sky thick, spoiled and unnatural: an unsettling sign. It is also pathetic fallacy, as the mood turns sour too.",
-          "explainFr": "Le lait « curdles » (tourne, caille) quand il devient aigre et grumeleux. La métaphore rend le ciel bleu épais, gâté, contre-nature : un signe inquiétant. C'est aussi une pathetic fallacy : l'ambiance « tourne » elle aussi."
+          "explainFr": "Le lait « curdles » (tourne, caille) quand il devient aigre et grumeleux. La métaphore rend le ciel bleu épais, gâté, contre-nature : un signe inquiétant. C'est aussi une pathetic fallacy : l'ambiance « tourne » elle aussi.",
+          "lex": [
+            "en-01:k2"
+          ]
         },
         {
-          "type": "mcq", "id": "en-01-q3", "ref": "text",
+          "type": "mcq",
+          "id": "en-01-q3",
+          "ref": "text",
           "quote": "“…the sun shrank to a pale coin that gave no warmth.”",
           "q": "What is the main effect of this image?",
           "qFr": "Quel est l'effet principal de cette image ?",
-          "options": ["The sun seems diminished and powerless, as if drained by the storm.", "The sun seems precious, showing how much Noor values the desert.", "The sun seems closer and hotter, making the bus uncomfortable.", "It shows that night has fallen and the moon has risen."],
+          "options": [
+            "The sun seems diminished and powerless, as if drained by the storm.",
+            "The sun seems precious, showing how much Noor values the desert.",
+            "The sun seems closer and hotter, making the bus uncomfortable.",
+            "It shows that night has fallen and the moon has risen."
+          ],
           "answer": 0,
           "explain": "“Shrank” and “pale” make the sun smaller and weaker, and “gave no warmth” removes its usual power. A coin is small, flat and lifeless: even the sun appears defeated by the storm.",
           "explainFr": "« Shrank » (rétrécit) et « pale » rendent le soleil plus petit et plus faible, et « gave no warmth » lui retire sa force habituelle. Une pièce de monnaie est petite, plate et sans vie : même le soleil semble vaincu par la tempête."
         },
         {
-          "type": "mcq", "id": "en-01-q4", "ref": "text",
+          "type": "mcq",
+          "id": "en-01-q4",
+          "ref": "text",
           "quote": "“…not with a roar but with a hiss, as though the desert itself were exhaling.”",
           "q": "Why does the writer contrast a “roar” with a “hiss”?",
           "qFr": "Pourquoi l'auteur oppose-t-il un « roar » (rugissement) à un « hiss » (sifflement) ?",
-          "options": ["To make the storm's arrival quiet and sinister, which is more unsettling.", "To suggest that the storm is weak and will soon pass.", "To show that the passengers are not frightened by the storm.", "To suggest that the storm is moving away from the bus."],
+          "options": [
+            "To make the storm's arrival quiet and sinister, which is more unsettling.",
+            "To suggest that the storm is weak and will soon pass.",
+            "To show that the passengers are not frightened by the storm.",
+            "To suggest that the storm is moving away from the bus."
+          ],
           "answer": 0,
           "explain": "We expect a storm to roar. A “hiss” evokes a snake: quiet, controlled, menacing. The understated arrival makes the threat feel calculated, and “exhaling” turns the desert into one living creature.",
           "explainFr": "On s'attend à ce qu'une tempête rugisse. Un « hiss » évoque un serpent : silencieux, maîtrisé, menaçant. Cette arrivée discrète rend la menace calculée, et « exhaling » (expirer) fait du désert une créature vivante."
         },
         {
-          "type": "input", "id": "en-01-i1", "ref": "text",
+          "type": "input",
+          "id": "en-01-i1",
+          "ref": "text",
           "q": "Which single word in the second paragraph tells us that the bus cannot continue its journey?",
           "qFr": "Quel mot unique du deuxième paragraphe nous apprend que le bus ne peut pas poursuivre sa route ?",
-          "answers": ["stranded"],
+          "answers": [
+            "stranded"
+          ],
           "explain": "“Stranded” means stuck somewhere, unable to leave. It quietly establishes the passengers' helplessness: they cannot escape the storm, only wait.",
-          "explainFr": "« Stranded » veut dire bloqué quelque part, sans pouvoir repartir. Le mot installe discrètement l'impuissance des passagers : ils ne peuvent pas fuir la tempête, seulement attendre."
+          "explainFr": "« Stranded » veut dire bloqué quelque part, sans pouvoir repartir. Le mot installe discrètement l'impuissance des passagers : ils ne peuvent pas fuir la tempête, seulement attendre.",
+          "lex": [
+            "en-01:k3"
+          ]
         },
         {
-          "type": "mcq", "id": "en-01-q5", "ref": "text",
+          "type": "mcq",
+          "id": "en-01-q5",
+          "ref": "text",
           "quote": "“The driver had stopped pretending to check his phone.”",
           "q": "What can we infer from this sentence?",
           "qFr": "Que peut-on déduire de cette phrase ?",
-          "options": ["He had been trying to appear calm, but can no longer hide his anxiety.", "His phone has run out of battery, so he cannot call for help.", "He has received a message saying that help is on its way.", "He is bored and has decided to go to sleep."],
+          "options": [
+            "He had been trying to appear calm, but can no longer hide his anxiety.",
+            "His phone has run out of battery, so he cannot call for help.",
+            "He has received a message saying that help is on its way.",
+            "He is bored and has decided to go to sleep."
+          ],
           "answer": 0,
           "explain": "“Pretending” tells us the phone-checking was an act, a way to look busy and unworried. Now that he has dropped the act, his fear shows. If even the driver has stopped pretending, the situation is serious.",
-          "explainFr": "« Pretending » (faire semblant) nous apprend que regarder son téléphone était une façade, pour paraître occupé et serein. Il a abandonné ce jeu : sa peur se voit. Si même le chauffeur ne fait plus semblant, la situation est grave. Attention, faux ami : « to pretend » veut dire faire semblant, pas « prétendre »."
+          "explainFr": "« Pretending » (faire semblant) nous apprend que regarder son téléphone était une façade, pour paraître occupé et serein. Il a abandonné ce jeu : sa peur se voit. Si même le chauffeur ne fait plus semblant, la situation est grave. Attention, faux ami : « to pretend » veut dire faire semblant, pas « prétendre ».",
+          "lex": [
+            "en-01:k5"
+          ]
         },
         {
-          "type": "mcq", "id": "en-01-q6", "ref": "text",
+          "type": "mcq",
+          "id": "en-01-q6",
+          "ref": "text",
           "quote": "“It'll blow itself out,” someone said, too brightly.",
           "q": "What does “too brightly” suggest about the speaker?",
           "qFr": "Que suggère « too brightly » à propos de la personne qui parle ?",
-          "options": ["Their cheerfulness is forced: they are reassuring themselves too.", "They are genuinely confident that the storm is harmless.", "They are shining a torch to help the others see.", "They are angry that nobody is doing anything."],
+          "options": [
+            "Their cheerfulness is forced: they are reassuring themselves too.",
+            "They are genuinely confident that the storm is harmless.",
+            "They are shining a torch to help the others see.",
+            "They are angry that nobody is doing anything."
+          ],
           "answer": 0,
           "explain": "“Brightly” means cheerfully, but “too” signals excess: the optimism is exaggerated and therefore unconvincing. The silence that follows (“Nobody answered.”) confirms that no one believes it.",
-          "explainFr": "« Brightly » veut dire gaiement, mais « too » signale l'excès : l'optimisme est exagéré, donc peu convaincant. Le silence qui suit (« Nobody answered. ») confirme que personne n'y croit. (« To blow itself out » : s'épuiser, se calmer tout seul.)"
+          "explainFr": "« Brightly » veut dire gaiement, mais « too » signale l'excès : l'optimisme est exagéré, donc peu convaincant. Le silence qui suit (« Nobody answered. ») confirme que personne n'y croit. (« To blow itself out » : s'épuiser, se calmer tout seul.)",
+          "lex": [
+            "w:too brightly"
+          ]
         },
         {
-          "type": "match", "id": "en-01-m1", "ref": "text",
+          "type": "match",
+          "id": "en-01-m1",
+          "ref": "text",
           "q": "Match each quotation to what it suggests.",
           "qFr": "Associe chaque citation à ce qu'elle suggère.",
-          "pairs": [["“Sand needled the windows”", "The sand attacks in sharp, repeated jabs"], ["“fine, patient drifts”", "The storm is slow but unstoppable"], ["“its stubborn smell of cardamom”", "Home lingers in Noor's memory"], ["“erased, as cleanly as chalk from a board”", "Her familiar world has vanished"]],
+          "pairs": [
+            [
+              "“Sand needled the windows”",
+              "The sand attacks in sharp, repeated jabs"
+            ],
+            [
+              "“fine, patient drifts”",
+              "The storm is slow but unstoppable"
+            ],
+            [
+              "“its stubborn smell of cardamom”",
+              "Home lingers in Noor's memory"
+            ],
+            [
+              "“erased, as cleanly as chalk from a board”",
+              "Her familiar world has vanished"
+            ]
+          ],
           "explain": "Each image works on two levels: what it describes literally, and what it makes us feel about the storm or about Noor.",
           "explainFr": "Chaque image fonctionne à deux niveaux : ce qu'elle décrit littéralement, et ce qu'elle nous fait ressentir de la tempête ou de Noor."
         },
         {
-          "type": "mcq", "id": "en-01-q7", "ref": "text",
+          "type": "mcq",
+          "id": "en-01-q7",
+          "ref": "text",
           "q": "The storm leaves “patient drifts” and moves “patiently”. Why might the writer stress its patience?",
           "qFr": "La tempête laisse des « patient drifts » et avance « patiently ». Pourquoi l'auteur insiste-t-il sur sa patience ?",
-          "options": ["An unhurried storm seems sure of victory, which is more chilling than fury.", "It shows that the passengers are calm and relaxed about the delay.", "It suggests that the storm will end soon, so there is no real danger.", "It shows that Noor is a patient person who is good at waiting."],
+          "options": [
+            "An unhurried storm seems sure of victory, which is more chilling than fury.",
+            "It shows that the passengers are calm and relaxed about the delay.",
+            "It suggests that the storm will end soon, so there is no real danger.",
+            "It shows that Noor is a patient person who is good at waiting."
+          ],
           "answer": 0,
           "explain": "Patience is usually a human virtue; here it makes the storm seem deliberate and in control, as if it knows it cannot fail. The final image of it “rewriting the world… grain by grain” suggests a slow, total erasure that nobody can stop.",
           "explainFr": "La patience est d'habitude une qualité humaine ; ici, elle rend la tempête délibérée et maîtresse de la situation, comme si elle savait qu'elle ne pouvait pas échouer. L'image finale (« rewriting the world… grain by grain ») suggère un effacement lent et total que personne ne peut arrêter."
         },
         {
-          "type": "card", "id": "en-01-c3",
-          "title": "Writing a precise analysis", "titleFr": "Écrire une analyse précise",
+          "type": "card",
+          "id": "en-01-c3",
+          "title": "Writing a precise analysis",
+          "titleFr": "Écrire une analyse précise",
           "en": "Avoid vague verbs such as “shows” or “makes it interesting”. Choose verbs that say exactly what the language does: **connotes**, **evokes**, **implies**, **conveys**, **emphasises**, **foreshadows**. Then zoom in on one word and explore its connotations:\n“In ‘the wind clawed at the tent’, the verb **‘clawed’** evokes a wild animal's attack, as if the wind were trying to tear its way in.”",
           "fr": "Évite les verbes vagues comme « shows » ou « makes it interesting ». Choisis des verbes qui disent exactement ce que fait le langage : **connotes** (connote), **evokes** (évoque), **implies** (laisse entendre), **conveys** (transmet), **emphasises** (souligne), **foreshadows** (annonce). Puis zoome sur un mot et explore ses connotations :\n« Dans ‘the wind clawed at the tent’, le verbe **‘clawed’** (griffer) évoque l'attaque d'une bête sauvage, comme si le vent cherchait à se frayer un chemin à l'intérieur. »",
-          "keywords": [["to evoke", "évoquer"], ["to convey", "transmettre, exprimer"], ["to foreshadow", "annoncer, préfigurer"]]
+          "keywords": [
+            [
+              "to evoke",
+              "évoquer"
+            ],
+            [
+              "to convey",
+              "transmettre, exprimer"
+            ],
+            [
+              "to foreshadow",
+              "annoncer, préfigurer"
+            ]
+          ]
         },
         {
-          "type": "write", "id": "en-01-w1", "ref": "text",
+          "type": "write",
+          "id": "en-01-w1",
+          "ref": "text",
           "q": "How does the writer use language to make the storm seem threatening? Analyse TWO short quotations. (5–6 sentences)",
           "qFr": "Comment l'auteur utilise-t-il le langage pour rendre la tempête menaçante ? Analyse DEUX courtes citations. (5 ou 6 phrases)",
           "hint": "Point → short quotation → zoom in on one word: “The verb ‘…’ evokes… as if…” → effect on the reader.",
@@ -311,13 +667,55 @@
         }
       ],
       "cards": [
-        {"id": "en-01:k1", "f": "connotation", "b": "ce qu'un mot évoque, au-delà de son sens"},
-        {"id": "en-01:k2", "f": "to curdle", "b": "tourner, cailler (lait) ; devenir aigre"},
-        {"id": "en-01:k3", "f": "stranded", "b": "bloqué, immobilisé (sans pouvoir repartir)"},
-        {"id": "en-01:k4", "f": "stingy", "b": "radin, pingre"},
-        {"id": "en-01:k5", "f": "to pretend", "b": "faire semblant (faux ami : pas « prétendre »)"},
-        {"id": "en-01:k6", "f": "pathetic fallacy", "b": "la météo ou le décor reflète une émotion"},
-        {"id": "en-01:k7", "f": "to evoke", "b": "évoquer"}
+        {
+          "id": "en-01:k1",
+          "f": "connotation",
+          "b": "ce qu'un mot évoque, au-delà de son sens",
+          "x": "Ce qu'un mot évoque en plus de son sens de dictionnaire : une impression positive ou négative, une image. « Home » et « house » ont le même sens, pas la même connotation.",
+          "e": "“Stubborn” has a negative connotation; “determined” sounds admirable."
+        },
+        {
+          "id": "en-01:k2",
+          "f": "to curdle",
+          "b": "tourner, cailler (lait) ; devenir aigre",
+          "x": "Se dit du lait qui tourne : il devient aigre et forme des grumeaux. Au figuré, quelque chose de pur ou d'agréable qui se gâte.",
+          "e": "By noon the sky had curdled."
+        },
+        {
+          "id": "en-01:k3",
+          "f": "stranded",
+          "b": "bloqué, immobilisé (sans pouvoir repartir)",
+          "x": "Bloqué quelque part sans pouvoir repartir (panne, pas de transport, mauvais temps). Le mot évoque l'impuissance.",
+          "e": "Sand needled the windows of the stranded bus."
+        },
+        {
+          "id": "en-01:k4",
+          "f": "stingy",
+          "b": "radin, pingre",
+          "x": "Radin, pingre : qui refuse de dépenser ou de partager. Toujours négatif, contrairement à « thrifty » (économe), qui est un compliment.",
+          "e": "He was too stingy to buy anyone a coffee."
+        },
+        {
+          "id": "en-01:k5",
+          "f": "to pretend",
+          "b": "faire semblant (faux ami : pas « prétendre »)",
+          "x": "Faire semblant. Faux ami : « prétendre » (affirmer) se dit « to claim ». « He pretended to sleep » : il faisait semblant de dormir.",
+          "e": "The driver had stopped pretending to check his phone."
+        },
+        {
+          "id": "en-01:k6",
+          "f": "pathetic fallacy",
+          "b": "la météo ou le décor reflète une émotion",
+          "x": "Procédé où la météo ou le décor reflète les émotions des personnages ou l'ambiance : un ciel menaçant quand tout va mal.",
+          "e": "The curdled sky is pathetic fallacy: the mood turns sour too."
+        },
+        {
+          "id": "en-01:k7",
+          "f": "to evoke",
+          "b": "évoquer",
+          "x": "Faire surgir une image ou un sentiment dans l'esprit du lecteur. Verbe clé pour analyser un mot : « The verb … evokes… ».",
+          "e": "The verb “hiss” evokes a snake."
+        }
       ]
     }
   ]

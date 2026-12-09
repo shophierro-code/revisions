@@ -42,8 +42,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .btn.sm{min-height:46px;font-size:14px;flex:1}
 .btn[disabled]{opacity:.4;pointer-events:none}
 .grow{flex:1.5}
-.nav{flex:none;margin:4px 12px calc(10px + var(--sab));height:62px;border-radius:999px;background:#fff;box-shadow:0 8px 24px rgba(30,16,53,.12);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:6px;gap:4px}
-.nav button{border:0;border-radius:999px;background:transparent;color:var(--mute);font:800 12.5px 'Gothic A1',sans-serif;display:flex;align-items:center;justify-content:center;gap:6px}
+.nav{flex:none;margin:4px 12px calc(10px + var(--sab));height:62px;border-radius:31px;background:#fff;box-shadow:0 8px 24px rgba(30,16,53,.12);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:6px;gap:4px}
+.nav button{border:0;border-radius:25px;background:transparent;color:var(--mute);font:800 11px 'Gothic A1',sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;white-space:nowrap}
 .nav button.on{background:var(--ink);color:#fff}
 .k{font-size:.72em;font-weight:800;letter-spacing:.15em;color:var(--mute)}
 .hrow{display:flex;align-items:center;gap:.6em;position:relative;padding-top:.4em}
@@ -230,6 +230,36 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .tip b{color:var(--pink)}
 .center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.4em}
 .lead{font-size:.95em;line-height:1.45;margin:0;color:var(--ink)}
+.w{border-radius:.25em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.w.on{background:#E3F7A8;box-shadow:0 0 0 .12em #E3F7A8}
+.rrow{display:flex;align-items:center;gap:.6em;flex-wrap:wrap}
+.rhint{font-size:.72em;font-weight:700;color:var(--mute)}
+.gloss .gch{border:0;border-radius:999px;background:var(--lav);padding:.3em .75em;font:700 .72em 'Gothic A1',sans-serif;color:var(--ink)}
+.gloss .gch.on{background:#E3F7A8}
+.gloss .gch i{font-style:normal;font-weight:400;color:var(--mute)}
+.lxtabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#fff;border-radius:999px;padding:4px;box-shadow:0 2px 0 var(--line)}
+.lxtabs button{border:0;border-radius:999px;background:transparent;font:800 .8em 'Gothic A1',sans-serif;color:var(--mute);padding:.65em .4em}
+.lxtabs button.on{background:var(--ink);color:#fff}
+.lxs{display:flex;align-items:center;gap:.5em;background:#fff;border-radius:999px;box-shadow:inset 0 0 0 2px var(--line);padding:0 1em;height:2.8em;flex:none}
+.lxs input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:700 max(16px,.9em) 'Gothic A1',sans-serif;color:var(--ink);-webkit-appearance:none;appearance:none}
+.lxl{display:flex;flex-direction:column;gap:.4em}
+.lxr{display:flex;align-items:center;gap:.65em;border:0;border-radius:1em;background:#fff;box-shadow:0 2px 0 var(--line);padding:.55em .8em;text-align:left;font:inherit;color:var(--ink);width:100%}
+.lxr .lxi{flex:none;width:2em;height:2em;border-radius:50%;background:var(--lav);display:flex;align-items:center;justify-content:center}
+.lxr .lxw{flex:1;min-width:0;display:flex;flex-direction:column;gap:.1em}
+.lxr .lxw b{font-size:.95em;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lxr .lxw i{font-style:normal;font-size:.78em;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lxb{flex:none;display:flex;align-items:center;gap:.25em;border-radius:999px;padding:.25em .6em;font-size:.65em;font-weight:800}
+.lxb.h{background:var(--bad);color:var(--pinkdk)}
+.lxb.p{background:var(--lav);color:var(--mute)}
+.lxb.o{background:#E3F7A8;color:var(--ink)}
+.lxgo{flex:none;min-height:42px;padding:0 16px;font-size:14px}
+.lxmeta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);font-weight:700}
+.lxfr{font-weight:800;font-size:19px;color:var(--pink);line-height:1.3}
+.lxx{border-radius:16px;background:#fff;box-shadow:0 2px 0 var(--line);padding:10px 14px;font-size:15px;line-height:1.5}
+.lxx .k{display:block;margin-bottom:3px;font-size:11px}
+.lxx p{margin:0}
+.lxe b{background:#E3F7A8;border-radius:4px;padding:0 2px}
+.lxbtns{display:flex;gap:10px}
 .toast{position:fixed;left:50%;bottom:calc(96px + var(--sab));transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;z-index:80;max-width:88vw;text-align:center;box-shadow:0 8px 24px rgba(30,16,53,.25)}
 .shb{position:fixed;inset:0;background:rgba(30,16,53,.45);display:flex;align-items:flex-end;justify-content:center;z-index:70}
 .sh{width:100%;max-width:520px;max-height:90dvh;overflow:auto;background:var(--bg);border-radius:26px 26px 0 0;padding:16px 18px calc(18px + var(--sab));display:flex;flex-direction:column;gap:12px}
@@ -294,7 +324,7 @@ function norm(s) {
     .replace(/[−–—]/g, '-').replace(/×/g, '*').replace(/÷/g, '/')
     .replace(/[“”"«»‘’']/g, '').replace(/\s+/g, '').replace(/[.!?;,:]+$/, '');
 }
-function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
+function toast(msg, ms) { document.querySelectorAll('.toast').forEach(x => x.remove()); const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), ms || 2600); }
 
 /* ---------- icons & art ---------- */
 const IC = {
@@ -319,7 +349,9 @@ const IC = {
   share: 'M12 3v12M7 8l5-5 5 5M5 13v7h14v-7',
   mail: 'M3 6h18v12H3zM3 7l9 6 9-6',
   doc: 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6',
-  play: 'M7 4v16l13-8z'
+  play: 'M7 4v16l13-8z',
+  book: 'M12 6.5C10.5 5.2 8.3 4.5 5 4.5H3.5v14H5c3.3 0 5.5.7 7 2 1.5-1.3 3.7-2 7-2h1.5v-14H19c-3.3 0-5.5.7-7 2zM12 6.5v14',
+  search: 'M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5'
 };
 const ico = (n, s = 20, c = 'currentColor', w = 2) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[n] || ''}"/></svg>`;
 const flame = s => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.8 3.2 4.8 5 4.8 10.2A4.8 4.8 0 0 1 7.2 13c0-2.3 1.1-3.6 2.3-4.8.2 1.6.9 2.6 2 3 .1-3.1.1-6 .5-8.7z" fill="#FF5FA2"/></svg>`;
@@ -340,7 +372,7 @@ const FIG = {
 };
 
 /* ---------- state ---------- */
-function fresh() { return {v: 1, profile: {name: '', email: ''}, xp: 0, streak: {n: 0, last: ''}, sessions: {}, deck: {}, cards: [], arIdx: 0, seen: {}, created: new Date().toISOString()}; }
+function fresh() { return {v: 1, profile: {name: '', email: ''}, xp: 0, streak: {n: 0, last: ''}, sessions: {}, deck: {}, cards: [], arIdx: 0, seen: {}, lex: {}, lexViews: 0, created: new Date().toISOString()}; }
 let S = (() => { try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.v === 1) return Object.assign(fresh(), s); } catch (e) {} return fresh(); })();
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Impossible d\'enregistrer : mémoire pleine ?'); } }
 
@@ -353,7 +385,7 @@ function pruneCache(hard) {
   Object.keys(cache).forEach(k => { if (k.startsWith('s:') && (hard || !keep.has(k)) && isDone(k.slice(2))) delete cache[k]; });
   try { localStorage.setItem(KC, JSON.stringify(cache)); } catch (e) {}
 }
-let CI = cache.index || null; const CS = {}; let AR = cache.ar || null;
+let CI = cache.index || null; const CS = {}; let AR = cache.ar || null; let LX = cache.lx || null;
 async function getJSON(u) { const r = await fetch(u, {cache: 'no-store'}); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
 async function loadIndex() { try { CI = await getJSON('content/index.json?t=' + Date.now()); cset('index', CI); } catch (e) {} return CI; }
 async function loadSession(id) {
@@ -402,11 +434,11 @@ let fitT; window.addEventListener('resize', () => { clearTimeout(fitT); fitT = s
 /* ---------- render ---------- */
 function nav(on) {
   const b = (id, ic, label) => `<button class="${on === id ? 'on' : ''}" data-a="go" data-v="${id}" aria-label="${label}">${ico(ic, 18, on === id ? '#fff' : '#5B4E77', 2.2)}${label}</button>`;
-  return `<nav class="nav">${b('home', 'home', 'Aujourd\'hui')}${b('path', 'map', 'Parcours')}${b('cards', 'cards', 'Cartes')}</nav>`;
+  return `<nav class="nav">${b('home', 'home', 'Aujourd\'hui')}${b('path', 'map', 'Parcours')}${b('lex', 'book', 'Lexique')}${b('cards', 'cards', 'Cartes')}</nav>`;
 }
 function render() {
   if (!S.profile.name) V.view = V.view === 'player' ? 'player' : 'setup';
-  const fn = {setup: renderSetup, home: renderHome, player: renderPlayer, end: renderEnd, path: renderPath, cards: renderCards}[V.view] || renderHome;
+  const fn = {setup: renderSetup, home: renderHome, player: renderPlayer, end: renderEnd, path: renderPath, cards: renderCards, lex: renderLex}[V.view] || renderHome;
   fn();
   app.scrollLeft = 0; app.scrollTop = 0;
   fit();
@@ -414,6 +446,8 @@ function render() {
   if (ta) { ta.addEventListener('input', onWriteInput); }
   const inp = app.querySelector('#inp');
   if (inp) { inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); act.check(); } }); inp.addEventListener('input', () => { if (P) P.st.val = inp.value; }); }
+  const lq = app.querySelector('#lxq');
+  if (lq) { lq.addEventListener('input', () => { V.lq = lq.value; V.page = 0; const bx = document.getElementById('lxbox'); if (bx) { bx.innerHTML = lexRows(); fit(); } }); lq.addEventListener('keydown', e => { if (e.key === 'Enter') lq.blur(); }); }
 }
 
 function renderSetup() {
@@ -505,9 +539,10 @@ async function startSession(sid) {
   const CB = P.blocks[P.b]; if (CB.steps && P.s > CB.steps.length - 2) P.s = Math.max(0, CB.steps.length - 2);
   enterBlock(); V.view = 'player'; save(); render(); pushNav();
 }
-function startFree() {
-  if (!Object.keys(S.deck).length && !(AR && AR.words)) { toast('Pas encore de cartes à réviser.'); return; }
-  P = {sid: 'libre-' + today(), free: true, freeRec: {blocks: {}}, blocks: [{id: 'rev-libre', subject: 'review', title: 'Révision express', titleFr: 'Révision express', minutes: 10, steps: null}], b: 0, s: 0, st: {}, combo: 0};
+function startFree(mode) {
+  const lexOnly = mode === 'lex';
+  if (!lexOnly && !Object.keys(S.deck).length && !(AR && AR.words)) { toast('Pas encore de cartes à réviser.'); return; }
+  P = {sid: 'libre-' + today(), free: true, lexOnly, freeRec: {blocks: {}}, blocks: [{id: 'rev-libre', subject: 'review', title: lexOnly ? 'Mes mots à revoir' : 'Révision express', titleFr: lexOnly ? 'Mes mots à revoir' : 'Révision express', minutes: 10, steps: null}], b: 0, s: 0, st: {}, combo: 0};
   enterBlock();
   if (curBlock().steps.length <= 2) { P = null; toast('Rien à réviser pour l\'instant.'); return; }
   V.view = 'player'; render(); pushNav();
@@ -541,12 +576,13 @@ function completeBlock() {
     addXP(30);
     (B.cards || []).forEach(c => { if (!S.deck[c.id]) S.deck[c.id] = {k: 't', f: c.f, b: c.b, s: B.subject, box: 1, due: today(), n: 0, ok: 0}; });
     if (!S.cards.some(c => c.id === B.id)) S.cards.push({id: B.id, s: B.subject, t: B.titleFr || B.title, d: today()});
+    lexAddBlock(B);
   }
   save();
 }
 function finishSession() {
   pauseClock();
-  if (P.free) { const n = elapsed(); P = null; V.view = 'home'; save(); render(); toast('Révision terminée · ' + Math.max(1, Math.round(n / 60)) + ' min'); return; }
+  if (P.free) { const n = elapsed(); const lx = P.lexOnly; P = null; V.view = lx ? 'lex' : 'home'; save(); render(); toast('Révision terminée · ' + Math.max(1, Math.round(n / 60)) + ' min'); return; }
   const rec = S.sessions[P.sid]; rec.status = 'done'; rec.finished = new Date().toISOString(); delete rec.cur;
   bumpStreak(); addXP(50 + Math.min(35, streakNow() * 5));
   V.endSid = P.sid; P = null; V.view = 'end'; save(); render(); pruneCache(false);
@@ -554,6 +590,11 @@ function finishSession() {
 
 /* review (spaced repetition) */
 function buildReview() {
+  if (P.lexOnly) {
+    const ids = Object.keys(S.lex).filter(id => S.lex[id].st === 'hard' && S.lex[id].fr); ids.forEach(id => { if (!S.deck[id]) lexHard(id); });
+    const items = shuffled(ids.filter(id => S.deck[id]), 'lex' + Date.now()).slice(0, 12); save();
+    return planSteps({learn: [], items: items.map(id => mkRQ(id))});
+  }
   const rec = P.free ? null : S.sessions[P.sid];
   if (rec && rec.revPlan) return planSteps(rec.revPlan);
   const t = today(); const ids = Object.keys(S.deck);
@@ -594,13 +635,152 @@ function planSteps(plan) {
   return out;
 }
 
+/* ---------- lexicon ---------- */
+const STOP = new Set("a an the and or but nor of to in on at by for with from as is are was were be been being am it its this that these those he she they we you i his her hers their our your my me him them us not no too very so than then there here what which who whom whose when where why how all any each every some up down out over into onto off about just only also had has have do did does itself himself herself themselves yourself myself one".split(' '));
+const QTYPES = ['mcq', 'tf', 'input', 'match', 'order'];
+function wnorm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/’/g, "'").replace(/'s\b/g, '').replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim(); }
+function stem(w) {
+  w = wnorm(w).replace(/'/g, '');
+  for (const x of ['ingly', 'edly', 'ing', 'ed', 'es', 's', 'ly']) if (w.length > x.length + 2 && w.endsWith(x)) { w = w.slice(0, -x.length); break; }
+  if (w.length > 3 && w.endsWith('e')) w = w.slice(0, -1);
+  if (w.length > 2 && w[w.length - 1] === w[w.length - 2] && !/[aeiou]/.test(w[w.length - 1])) w = w.slice(0, -1);
+  return w;
+}
+const lexToks = t => wnorm(t).split(/[\s-]+/).filter(x => x && !STOP.has(x));
+const lexHit = (term, s) => lexToks(term).some(x => stem(x) === s);
+function glossOf(B) { return ((B && B.text && B.text.gloss) || []).map(g => Array.isArray(g) ? {w: g[0], fr: g[1]} : g); }
+function sentenceOf(body, word) {
+  const s = stem(lexToks(word)[0] || word); if (!s) return '';
+  const sents = String(body || '').replace(/\n+/g, ' ').match(/[^.!?…]+[.!?…]+["”’]*|[^.!?…]+$/g) || [];
+  const hit = sents.find(x => (x.match(/[A-Za-z]+(?:['’][A-Za-z]+)*/g) || []).some(t => stem(t) === s));
+  return hit ? hit.trim() : '';
+}
+const srcOf = B => B.text ? B.text.title : (B.titleFr || B.title);
+const cardData = (B, c) => ({en: c.f, fr: c.b, x: c.x || '', e: c.e || '', s: B.subject, src: srcOf(B)});
+const glossData = (B, g) => ({en: g.w, fr: g.fr, x: g.x || '', e: sentenceOf(B.text && B.text.body, g.w), s: B.subject, src: B.text ? B.text.title : ''});
+function lexAdd(id, data, st) {
+  let e = S.lex[id];
+  if (!e) return (S.lex[id] = Object.assign({en: '', fr: '', x: '', e: '', s: 'english', src: '', d: today(), st: st || 'new', look: 0, miss: 0}, data));
+  ['en', 'fr', 'x', 'e', 'src'].forEach(k => { if (!e[k] && data && data[k]) e[k] = data[k]; });
+  return e;
+}
+function lexRef(B, id) {
+  if (S.lex[id]) return S.lex[id];
+  const c = ((B && B.cards) || []).find(x => x.id === id); if (c) return lexAdd(id, cardData(B, c));
+  const g = glossOf(B).find(x => !x.k && 'w:' + wnorm(x.w) === id); if (g) return lexAdd(id, glossData(B, g));
+  const d = S.deck[id]; if (d && d.k === 't') return lexAdd(id, {en: d.f, fr: d.b, s: d.s || 'english'});
+  const k = id.startsWith('w:') ? id.slice(2) : ''; const w = k && LX && LX.words && LX.words[k];
+  if (w) return lexAdd(id, {en: w.en || k, fr: w.fr, x: w.x || '', e: w.e || (B && B.text ? sentenceOf(B.text.body, k) : ''), s: B ? B.subject : 'english', src: B ? srcOf(B) : ''});
+  return null;
+}
+function lexAddBlock(B) {
+  (B.cards || []).forEach(c => lexAdd(c.id, cardData(B, c)));
+  glossOf(B).forEach(g => { if (g.k) lexRef(B, g.k); else lexAdd('w:' + wnorm(g.w), glossData(B, g)); });
+}
+function lexHard(id, why) {
+  const e = S.lex[id]; if (!e) return;
+  if (why === 'look') e.look = (e.look || 0) + 1; if (why === 'miss') e.miss = (e.miss || 0) + 1;
+  if (e.st !== 'pending') e.st = 'hard'; e.h = today();
+  if (e.fr) { const d = S.deck[id]; if (d) { d.box = 1; if (d.due > today()) d.due = today(); } else S.deck[id] = {k: 't', f: e.en, b: e.fr, s: e.s, box: 1, due: today(), n: 0, ok: 0}; }
+}
+function lexStatus(id) { const e = S.lex[id]; if (!e) return 'new'; if (e.st === 'pending' || e.st === 'hard' || e.st === 'ok') return e.st; const d = S.deck[id]; return d && d.box >= 3 ? 'ok' : 'new'; }
+function lexMatch(B, token) {
+  const s = stem(token); if (!s || s.length < 3) return null;
+  for (const g of glossOf(B)) if (lexHit(g.w, s)) return g.k || 'w:' + wnorm(g.w);
+  for (const c of (B.cards || [])) if (lexHit(c.f, s)) return c.id;
+  for (const id of Object.keys(S.lex)) { const e = S.lex[id]; if (e.fr && lexHit(e.en, s)) return id; }
+  if (LX && LX.words) for (const k of Object.keys(LX.words)) if (lexHit(k, s) || lexHit(LX.words[k].en || '', s)) return 'w:' + k;
+  return null;
+}
+function fillPending() {
+  if (!LX || !LX.words) return; let ch = false;
+  Object.keys(S.lex).forEach(id => {
+    const e = S.lex[id]; if (e.st !== 'pending') return;
+    const s = stem(e.en); const k = Object.keys(LX.words).find(k => lexHit(k, s) || lexHit(LX.words[k].en || '', s)); if (!k) return;
+    const w = LX.words[k]; Object.assign(e, {en: w.en || e.en, fr: w.fr, x: w.x || '', e: w.e || e.e, st: 'hard'}); lexHard(id); ch = true;
+  });
+  if (ch) save();
+}
+async function loadLexicon() { try { LX = await getJSON('content/lexicon.json?v=' + encodeURIComponent(CI ? CI.v : Date.now())); cset('lx', LX); } catch (e) {} fillPending(); return LX; }
+async function lexBackfill() {
+  let ch = false;
+  for (const sid of Object.keys(S.sessions)) {
+    const rec = S.sessions[sid]; const done = Object.keys(rec.blocks || {}).filter(b => rec.blocks[b].done && !b.startsWith('rev-')); if (!done.length) continue;
+    const sess = await loadSession(sid); if (!sess) continue;
+    sess.blocks.filter(B => done.includes(B.id) && (B.cards || []).some(c => !S.lex[c.id])).forEach(B => { lexAddBlock(B); ch = true; });
+  }
+  if (ch) { save(); if (V.view === 'lex') render(); }
+}
+async function contentLex() {
+  const map = {};
+  for (const m of (CI ? CI.sessions : [])) { const sess = await loadSession(m.id); if (!sess) continue; sess.blocks.forEach(B => { (B.cards || []).forEach(c => { map[c.id] = cardData(B, c); }); glossOf(B).forEach(g => { if (!g.k) map['w:' + wnorm(g.w)] = glossData(B, g); }); }); }
+  return map;
+}
+async function hydrateLex(raw, ask) {
+  const out = {}; if (!raw) return out; const codes = {n: 'new', h: 'hard', o: 'ok', p: 'pending'}; let map = null;
+  for (const id of Object.keys(raw)) {
+    const v = raw[id];
+    if (!Array.isArray(v)) { out[id] = v; continue; }
+    const base = {st: codes[v[0]] || 'new', look: v[1] || 0, miss: v[2] || 0, d: v[3] || today()};
+    if (base.st === 'pending') { const a = (ask || []).find(x => 'w:' + wnorm(x[0]) === id); out[id] = Object.assign({en: a ? a[0] : id.slice(2), fr: '', x: '', e: a ? a[1] : '', src: a ? a[2] : '', s: (a && a[3]) || 'english'}, base); continue; }
+    if (!map) map = await contentLex();
+    let data = map[id]; const k = id.startsWith('w:') ? id.slice(2) : '';
+    if (!data && k && LX && LX.words && LX.words[k]) { const w = LX.words[k]; data = {en: w.en || k, fr: w.fr, x: w.x || '', e: w.e || '', s: 'english', src: ''}; }
+    if (data) out[id] = Object.assign({}, data, base);
+  }
+  return out;
+}
+function tapText(body, tapped) {
+  return String(body || '').split(/\n+/).map(p => '<p>' + p.split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/).map((t, i) => i % 2 ? `<span class="w${tapped.includes(stem(t)) ? ' on' : ''}" data-a="word" data-v="${esc(t)}">${esc(t)}</span>` : esc(t)).join('') + '</p>').join('');
+}
+function qOpen() { if (!P) return false; const st = curBlock().steps[P.s]; return !!st && QTYPES.includes(st.type) && !P.st.done; }
+function markWords(s, on) { document.querySelectorAll('.w').forEach(w => { if (stem(w.dataset.v) === s) w.classList.toggle('on', on); }); }
+const lexKey = t => wnorm(t).replace(/^(to|a|an|the) /, '') || t;
+function lexAll() { return Object.keys(S.lex).map(id => Object.assign({id, stt: lexStatus(id)}, S.lex[id])); }
+function hl(text, en) { const ss = lexToks(en).map(stem); return String(text).split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/).map((t, i) => i % 2 && ss.includes(stem(t)) ? `<b>${esc(t)}</b>` : esc(t)).join(''); }
+function lexRows() {
+  const all = lexAll(); const q = wnorm(V.lq || ''); const per = 6; let list;
+  if (q) list = all.filter(e => wnorm(e.en).includes(q) || wnorm(e.fr).includes(q)).sort((a, b) => lexKey(a.en).localeCompare(lexKey(b.en)));
+  else if (V.lf === 'hard') list = all.filter(e => e.stt === 'hard' || e.stt === 'pending').sort((a, b) => (b.h || b.d).localeCompare(a.h || a.d) || ((b.look || 0) + (b.miss || 0)) - ((a.look || 0) + (a.miss || 0)));
+  else list = all.sort((a, b) => lexKey(a.en).localeCompare(lexKey(b.en)));
+  const pages = Math.max(1, Math.ceil(list.length / per)); if (V.page >= pages) V.page = pages - 1; if (V.page < 0) V.page = 0;
+  const badge = e => e.stt === 'hard' ? '<span class="lxb h">À revoir</span>' : e.stt === 'pending' ? '<span class="lxb p">En attente</span>' : e.stt === 'ok' ? `<span class="lxb o">${ico('check', 11, '#1E1035', 3.2)} Acquis</span>` : '';
+  const rows = list.slice(V.page * per, V.page * per + per).map(e => `<button class="lxr" data-a="lexOpen" data-v="${esc(e.id)}"><span class="lxi">${ico((SUBJ[e.s] || SUBJ.english).i, 16, '#1E1035', 2.2)}</span><span class="lxw"><b>${esc(e.en)}</b><i>${esc(e.fr || 'explication en attente')}</i></span>${badge(e)}</button>`).join('');
+  const empty = !all.length ? `<div class="tip">Ton lexique se remplit à chaque track terminé : les mots clés et les mots difficiles des textes. Dans un texte, <b>touche un mot</b> qui te bloque pour l'ajouter. Les mots que tu cherches ou que tu rates passent en « À revoir » et reviennent dans tes révisions jusqu'à ce que tu les maîtrises.</div>`
+    : !list.length ? `<div class="tip">${q ? 'Aucun mot ne correspond.' : 'Rien à revoir pour l\'instant. Bravo !'}</div>` : '';
+  return `<div class="lxl">${rows}</div>${empty}${pages > 1 ? `<div class="pager"><button class="ib" data-a="page" data-v="-1" aria-label="Page précédente">${ico('back', 18, '#1E1035', 2.6)}</button><span>${V.page + 1} / ${pages}</span><button class="ib" data-a="page" data-v="1" aria-label="Page suivante">${ico('next', 18, '#1E1035', 2.6)}</button></div>` : ''}`;
+}
+function renderLex() {
+  const all = lexAll(); const hard = all.filter(e => e.stt === 'hard' || e.stt === 'pending').length; const rev = all.filter(e => e.stt === 'hard' && e.fr).length;
+  if (!V.lf) V.lf = hard ? 'hard' : 'all';
+  app.innerHTML = `<div class="fit"><div class="fitin">
+    <div class="hrow"><div class="hl"><div class="k">TON LEXIQUE</div><h1 class="bh big">${all.length} mot${all.length > 1 ? 's' : ''}</h1></div>${rev ? `<button class="btn pri lxgo" data-a="lexReview">${ico('play', 15, '#fff', 2.4)} Réviser ${rev}</button>` : ''}</div>
+    ${all.length ? `<div class="lxtabs"><button class="${V.lf === 'hard' ? 'on' : ''}" data-a="lexF" data-v="hard">À revoir · ${hard}</button><button class="${V.lf === 'all' ? 'on' : ''}" data-a="lexF" data-v="all">Tous · ${all.length}</button></div>
+    <label class="lxs">${ico('search', 16, '#5B4E77', 2.4)}<input id="lxq" type="search" enterkeyhint="search" placeholder="Chercher (anglais ou français)" value="${esc(V.lq || '')}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Chercher un mot"></label>` : ''}
+    <div id="lxbox">${lexRows()}</div>
+  </div></div>${nav('lex')}`;
+}
+function lexSheet(id, again) {
+  const e = S.lex[id]; if (!e) return; const stt = lexStatus(id); const sj = SUBJ[e.s] || SUBJ.english;
+  if (!again) { S.lexViews = (S.lexViews || 0) + 1; save(); }
+  const why = [e.look ? `cherché ${e.look} fois` : '', e.miss ? `${e.miss} erreur${e.miss > 1 ? 's' : ''}` : ''].filter(Boolean).join(', ');
+  const status = stt === 'pending' ? 'Tu as demandé ce mot : son explication arrive après ton prochain bilan.' : stt === 'hard' ? `À revoir${why ? ' (' + why + ')' : ''} : il revient dans tes révisions jusqu'à ce que tu le maîtrises.` : stt === 'ok' ? 'Acquis. Il reviendra de temps en temps pour ne pas l\'oublier.' : 'Dans tes révisions.';
+  openSheet(`<div class="shh"><h2 class="bh">${esc(e.en)}</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div>
+    <div class="lxmeta"><span>${esc(sj.fr)}${e.src ? ' · ' + esc(e.src) : ''}</span>${hasVoice('en') ? `<button class="say2" data-a="lexSay" data-v="${esc(id)}">${ico('sound', 14, '#1E1035', 2.4)} écouter</button>` : ''}</div>
+    ${e.fr ? `<div class="lxfr">${esc(e.fr)}</div>` : ''}
+    ${e.x ? `<div class="lxx"><span class="k">CE QUE ÇA VEUT DIRE</span><p>${esc(e.x)}</p></div>` : ''}
+    ${e.e ? `<div class="lxx"><span class="k">EXEMPLE</span><p class="lxe">${hl(e.e, e.en)}</p></div>` : ''}
+    <div class="small">${status}</div>
+    <div class="lxbtns">${stt === 'pending' ? `<button class="btn ghost" data-a="lexDel" data-v="${esc(id)}">Retirer de mon lexique</button>` : `<button class="btn ghost${stt === 'hard' ? ' on' : ''}" data-a="lexHardBtn" data-v="${esc(id)}">À revoir</button><button class="btn pri" data-a="lexOkBtn" data-v="${esc(id)}">${ico('check', 18, '#fff', 3)} Je l'ai compris</button>`}</div>`);
+}
+
 /* ---------- player rendering ---------- */
 function renderPlayer() {
   const B = curBlock(); const st = B.steps[P.s]; const subj = subjOf(B);
   const real = B.steps.length - 2;
   const pos = Math.min(Math.max(P.s, 0), real);
   const segs = B.steps.slice(1, -1).map((x, i) => `<i class="${i < pos - 1 ? 'd' : (i === pos - 1 ? 'c' : '')}"></i>`).join('');
-  const kickL = B.subject === 'review' ? 'ENCORE · RÉVISION EXPRESS' : `TRACK ${pad2(P.b + 1)} · ${subj.n.toUpperCase()}`;
+  const kickL = B.subject === 'review' ? (P.lexOnly ? 'LEXIQUE · MOTS À REVOIR' : 'ENCORE · RÉVISION EXPRESS') : `TRACK ${pad2(P.b + 1)} · ${subj.n.toUpperCase()}`;
   const kick = `<div class="kick"><span class="s">${kickL}</span>${textBtn(B, st)}<span class="m">${st.type === 'intro' ? '≈ ' + (B.minutes || 25) + ' min' : st.type === 'end' ? '' : pos + ' / ' + real}</span></div>`;
   const r = renderStep(B, st, kick);
   app.innerHTML = `<div class="ptop"><button class="ib" data-a="quit" aria-label="Quitter (ta progression est gardée)">${ico('x', 20, '#1E1035', 2.6)}</button><div class="segs" style="grid-template-columns:repeat(${Math.max(1, real)},minmax(0,1fr))">${segs}</div><div class="tmr" id="tmr">${mmss(elapsed())}</div></div>
@@ -625,7 +805,7 @@ function ptRow(p, i) { const pro = /^\+\s/.test(p), con = /^[-–]\s/.test(p); c
 function renderStep(B, st, kick) {
   const t = st.type;
   if (t === 'intro') {
-    const line = B.subject === 'review' ? 'On révise les mots et notions des jours d\'avant, et quelques mots d\'arabe. Réponds sans stresser !' : pick(['Ready ? On y va, 화이팅 !', 'Concentration maximale, tu vas gérer !', 'Un track à la fois. C\'est parti !'], B.id);
+    const line = B.subject === 'review' ? (P.lexOnly ? 'On revoit les mots de ton lexique marqués « À revoir ». Prends ton temps.' : 'On révise les mots et notions des jours d\'avant, et quelques mots d\'arabe. Réponds sans stresser !') : pick(['Ready ? On y va, 화이팅 !', 'Concentration maximale, tu vas gérer !', 'Un track à la fois. C\'est parti !'], B.id);
     const goals = (B.goalsFr || []).map((g, i) => `<div class="pt"><span class="n">${i + 1}</span><span>${esc(g)}</span></div>`).join('');
     return {body: `${kick}<h2 class="t">${esc(B.title)}</h2>${B.titleFr && B.titleFr !== B.title ? `<div class="sub">${esc(B.titleFr)}</div>` : ''}${goals ? `<div class="pts"><div class="bh" style="color:#C8F542;font-size:.9em">AUJOURD'HUI</div>${goals}</div>` : ''}<div class="say">${bibi('ok')}<div class="bub"><p>${esc(line)}</p></div></div>`, bar: contBtn('C\'EST PARTI')};
   }
@@ -636,10 +816,8 @@ function renderStep(B, st, kick) {
       bar: `<button class="btn ghost ${flagged ? 'on' : ''}" data-a="flag">${flagged ? 'Noté !' : 'Pas compris'}</button><button class="btn pri bh grow" data-a="next">SUIVANT ${ico('next', 18, '#fff', 3)}</button>`};
   }
   if (t === 'read') {
-    const tx = B.text || {title: '', body: ''};
-    const paras = String(tx.body).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('');
-    const gl = tx.gloss && P.st.gl;
-    return {body: `${kick}<div class="extract"><h3>${esc(tx.title)}</h3>${paras}</div>${tx.gloss ? `<button class="tbtn" data-a="gloss">${gl ? 'Masquer le vocabulaire' : 'Mots difficiles (FR)'}</button>` : ''}${gl ? `<div class="gloss">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`, bar: contBtn('J\'AI LU')};
+    const tx = B.text || {title: '', body: ''}; const gl = glossOf(B);
+    return {body: `${kick}<div class="extract"><h3>${esc(tx.title)}</h3>${tapText(tx.body, P.st.tw || [])}</div><div class="rrow">${gl.length ? `<button class="tbtn" data-a="gloss">Mots difficiles</button>` : ''}<span class="rhint">Un mot te bloque ? Touche-le.</span></div>`, bar: contBtn('J\'AI LU')};
   }
   if (t === 'mcq' || t === 'tf') {
     const opts = t === 'tf' ? ['True', 'False'] : st.options; const ans = t === 'tf' ? (st.answer ? 0 : 1) : st.answer;
@@ -701,7 +879,7 @@ function renderStep(B, st, kick) {
     else if (st.dir === 0) prompt = `<div class="prompt"><span class="pw">${esc(d.f)}</span>${hasVoice('en') ? `<button class="say2" data-a="sayen" data-v="${esc(st.cid)}">${ico('sound', 14, '#1E1035', 2.4)} écouter</button>` : ''}</div><h2 class="q">Ça veut dire…</h2>`;
     else prompt = `<div class="prompt"><span class="pm">${esc(d.b)}</span></div><h2 class="q">Quel est le mot anglais ?</h2>`;
     const btns = st.opts.map((o, k) => { let cls = ''; if (done) cls = k === st.ans ? 'ok' : (k === P.st.pick ? 'ko' : 'dim'); const mark = done && k === st.ans ? ico('check', 20, '#fff', 3) : done && k === P.st.pick ? ico('x', 18, '#D6156A', 3) : ''; return `<button class="opt ${cls}" data-a="rpick" data-v="${k}" ${done ? 'disabled' : ''}><span class="L">${'ABCD'[k]}</span><span class="ox">${esc(o)}</span>${mark}</button>`; }).join('');
-    const fb = done ? `<div class="say">${bibi(P.st.ok ? 'ok' : 'ko')}<div class="bub ${P.st.ok ? 'ok' : 'ko'}"><p class="hd">${P.st.ok ? 'Correct! +5 XP' : 'Remember: ' + esc(st.opts[st.ans])}</p></div></div>` : '';
+    const fb = done ? `<div class="say">${bibi(P.st.ok ? 'ok' : 'ko')}<div class="bub ${P.st.ok ? 'ok' : 'ko'}"><p class="hd">${P.st.ok ? 'Correct! +5 XP' : 'Remember: ' + esc(st.opts[st.ans])}</p>${!P.st.ok && S.lex[st.cid] && S.lex[st.cid].x ? `<p>${esc(S.lex[st.cid].x)}</p>` : ''}</div></div>` : '';
     return {body: `${kick}${prompt}<div class="opts">${btns}</div>${fb}`, bar: done ? contBtn() : `<button class="btn ghost" data-a="rskip">Je ne sais pas</button>`};
   }
   if (t === 'end') {
@@ -766,13 +944,14 @@ async function unpack(code) {
   if (m[1] === 'G') { const st = new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip')); return JSON.parse(await new Response(st).text()); }
   return JSON.parse(new TextDecoder().decode(bin));
 }
-function stateSnapshot(full) { const deck = {}; Object.keys(S.deck).forEach(id => { const d = S.deck[id]; deck[id] = full ? d : [d.box, d.due, d.n, d.ok]; }); return {xp: S.xp, streak: S.streak, deck, cards: S.cards, arIdx: S.arIdx, done: Object.keys(S.sessions).filter(isDone)}; }
-async function hydrateDeck(raw) {
+function stateSnapshot(full) { const deck = {}; Object.keys(S.deck).forEach(id => { const d = S.deck[id]; deck[id] = full ? d : [d.box, d.due, d.n, d.ok]; }); const lex = {}; const ask = []; Object.keys(S.lex).forEach(id => { const e = S.lex[id]; if (full) { lex[id] = e; return; } lex[id] = [{new: 'n', hard: 'h', ok: 'o', pending: 'p'}[e.st] || 'n', e.look || 0, e.miss || 0, e.d]; if (e.st === 'pending') ask.push([e.en, e.e || '', e.src || '', e.s || '']); }); return {xp: S.xp, streak: S.streak, deck, cards: S.cards, arIdx: S.arIdx, done: Object.keys(S.sessions).filter(isDone), lex, ask, lexViews: S.lexViews || 0}; }
+async function hydrateDeck(raw, lex) {
   const out = {};
   for (const id of Object.keys(raw || {})) {
     const v = raw[id];
     if (!Array.isArray(v)) { out[id] = v; continue; }
     const base = {box: v[0], due: v[1], n: v[2], ok: v[3]};
+    if (id.startsWith('w:')) { const e = (lex && lex[id]) || S.lex[id]; if (e && e.fr) out[id] = Object.assign({k: 't', f: e.en, b: e.fr, s: e.s}, base); continue; }
     if (id.startsWith('ar:')) { if (!AR) await loadArabic(); const w = AR && AR.words.find(x => x.id === id); if (w) out[id] = Object.assign({k: 'ar', ar: w.ar, tr: w.tr, f: w.fr, b: w.fr, en: w.en}, base); continue; }
     const bid = id.split(':')[0]; const meta = CI && CI.sessions.find(x => (x.blocks || []).some(b => b.id === bid)); if (!meta) continue;
     const sess = await loadSession(meta.id); const blk = sess && sess.blocks.find(b => b.id === bid); const c = blk && (blk.cards || []).find(x => x.id === id);
@@ -794,6 +973,12 @@ async function bilan(sid) {
   blocks.forEach(b => { const r = rec.blocks[b.id] || {}; b.steps.forEach(st => { if (st.type === 'write' && r.w && r.w[st.id]) { const w = r.w[st.id]; writes.push(`• ${subjOf(b).fr} — ${st.q}\n« ${w.text} »\n(auto-évaluation : ${w.checks.filter(Boolean).length}/${(st.checks || []).length})`); } if (st.type === 'card' && (r.flags || []).includes(st.id)) flags.push(`${subjOf(b).fr} : « ${st.title} »`); }); });
   if (writes.length) { L.push(''); L.push('SES RÉPONSES ÉCRITES'); writes.forEach(w => L.push(w)); }
   if (flags.length) { L.push(''); L.push('Notions signalées « pas compris » : ' + flags.join(' ; ')); }
+  const lxIds = Object.keys(S.lex);
+  if (lxIds.length) {
+    const hard = lxIds.filter(id => lexStatus(id) === 'hard').map(id => S.lex[id].en); const ask = lxIds.filter(id => S.lex[id].st === 'pending').map(id => S.lex[id].en);
+    L.push(''); L.push(`LEXIQUE : ${lxIds.length} mots · ${hard.length} à revoir${hard.length ? ' : ' + hard.slice(0, 15).join(', ') + (hard.length > 15 ? '…' : '') : ''}`);
+    if (ask.length) L.push('Mots demandés dans les textes (explication à venir) : ' + ask.join(', '));
+  }
   const data = {v: 1, app: VERSION, cv: CI.v, sid, n: meta.n, name, started: rec.started, finished: rec.finished, blocks: rec.blocks, state: stateSnapshot(false)};
   const code = await pack(data);
   L.push(''); L.push('— Pour Claude (ne pas modifier) —'); L.push('SETLIST-DATA v1'); L.push(code);
@@ -855,8 +1040,16 @@ function settingsSheet() {
     <button class="btn ghost" data-a="reset" style="box-shadow:inset 0 0 0 2px #D6156A;color:#D6156A">Tout effacer</button>`);
 }
 function textSheet() {
-  const B = curBlock(); const tx = B.text || {title: '', body: ''};
-  openSheet(`<div class="shh"><h2 class="bh">${esc(tx.title)}</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div><div class="extract" style="font-size:16px">${String(tx.body).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>${tx.gloss ? `<button class="tbtn" style="font-size:16px" data-a="sgloss">${V.gl ? 'Masquer le vocabulaire' : 'Mots difficiles (FR)'}</button>` : ''}${tx.gloss && V.gl ? `<div class="gloss" style="font-size:16px">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`);
+  const B = curBlock(); const tx = B.text || {title: '', body: ''}; const gl = glossOf(B); const gr = V.gr || []; const locked = qOpen();
+  const chips = !locked && V.gl ? `<div class="gloss" style="font-size:16px">${gl.map((g, i) => `<button class="gch ${gr.includes(i) ? 'on' : ''}" data-a="gl" data-v="${i}">${esc(g.w)}${gr.includes(i) ? ` <i>· ${esc(g.fr)}</i>` : ''}</button>`).join('')}</div>` : '';
+  openSheet(`<div class="txsh"></div><div class="shh"><h2 class="bh">${esc(tx.title)}</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div><div class="extract" style="font-size:16px">${tapText(tx.body, V.tw || [])}</div><div class="rrow" style="font-size:16px">${!locked && gl.length ? `<button class="tbtn" data-a="sgloss">${V.gl ? 'Masquer la liste' : 'Mots difficiles'}</button>` : ''}<span class="rhint">${locked ? 'Touche un mot pour l\'ajouter à ton lexique. Les traductions s\'affichent après ta réponse.' : 'Un mot te bloque ? Touche-le.'}</span></div>${chips}`);
+}
+function glossSheet() {
+  const B = curBlock(); const gl = glossOf(B); const gr = P.st.gr || [];
+  openSheet(`<div class="shh"><h2 class="bh">Mots difficiles</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div>
+    <div class="small">Touche un mot pour voir sa traduction : il rejoint ton lexique, avec son explication.</div>
+    <div class="gloss" style="font-size:20px">${gl.map((g, i) => `<button class="gch ${gr.includes(i) ? 'on' : ''}" data-a="gl" data-v="${i}">${esc(g.w)}${gr.includes(i) ? ` <i>· ${esc(g.fr)}</i>` : ''}</button>`).join('')}</div>
+    <button class="btn pri" data-a="closeSheet">Revenir au texte</button>`);
 }
 function endSheet(sid) {
   const meta = CI.sessions.find(s => s.id === sid); const rec = recOf(sid); const sc = scoreOf(sid);
@@ -897,7 +1090,7 @@ const act = {
     const code = document.getElementById('s-code').value;
     try {
       const d = await unpack(code); const st = d.state; if (!st) throw new Error('state');
-      S.xp = Math.max(S.xp, st.xp || 0); S.streak = st.streak || S.streak; S.deck = Object.assign({}, await hydrateDeck(st.deck), S.deck); S.arIdx = Math.max(S.arIdx, st.arIdx || 0);
+      S.xp = Math.max(S.xp, st.xp || 0); S.streak = st.streak || S.streak; const lx = await hydrateLex(st.lex, st.ask); S.lex = Object.assign({}, lx, S.lex); S.lexViews = Math.max(S.lexViews || 0, st.lexViews || 0); S.deck = Object.assign({}, await hydrateDeck(st.deck, lx), S.deck); S.arIdx = Math.max(S.arIdx, st.arIdx || 0); fillPending();
       (st.cards || []).forEach(c => { if (!S.cards.some(x => x.id === c.id)) S.cards.push(c); });
       if (d.sessions) Object.keys(d.sessions).forEach(k => { if (!S.sessions[k] || !isDone(k)) S.sessions[k] = d.sessions[k]; });
       (st.done || []).forEach(id => { if (!isDone(id)) S.sessions[id] = Object.assign({blocks: {}}, S.sessions[id] || {}, {status: 'done', finished: S.sessions[id] && S.sessions[id].finished || new Date().toISOString(), bilan: new Date().toISOString()}); });
@@ -917,9 +1110,46 @@ const act = {
   },
   fr() { P.st.fr = !P.st.fr; if (P.st.fr) blockRec().fr++; save(); render(); },
   flag() { const st = curBlock().steps[P.s]; const r = blockRec(); const i = r.flags.indexOf(st.id); if (i < 0) { r.flags.push(st.id); toast('Noté : on y reviendra.'); } else r.flags.splice(i, 1); save(); render(); },
-  text() { V.gl = false; textSheet(); },
-  gloss() { P.st.gl = !P.st.gl; if (P.st.gl) blockRec().fr++; save(); render(); },
-  sgloss() { V.gl = !V.gl; if (V.gl && P) { blockRec().fr++; save(); } textSheet(); },
+  text() { const key = P.b + ':' + P.s; if (V.twKey !== key) { V.twKey = key; V.tw = []; V.gr = []; } V.gl = false; textSheet(); },
+  gloss() { glossSheet(); },
+  sgloss() { V.gl = !V.gl; textSheet(); },
+  gl(v, el) {
+    if (!P) return; const B = curBlock(); const i = Number(v); const g = glossOf(B)[i]; if (!g) return;
+    const inText = !!el.closest('.sh') && !!sheetEl.querySelector('.txsh'); const list = inText ? (V.gr || (V.gr = [])) : (P.st.gr || (P.st.gr = []));
+    if (!list.includes(i)) {
+      list.push(i); blockRec().fr++;
+      const id = g.k || 'w:' + wnorm(g.w); if (!lexRef(B, id)) lexAdd(id, glossData(B, g)); lexHard(id, 'look');
+      const tw = inText ? (V.tw || (V.tw = [])) : (P.st.tw || (P.st.tw = [])); lexToks(g.w).forEach(t => { const x = stem(t); if (!tw.includes(x)) tw.push(x); if (!inText) markWords(x, true); });
+      save();
+    }
+    if (inText) textSheet(); else glossSheet();
+  },
+  word(v, el) {
+    if (!P) return; const B = curBlock(); if (!B.text) return;
+    const s = stem(v); const w = wnorm(v); if (!s || s.length < 3 || STOP.has(w)) return;
+    const inSheet = !!el.closest('.sh') && !!sheetEl.querySelector('.txsh'); const tw = inSheet ? (V.tw || (V.tw = [])) : (P.st.tw || (P.st.tw = []));
+    const locked = inSheet && qOpen();
+    const id = lexMatch(B, v); const e = id && lexRef(B, id);
+    if (e && e.fr) {
+      if (!tw.includes(s)) { tw.push(s); lexHard(id, 'look'); if (!locked) blockRec().fr++; }
+      markWords(s, true); save();
+      toast(locked ? `« ${v} » est dans ton lexique : tu verras son sens après ta réponse.` : `${e.en} → ${e.fr}`, 4500);
+      return;
+    }
+    const pid = 'w:' + w; const ex = S.lex[pid];
+    if (ex && ex.st === 'pending' && tw.includes(s)) { delete S.lex[pid]; tw.splice(tw.indexOf(s), 1); markWords(s, false); save(); toast(`« ${v} » retiré de ton lexique`); return; }
+    if (!ex) lexAdd(pid, {en: w, e: sentenceOf(B.text.body, v), s: B.subject, src: B.text.title, look: 1}, 'pending');
+    if (!tw.includes(s)) tw.push(s);
+    markWords(s, true); save();
+    toast(`« ${v} » ajouté à ton lexique : son explication arrive après ton bilan.`, 4500);
+  },
+  lexF(v) { V.lf = v; V.page = 0; render(); },
+  lexOpen(v) { lexSheet(v); },
+  lexSay(v) { const e = S.lex[v]; if (e) speak(e.en.replace(/\(.*?\)/g, ''), 'en-GB'); },
+  lexHardBtn(v) { lexHard(v, 'self'); save(); lexSheet(v, true); if (V.view === 'lex') render(); toast('À revoir : il revient dès ta prochaine révision.'); },
+  lexOkBtn(v) { const e = S.lex[v]; if (e) { e.st = 'ok'; save(); } closeSheet(); if (V.view === 'lex') render(); toast('Bien joué ! Il reviendra de temps en temps en révision.'); },
+  lexDel(v) { delete S.lex[v]; save(); closeSheet(); if (V.view === 'lex') render(); },
+  lexReview() { startFree('lex'); },
   pick(v) { const st = curBlock().steps[P.s]; if (P.st.done) return; const i = Number(v); const ans = st.type === 'tf' ? (st.answer ? 0 : 1) : st.answer; result(st, i === ans, i); },
   skip() { const st = curBlock().steps[P.s]; if (P.st.done) return; P.st.skip = true; result(st, false, st.type === 'input' ? '' : -1); },
   check() {
@@ -966,6 +1196,7 @@ function result(st, ok, answer) {
   P.st.done = true; P.st.ok = ok; P.st.pick = answer;
   const r = blockRec(); if (!r.res[st.id]) r.res[st.id] = {ok: ok ? 1 : 0, a: answer};
   if (ok) { P.combo++; addXP(10); } else P.combo = 0;
+  if (!ok && st.lex && !P.free) { const B = curBlock(); st.lex.forEach(id => { if (lexRef(B, id)) lexHard(id, 'miss'); }); }
   save(); render();
 }
 function rq(k) {
@@ -973,6 +1204,7 @@ function rq(k) {
   const ok = k === st.ans; P.st.done = true; P.st.ok = ok; P.st.pick = k;
   const d = S.deck[st.cid]; const t = today();
   d.n++; if (ok) { d.ok++; d.box = Math.min(5, d.box + 1); d.due = addDays(t, BOX[d.box - 1]); addXP(5); } else { d.box = 1; d.due = addDays(t, 1); }
+  const lx = S.lex[st.cid]; if (lx) { if (!ok) { lx.miss = (lx.miss || 0) + 1; if (lx.st !== 'pending') lx.st = 'hard'; lx.h = t; } else if (lx.st === 'hard' && d.box >= 3) lx.st = 'ok'; }
   const r = blockRec(); r.items = r.items || []; if (!r.items.some(x => x[0] === st.cid)) r.items.push([st.cid, ok ? 1 : 0]);
   save(); render();
 }
@@ -990,6 +1222,7 @@ document.addEventListener('click', e => {
   render();
   await loadIndex();
   loadArabic();
+  loadLexicon().then(() => lexBackfill());
   if (V.view !== 'player') render();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();

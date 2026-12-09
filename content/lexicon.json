@@ -1,0 +1,160 @@
+{
+ "v": "2026-12-09.3",
+ "words": {
+  "thicken": {
+   "en": "to thicken",
+   "fr": "épaissir, s'épaissir",
+   "x": "Devenir plus épais ou plus dense. Ici, le bleu du ciel se change en une brume lourde."
+  },
+  "sour": {
+   "en": "sour",
+   "fr": "aigre, acide",
+   "x": "Au goût : acide, comme le citron ou le lait tourné. Au figuré : désagréable, qui a mal tourné (une ambiance, une relation)."
+  },
+  "shrank": {
+   "en": "shrank (to shrink)",
+   "fr": "rétrécit (rétrécir)",
+   "x": "Passé de « to shrink » : devenir plus petit. Le soleil paraît plus petit et plus faible."
+  },
+  "roar": {
+   "en": "a roar",
+   "fr": "un rugissement, un grondement",
+   "x": "Le cri du lion, ou un bruit très fort et grave : un moteur, une tempête, une foule."
+  },
+  "hiss": {
+   "en": "a hiss",
+   "fr": "un sifflement",
+   "x": "Le bruit d'un serpent, de la vapeur ou d'un pneu qui se dégonfle : un son discret mais menaçant."
+  },
+  "exhale": {
+   "en": "to exhale",
+   "fr": "expirer, souffler",
+   "x": "Faire sortir l'air de ses poumons ; le contraire de « to inhale » (inspirer)."
+  },
+  "hairline": {
+   "en": "hairline",
+   "fr": "très fin (comme un cheveu)",
+   "x": "Une « hairline crack » est une fissure si fine qu'on la voit à peine."
+  },
+  "crack": {
+   "en": "a crack",
+   "fr": "une fissure, une fente",
+   "x": "Une petite ouverture ou cassure dans une surface : une vitre, un mur, le sol."
+  },
+  "settle": {
+   "en": "to settle",
+   "fr": "se déposer, se poser",
+   "x": "Pour la poussière ou le sable : retomber et se déposer doucement. Pour une personne : s'installer."
+  },
+  "palm": {
+   "en": "palm",
+   "fr": "la paume ; le palmier",
+   "x": "Deux sens : l'intérieur de la main, ou le palmier (« palm tree »). Ici, elle pose la paume de sa main contre la vitre."
+  },
+  "erase": {
+   "en": "to erase",
+   "fr": "effacer",
+   "x": "Faire disparaître complètement, comme une gomme sur un dessin ou une éponge sur un tableau."
+  },
+  "chalk": {
+   "en": "chalk",
+   "fr": "la craie",
+   "x": "Le bâton blanc qui sert à écrire au tableau ; ses traces s'effacent d'un coup d'éponge."
+  },
+  "blow itself out": {
+   "en": "to blow itself out",
+   "fr": "s'épuiser, se calmer tout seul",
+   "x": "Se dit d'une tempête qui perd peu à peu sa force et s'arrête d'elle-même."
+  },
+  "grain": {
+   "en": "a grain",
+   "fr": "un grain",
+   "x": "Une toute petite particule (de sable, de sel, de riz). « Grain by grain » : grain après grain, très progressivement."
+  },
+  "glance": {
+   "en": "to glance",
+   "fr": "jeter un coup d'œil",
+   "x": "Regarder très vite, sans s'attarder. À ne pas confondre avec « to stare » (fixer longuement)."
+  },
+  "lace": {
+   "en": "a lace",
+   "fr": "un lacet ; la dentelle",
+   "x": "Le cordon qui ferme une chaussure (« shoelace »). Sans article, « lace » est aussi la dentelle."
+  },
+  "knot": {
+   "en": "a knot",
+   "fr": "un nœud",
+   "x": "Une boucle serrée faite avec une corde ou un lacet. Le « k » ne se prononce pas."
+  },
+  "studied": {
+   "en": "studied (to study)",
+   "fr": "examina, fixa du regard",
+   "x": "« To study » veut aussi dire regarder attentivement. « She studied the floor » : elle fixe le sol pour éviter les regards."
+  },
+  "clipboard": {
+   "en": "a clipboard",
+   "fr": "un porte-bloc",
+   "x": "La planchette à pince qui tient des feuilles : l'outil de ceux qui cochent des listes."
+  },
+  "rose": {
+   "en": "rose (to rise)",
+   "fr": "se leva (se lever)",
+   "x": "Passé irrégulier de « to rise » (se lever, monter) : rise, rose, risen. Rien à voir ici avec la fleur."
+  },
+  "smooth": {
+   "en": "to smooth",
+   "fr": "lisser",
+   "x": "Passer la main sur un tissu ou du papier pour enlever les plis. L'adjectif « smooth » veut dire lisse."
+  },
+  "cliff": {
+   "en": "a cliff",
+   "fr": "une falaise",
+   "x": "Une paroi de roche très haute et abrupte, souvent au bord de la mer."
+  },
+  "harbour": {
+   "en": "a harbour",
+   "fr": "un port",
+   "x": "Un abri pour les bateaux, protégé des vagues. Orthographe britannique ; en américain : « harbor »."
+  },
+  "gull": {
+   "en": "a gull",
+   "fr": "une mouette, un goéland",
+   "x": "L'oiseau de mer blanc et gris, aussi appelé « seagull »."
+  },
+  "curl": {
+   "en": "a curl",
+   "fr": "une boucle, un copeau enroulé",
+   "x": "Une forme enroulée sur elle-même, comme une boucle de cheveux ou de la peinture qui s'écaille en rouleaux."
+  },
+  "frame": {
+   "en": "a frame",
+   "fr": "un cadre, un encadrement",
+   "x": "Le cadre d'un tableau, ou l'encadrement d'une porte, contre lequel la porte vient taper."
+  },
+  "lower": {
+   "en": "to lower",
+   "fr": "baisser",
+   "x": "Faire descendre. « To lower your voice » : parler plus bas, souvent par prudence ou par respect."
+  },
+  "grief": {
+   "en": "grief",
+   "fr": "le chagrin, le deuil",
+   "x": "Une grande tristesse, surtout après la mort de quelqu'un. Faux ami : ce n'est pas un « grief » (un reproche)."
+  },
+  "polish": {
+   "en": "to polish",
+   "fr": "astiquer, faire briller",
+   "x": "Frotter un objet pour le rendre brillant. « Freshly polished » : qui vient d'être astiqué."
+  },
+  "thumbprint": {
+   "en": "a thumbprint",
+   "fr": "une empreinte de pouce",
+   "x": "La trace laissée par le bout du pouce sur une surface (« thumb » : pouce, « print » : trace)."
+  },
+  "tide": {
+   "en": "the tide",
+   "fr": "la marée",
+   "x": "Le mouvement de la mer qui monte et descend. « Low tide » : marée basse."
+  }
+ }
+}
