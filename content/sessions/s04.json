@@ -5,270 +5,287 @@
     {
       "id": "en-04",
       "subject": "english",
-      "title": "Writing a strong analysis paragraph",
-      "titleFr": "Écrire un bon paragraphe d'analyse",
+      "title": "Writing an analytical paragraph",
+      "titleFr": "Écrire un paragraphe d'analyse",
       "minutes": 25,
       "goalsFr": [
-        "Construire un paragraphe Point – Evidence – Explain",
-        "Zoomer sur un mot précis",
-        "Améliorer une réponse faible"
+        "Construire un paragraphe : idée précise, citation intégrée, explication, lien",
+        "Explorer un mot en profondeur, et proposer une autre lecture",
+        "Repérer et corriger les faiblesses d'une analyse"
       ],
       "text": {
-        "title": "The Storm",
-        "body": "The storm arrived without warning. One moment the sky over the desert was a calm, endless blue; the next, a brown wall of sand swallowed the horizon.\nThe wind hurled grit against the windows of the little station, and the old building groaned like a tired animal. Palm trees bowed low, as if begging the storm for mercy.\nInside, Mina pressed her face to the glass. The platform had vanished. Somewhere out there, the evening train was crawling towards them, its single yellow light trembling in the dark.\nShe held her breath.\nThe storm was not just weather any more. It was a living thing, and it was hungry.",
-        "gloss": [["swallowed", "engloutit"], ["hurled", "lançait violemment"], ["grit", "grains de sable"], ["groaned", "gémissait"], ["bowed", "s'inclinaient"], ["mercy", "pitié"], ["crawling", "rampait"], ["trembling", "tremblait"]]
+        "title": "The Shamal",
+        "body": "By noon the sky had curdled. The blue that had hung over the dunes all morning thickened into a sour, yellowish haze, and the sun shrank to a pale coin that gave no warmth. Then the shamal arrived — not with a roar but with a hiss, as though the desert itself were exhaling.\nSand needled the windows of the stranded bus. It found every seam and hairline crack, sifting in to settle on the seats in fine, patient drifts. The driver had stopped pretending to check his phone.\nNoor pressed her palm to the glass. Somewhere beyond it lay the highway, the city, her mother's kitchen with its stubborn smell of cardamom — all of it erased, as cleanly as chalk from a board.\n“It'll blow itself out,” someone said, too brightly.\nNobody answered. Outside, the storm went on rewriting the world, patiently, grain by grain.",
+        "gloss": [["curdled", "avait tourné (comme du lait), s'était caillé"], ["haze", "voile, brume"], ["shamal", "vent du nord-ouest qui soulève le sable dans le Golfe"], ["needled", "piquait comme des aiguilles"], ["stranded", "bloqué, immobilisé"], ["seam", "joint, jointure"], ["sifting", "s'infiltrant en fine poussière"], ["drifts", "petits amas (de sable)"], ["stubborn", "tenace, obstiné"], ["too brightly", "avec un entrain forcé"]]
       },
       "steps": [
         {
           "type": "card", "id": "en-04-c1", "figure": "pee",
-          "title": "The P–E–E paragraph", "titleFr": "Le paragraphe P–E–E",
-          "en": "A strong analysis paragraph has three parts:",
-          "fr": "Un bon paragraphe d'analyse a trois parties :",
+          "title": "The P–E–E–L paragraph", "titleFr": "Le paragraphe P–E–E–L",
+          "en": "A top-band analytical paragraph makes four moves:",
+          "fr": "Un excellent paragraphe d'analyse se construit en quatre temps :",
           "points": [
-            "**P – Point**: answer the question in one sentence → “The writer makes the storm seem dangerous.”",
-            "**E – Evidence**: a short quotation → “The wind hurled grit against the windows.”",
-            "**E – Explain**: what the words suggest, and the effect → “The verb ‘hurled’ suggests violence, as if the storm is attacking.”"
+            "**Point**: a precise, arguable claim that answers the question",
+            "**Evidence**: a short quotation **embedded** in your own sentence",
+            "**Explain**: zoom in on one word, its connotations and other readings",
+            "**Link**: connect to the writer's purpose or the reader's response"
           ],
           "pointsFr": [
-            "**P – Point** (idée) : réponds à la question en une phrase → « The writer makes the storm seem dangerous. »",
-            "**E – Evidence** (preuve) : une courte citation → « The wind hurled grit against the windows. »",
-            "**E – Explain** (explication) : ce que les mots suggèrent, et l'effet → « The verb ‘hurled’ suggests violence, as if the storm is attacking. »"
+            "**Point** (idée) : une affirmation précise et défendable",
+            "**Evidence** (preuve) : une courte citation **intégrée** à ta phrase",
+            "**Explain** : un mot zoomé, ses connotations, ses autres lectures",
+            "**Link** (lien) : l'intention de l'auteur ou la réaction du lecteur"
           ],
-          "keywords": [["point", "idée principale"], ["evidence", "preuve, citation"], ["to explain", "expliquer"]]
+          "keywords": [["arguable claim", "affirmation défendable"], ["to embed", "intégrer"], ["purpose", "intention, but"]]
         },
+        {"type": "read", "id": "en-04-r1"},
         {
-          "type": "order", "id": "en-04-o1",
-          "q": "Put this paragraph in the right order: Point, Evidence, Explain, Effect.",
-          "qFr": "Remets ce paragraphe dans l'ordre : idée, preuve, explication, effet.",
-          "items": ["The writer presents the storm as a monster.", "The sand “swallowed the horizon”.", "The verb “swallowed” suggests that the storm is eating everything, like a giant creature.", "This makes the reader feel that the characters are in danger."],
-          "explain": "Point → Evidence → Explain → effect on the reader. This order makes your answer clear and complete.",
-          "explainFr": "Idée → preuve → explication → effet sur le lecteur. Cet ordre rend ta réponse claire et complète."
+          "type": "mcq", "id": "en-04-q1",
+          "q": "Which is the most precise and arguable POINT?",
+          "qFr": "Quelle est l'IDÉE (Point) la plus précise et la plus défendable ?",
+          "options": ["The writer presents the storm as a slow, methodical force that erases everything familiar.", "The writer uses lots of language techniques to describe the storm.", "The storm in the text is very bad and scary.", "The text is about a bus that gets stuck in a storm."],
+          "answer": 0,
+          "explain": "A strong point makes a specific claim that the rest of the paragraph can prove. “Uses lots of techniques” is vague, “very bad and scary” is not analytical, and the last option merely summarises the plot.",
+          "explainFr": "Une bonne idée formule une affirmation précise que la suite du paragraphe peut démontrer. « Uses lots of techniques » est vague, « very bad and scary » n'est pas analytique, et la dernière option ne fait que résumer l'histoire."
         },
         {
           "type": "card", "id": "en-04-c2",
-          "title": "Zoom in on one word", "titleFr": "Zoome sur un mot",
-          "en": "In the Explain part, don't just repeat the quotation. **Zoom in** on one word and ask: What does this word suggest? What does it make me picture? How does it make me feel? Example: “hurled” is stronger than “threw”: it suggests force, anger and attack.",
-          "fr": "Dans la partie Explain, ne répète pas simplement la citation. **Zoome** sur un mot et demande-toi : que suggère ce mot ? Qu'est-ce qu'il me fait imaginer ? Qu'est-ce qu'il me fait ressentir ? Exemple : « hurled » est plus fort que « threw » : il suggère la force, la colère et l'attaque."
-        },
-        {
-          "type": "mcq", "id": "en-04-q1",
-          "q": "Which is the best EXPLAIN sentence for the quotation “the old building groaned”?",
-          "qFr": "Quelle est la meilleure phrase d'EXPLICATION pour la citation « the old building groaned » ?",
-          "options": ["The writer uses the word “groaned”.", "“Groaned” suggests that the building is in pain, like an old person, which makes it seem fragile.", "The building is old.", "This is a good quotation."],
-          "answer": 1,
-          "explain": "It zooms in on “groaned”, says what it suggests (pain, like a person) and gives an effect (the building seems fragile).",
-          "explainFr": "Elle zoome sur « groaned », dit ce que le mot suggère (la douleur, comme une personne) et donne un effet (le bâtiment paraît fragile)."
+          "title": "Embedding quotations", "titleFr": "Intégrer les citations",
+          "en": "**Weak:** The writer says “Sand needled the windows”. This shows the sand is bad.\n**Strong:** The verb “needled” evokes tiny, repeated stabs, as if the sand were probing the bus for weaknesses.\n**Embedded** quotations, a few words woven into your own sentence, keep your argument flowing and force you to analyse rather than retell.",
+          "fr": "**Faible :** The writer says “Sand needled the windows”. This shows the sand is bad.\n**Fort :** The verb “needled” evokes tiny, repeated stabs, as if the sand were probing the bus for weaknesses.\nLes citations **intégrées**, quelques mots glissés dans ta propre phrase, gardent ton argumentation fluide et t'obligent à analyser plutôt qu'à raconter.",
+          "keywords": [["to weave", "tisser, glisser"], ["to retell", "raconter à nouveau"]]
         },
         {
           "type": "mcq", "id": "en-04-q2",
-          "quote": "“The writer makes the train seem weak. It is ‘crawling towards them’. This is a good word.”",
-          "q": "What is wrong with this answer?",
-          "qFr": "Qu'est-ce qui ne va pas dans cette réponse ?",
-          "options": ["It has no quotation", "The explanation does not say what “crawling” suggests", "It is too long", "It does not mention the train"],
-          "answer": 1,
-          "explain": "There is a point and evidence, but “This is a good word” explains nothing. Better: “‘Crawling’ suggests that the train is moving slowly and with effort, as if it is exhausted.”",
-          "explainFr": "Il y a une idée et une preuve, mais « This is a good word » n'explique rien. Mieux : « ‘Crawling’ suggests that the train is moving slowly and with effort, as if it is exhausted. »"
+          "q": "Which sentence uses a quotation most effectively?",
+          "qFr": "Quelle phrase utilise une citation de la façon la plus efficace ?",
+          "options": ["The verb “sifting” suggests the sand creeps in silently, infiltrating the bus.", "The writer says: “It found every seam and hairline crack, sifting in…”.", "“Sifting” is a verb in the second paragraph.", "There is a quotation about sand which shows the storm."],
+          "answer": 0,
+          "explain": "The first option weaves one well-chosen word into an analytical sentence. The others copy a long quotation without comment, identify the word class without interpreting it, or say nothing specific.",
+          "explainFr": "La première option glisse un mot bien choisi dans une phrase d'analyse. Les autres recopient une longue citation sans la commenter, identifient la nature du mot sans l'interpréter, ou ne disent rien de précis."
         },
         {
-          "type": "input", "id": "en-04-i1",
-          "q": "Complete with ONE word: The verb “hurled” ________ that the wind is violent.",
-          "qFr": "Complète avec UN mot : The verb “hurled” ________ that the wind is violent.",
-          "answers": ["suggests", "implies", "shows", "emphasises", "emphasizes"],
-          "explain": "“Suggests” and “implies” are the best analysis verbs: they show that you are interpreting the word.",
-          "explainFr": "« Suggests » et « implies » sont les meilleurs verbes d'analyse : ils montrent que tu interprètes le mot."
+          "type": "mcq", "id": "en-04-q3",
+          "quote": "“The sky ‘had curdled’, which is a metaphor. This is effective because it makes the reader want to read on.”",
+          "q": "What is the main weakness of this analysis?",
+          "qFr": "Quelle est la principale faiblesse de cette analyse ?",
+          "options": ["It names the technique but never explains what “curdled” suggests.", "The quotation is too short to be useful.", "It should not use the word “metaphor”.", "It analyses too many different quotations."],
+          "answer": 0,
+          "explain": "Spotting a metaphor earns little on its own, and “makes the reader want to read on” fits any sentence. The answer must explore “curdled”: sourness, spoiling, the natural turned unnatural.",
+          "explainFr": "Repérer une métaphore rapporte peu en soi, et « makes the reader want to read on » va avec n'importe quelle phrase. Il faut explorer « curdled » : l'aigreur, ce qui se gâte, le naturel devenu contre-nature."
         },
         {
-          "type": "mcq", "id": "en-04-q3", "ref": "text",
-          "q": "Which quotation is the best EVIDENCE for this point: “The storm seems alive.”?",
-          "qFr": "Quelle citation est la meilleure PREUVE pour cette idée : « The storm seems alive. » ?",
-          "options": ["“The storm arrived without warning.”", "“It was a living thing, and it was hungry.”", "“Inside, Mina pressed her face to the glass.”", "“The platform had vanished.”"],
-          "answer": 1,
-          "explain": "“A living thing” and “hungry” describe the storm like a creature: it is the clearest evidence.",
-          "explainFr": "« A living thing » et « hungry » décrivent la tempête comme une créature : c'est la preuve la plus claire."
+          "type": "mcq", "id": "en-04-q4",
+          "q": "Which verb best completes this sentence? “By describing her home as ‘erased’, the writer ______ how completely the storm has cut Noor off.”",
+          "qFr": "Quel verbe complète le mieux cette phrase ? « En décrivant sa maison comme ‘erased’ (effacée), l'auteur ______ à quel point la tempête a coupé Noor du monde. »",
+          "options": ["emphasises", "proves", "says", "lists"],
+          "answer": 0,
+          "explain": "“Emphasises” is precise: it describes what the language does. “Proves” overclaims (literature suggests, it does not prove), “says” is vague, and “lists” is simply inaccurate.",
+          "explainFr": "« Emphasises » (souligne) est précis : il décrit ce que fait le langage. « Proves » (prouve) va trop loin, car un texte littéraire suggère, il ne prouve pas ; « says » est vague, et « lists » (énumère) est tout simplement faux."
         },
         {
-          "type": "match", "id": "en-04-m1",
-          "q": "Match each sentence to its part of the paragraph.",
-          "qFr": "Associe chaque phrase à sa partie du paragraphe.",
-          "pairs": [["“The writer makes the evening feel tense.”", "Point"], ["“She held her breath.”", "Evidence"], ["“The short sentence slows everything down and shows Mina's fear.”", "Explain"], ["“The reader also waits anxiously for the train.”", "Effect on the reader"]],
-          "explain": "Point = your idea; Evidence = the quotation; Explain = what it suggests; Effect = what the reader feels.",
-          "explainFr": "Point = ton idée ; Evidence = la citation ; Explain = ce qu'elle suggère ; Effect = ce que ressent le lecteur."
+          "type": "order", "id": "en-04-o1",
+          "q": "Put this paragraph in a logical order.",
+          "qFr": "Remets ce paragraphe dans un ordre logique.",
+          "items": ["The shamal is presented as quietly menacing.", "It arrives “not with a roar but with a hiss”.", "“Hiss” evokes a snake striking without warning.", "Alternatively, it hints at safety leaking away like air.", "Either way, the quiet arrival is more unsettling."],
+          "explain": "Point → embedded evidence → explanation of one word → an alternative reading → link to the effect on the reader.",
+          "explainFr": "Idée → citation intégrée → explication d'un mot → une autre lecture possible → lien avec l'effet sur le lecteur."
+        },
+        {
+          "type": "match", "id": "en-04-m1", "ref": "text",
+          "q": "Match each sentence of this paragraph to its role.",
+          "qFr": "Associe chaque phrase de ce paragraphe à son rôle.",
+          "pairs": [["“The writer presents Noor's home as something the storm has stolen.”", "Point"], ["“Her mother's kitchen is ‘erased, as cleanly as chalk from a board’.”", "Evidence"], ["“‘Erased’ implies a deliberate act, as if her past were being wiped out.”", "Explain"], ["“The reader shares Noor's sense of isolation and loss.”", "Link"]],
+          "explain": "Point = your claim; Evidence = the quotation; Explain = what a word suggests; Link = the effect on the reader or the writer's purpose.",
+          "explainFr": "Point = ton affirmation ; Evidence = la citation ; Explain = ce qu'un mot suggère ; Link = l'effet sur le lecteur ou l'intention de l'auteur."
         },
         {
           "type": "card", "id": "en-04-c3",
-          "title": "Useful phrases", "titleFr": "Expressions utiles",
-          "en": "Learn these phrases: they make your analysis sound confident.",
-          "fr": "Apprends ces expressions : elles rendent ton analyse plus sûre d'elle.",
-          "points": ["The writer **presents** … as …", "The word “…” **suggests / implies** that…", "This **creates an image of**…", "This **makes the reader feel**…", "**Furthermore**, … (to add a second idea)"],
-          "pointsFr": ["The writer **presents** … as … (l'écrivain présente … comme …)", "The word “…” **suggests / implies** that… (le mot … suggère / laisse entendre que…)", "This **creates an image of**… (cela crée l'image de…)", "This **makes the reader feel**… (cela fait ressentir au lecteur…)", "**Furthermore**, … (de plus, … pour ajouter une idée)"]
+          "title": "Exploring alternative readings", "titleFr": "Explorer d'autres lectures",
+          "en": "The best answers show that language can mean more than one thing. After your first interpretation, add a second one, introduced with **tentative** phrasing:\n“‘Exhaling’ makes the desert seem alive. **Alternatively**, it could suggest calm, steady breathing, which makes the storm **perhaps** even more unsettling: it is not angry, simply unstoppable.”",
+          "fr": "Les meilleures réponses montrent qu'un mot peut avoir plusieurs sens. Après ta première interprétation, ajoute-en une seconde, introduite par une formulation **prudente** :\n« ‘Exhaling’ rend le désert vivant. **Alternatively** (ou bien), cela pourrait suggérer une respiration calme et régulière, ce qui rend la tempête **perhaps** (peut-être) encore plus inquiétante : elle n'est pas en colère, simplement impossible à arrêter. »",
+          "keywords": [["alternatively", "ou bien, sinon"], ["perhaps", "peut-être"], ["insightful", "perspicace, fin"]]
+        },
+        {
+          "type": "mcq", "id": "en-04-q5",
+          "quote": "“Outside, the storm went on rewriting the world, patiently, grain by grain.”",
+          "q": "Which interpretation of “rewriting” is the most insightful?",
+          "qFr": "Quelle interprétation de « rewriting » est la plus fine ?",
+          "options": ["The storm becomes an all-powerful author; the passengers lose control.", "The storm is literally writing words in the sand outside the bus.", "The word shows that the storm is very big and very strong.", "It suggests that the storm is about to come to an end."],
+          "answer": 0,
+          "explain": "The best reading explores the metaphor: an author decides what exists in a story, so the humans have lost all control. The third option is true but too general to score highly.",
+          "explainFr": "La meilleure lecture explore la métaphore : un auteur décide de ce qui existe dans une histoire, donc les humains ont perdu tout contrôle. La troisième option est vraie, mais trop générale pour rapporter beaucoup."
         },
         {
           "type": "tf", "id": "en-04-t1",
-          "q": "True or false? In the Explain part, the best answers just repeat the quotation in other words.",
-          "qFr": "Vrai ou faux ? Dans la partie Explain, les meilleures réponses répètent juste la citation avec d'autres mots.",
+          "q": "True or false? Briefly identifying three quotations usually earns more credit than exploring one quotation in depth.",
+          "qFr": "Vrai ou faux ? Repérer rapidement trois citations rapporte en général plus de points qu'explorer une seule citation en profondeur.",
           "answer": false,
-          "explain": "False. The best answers zoom in on ONE word and explain what it suggests and how it makes the reader feel.",
-          "explainFr": "Faux. Les meilleures réponses zooment sur UN mot et expliquent ce qu'il suggère et ce qu'il fait ressentir au lecteur."
+          "explain": "False. Examiners reward depth: one quotation explored closely, with its connotations and alternative readings, is worth more than a list of quotations that are merely identified.",
+          "explainFr": "Faux. Les correcteurs récompensent la profondeur : une citation explorée de près, avec ses connotations et ses autres lectures, vaut plus qu'une liste de citations simplement repérées."
         },
         {
           "type": "write", "id": "en-04-w1", "ref": "text",
-          "q": "Write a P–E–E paragraph: How does the writer make the evening train seem in danger? (4–5 sentences)",
-          "qFr": "Écris un paragraphe P–E–E : comment l'écrivain montre-t-il que le train du soir est en danger ? (4 ou 5 phrases)",
-          "hint": "Point → quotation → “The word ‘…’ suggests…” → effect on the reader.",
-          "minWords": 45,
-          "model": "The writer presents the train as weak and in danger. It is described as “crawling towards them, its single yellow light trembling in the dark”. The verb “crawling” suggests that the train is moving slowly and with great effort, as if it is struggling against the storm. The word “trembling” makes the light seem afraid, like a person shaking with fear. This makes the reader worry about the people on the train.",
-          "modelFr": "L'écrivain présente le train comme faible et en danger. Il est décrit comme « crawling towards them, its single yellow light trembling in the dark ». Le verbe « crawling » suggère que le train avance lentement et avec beaucoup d'effort, comme s'il luttait contre la tempête. Le mot « trembling » donne l'impression que la lumière a peur, comme une personne qui tremble. Le lecteur s'inquiète pour les passagers du train.",
+          "q": "How does the writer show Noor's feelings about being cut off from home? Write ONE P–E–E–L paragraph that includes an alternative reading. (5–7 sentences)",
+          "qFr": "Comment l'auteur montre-t-il ce que ressent Noor, coupée de chez elle ? Écris UN paragraphe P–E–E–L qui propose une autre lecture possible. (5 à 7 phrases)",
+          "hint": "Point → embedded quotation → zoom in on one word → “Alternatively, …” → link to the reader.",
+          "minWords": 70,
+          "model": "The writer suggests that Noor feels painfully cut off from everything familiar. Her mother's kitchen, with its “stubborn smell of cardamom”, is suddenly “erased, as cleanly as chalk from a board”. The verb “erased” implies a deliberate, total removal, as if the storm were wiping her past away. Alternatively, chalk can be rewritten, so perhaps the image also hints that her world could return once the storm passes. However, the adjective “stubborn” suggests that the memory of home clings on inside her, even as the real place disappears. This contrast makes the reader share Noor's sense of isolation and her longing for home.",
+          "modelFr": "L'auteur suggère que Noor se sent douloureusement coupée de tout ce qui lui est familier. La cuisine de sa mère, avec son « stubborn smell of cardamom », est soudain « erased, as cleanly as chalk from a board ». Le verbe « erased » suggère un effacement délibéré et total, comme si la tempête balayait son passé. Mais la craie peut se réécrire : l'image laisse peut-être entendre que son monde reviendra après la tempête. Cependant, l'adjectif « stubborn » montre que le souvenir de la maison s'accroche en elle, alors que le lieu disparaît. Ce contraste fait partager au lecteur son isolement et son envie de rentrer.",
           "checks": [
-            "P : ma première phrase répond à la question",
-            "E : j'ai mis une courte citation entre guillemets",
-            "E : j'ai zoomé sur UN mot (« The word … suggests… »)",
-            "J'ai donné l'effet sur le lecteur"
+            "Ma première phrase est une idée précise qui répond à la question",
+            "J'ai intégré une courte citation dans ma phrase",
+            "J'ai zoomé sur un mot et proposé une autre lecture (Alternatively / perhaps)",
+            "J'ai terminé par un lien avec le lecteur ou l'intention de l'auteur"
           ]
         }
       ],
       "cards": [
-        {"id": "en-04:k1", "f": "point", "b": "P : l'idée qui répond à la question"},
-        {"id": "en-04:k2", "f": "P–E–E", "b": "Point, Evidence, Explain : la méthode du paragraphe d'analyse"},
-        {"id": "en-04:k3", "f": "to imply", "b": "laisser entendre"},
-        {"id": "en-04:k4", "f": "furthermore", "b": "de plus"},
-        {"id": "en-04:k5", "f": "The writer presents… as…", "b": "l'écrivain présente… comme…"},
-        {"id": "en-04:k6", "f": "tension", "b": "tension, suspense"}
+        {"id": "en-04:k1", "f": "P–E–E–L", "b": "Point, Evidence, Explain, Link : la structure du paragraphe d'analyse"},
+        {"id": "en-04:k2", "f": "to embed (a quotation)", "b": "intégrer (une citation) dans sa phrase"},
+        {"id": "en-04:k3", "f": "to convey", "b": "transmettre, exprimer"},
+        {"id": "en-04:k4", "f": "alternatively", "b": "ou bien, sinon (pour proposer une autre lecture)"},
+        {"id": "en-04:k5", "f": "to undermine", "b": "saper, fragiliser"},
+        {"id": "en-04:k6", "f": "insightful", "b": "perspicace, pertinent"},
+        {"id": "en-04:k7", "f": "arguable", "b": "défendable par des arguments (ou discutable)"}
       ]
     },
     {
       "id": "math-01",
       "subject": "maths",
-      "title": "Indices and rearranging formulas",
+      "title": "Indices and rearranging formulae",
       "titleFr": "Puissances et formules",
       "minutes": 25,
       "goalsFr": [
-        "Calculer avec les puissances (index notation)",
-        "Utiliser les règles des puissances",
-        "Isoler une lettre dans une formule simple"
+        "Appliquer les règles des puissances, y compris avec des coefficients",
+        "Comprendre les exposants nuls et négatifs",
+        "Isoler une lettre dans une formule en deux étapes"
       ],
       "steps": [
         {
           "type": "card", "id": "math-01-c1",
           "title": "Index notation", "titleFr": "La notation des puissances",
-          "en": "**Index notation** is a short way to write repeated multiplication.\n2⁵ = 2 × 2 × 2 × 2 × 2 = 32.\nThe small number is the **index** (or **power**); the big number is the **base**. Careful: 2⁵ is NOT 2 × 5!",
-          "fr": "La **notation des puissances** est une façon courte d'écrire une multiplication répétée.\n2⁵ = 2 × 2 × 2 × 2 × 2 = 32.\nLe petit nombre est l'**exposant** (index ou power) ; le grand nombre est la **base**. Attention : 2⁵ n'est PAS 2 × 5 !",
+          "en": "**Index notation** is shorthand for repeated multiplication: 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. The small raised number is the **index** (or **power**); the number being multiplied is the **base**. A classic trap: 2⁵ is not 2 × 5, and it is not the same as 5².",
+          "fr": "La **notation des puissances** est un raccourci pour une multiplication répétée : 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. Le petit nombre en haut est l'**exposant** (index ou power) ; le nombre multiplié est la **base**. Piège classique : 2⁵ n'est pas 2 × 5, et ce n'est pas non plus 5².",
           "keywords": [["index / power", "exposant"], ["base", "base"], ["squared / cubed", "au carré / au cube"]]
         },
         {
           "type": "input", "id": "math-01-i1", "numeric": true,
-          "q": "Work out 3⁴.",
-          "qFr": "Calcule 3⁴.",
-          "answers": ["81"],
-          "explain": "3⁴ = 3 × 3 × 3 × 3 = 81.",
-          "explainFr": "3⁴ = 3 × 3 × 3 × 3 = 81."
+          "q": "Work out 2⁵ − 5².",
+          "qFr": "Calcule 2⁵ − 5².",
+          "answers": ["7"],
+          "explain": "2⁵ = 32 and 5² = 25, so 2⁵ − 5² = 7. Swapping the base and the index changes the value.",
+          "explainFr": "2⁵ = 32 et 5² = 25, donc 2⁵ − 5² = 7. Échanger la base et l'exposant change la valeur."
         },
         {
           "type": "mcq", "id": "math-01-q1",
-          "q": "Which is the same as 5³?",
-          "qFr": "Lequel est égal à 5³ ?",
-          "options": ["5 × 3", "5 + 5 + 5", "5 × 5 × 5", "3 × 3 × 3 × 3 × 3"],
-          "answer": 2,
-          "explain": "5³ means three 5s multiplied together: 5 × 5 × 5 = 125.",
-          "explainFr": "5³ veut dire trois 5 multipliés entre eux : 5 × 5 × 5 = 125."
+          "q": "Which of these is NOT equal to 2⁶?",
+          "qFr": "Lequel de ces nombres n'est PAS égal à 2⁶ ?",
+          "options": ["4³", "8²", "2³ × 2³", "6²"],
+          "answer": 3,
+          "explain": "2⁶ = 64. Then 4³ = 64, 8² = 64 and 2³ × 2³ = 2⁶ = 64, but 6² = 36.",
+          "explainFr": "2⁶ = 64. Or 4³ = 64, 8² = 64 et 2³ × 2³ = 2⁶ = 64, mais 6² = 36."
         },
         {
           "type": "card", "id": "math-01-c2",
-          "title": "Three rules to learn", "titleFr": "Trois règles à connaître",
-          "en": "When the **bases are the same**:",
-          "fr": "Quand les **bases sont les mêmes** :",
-          "points": ["**Multiply → add** the indices: a³ × a⁴ = a⁷", "**Divide → subtract** the indices: a⁶ ÷ a² = a⁴", "**Power of a power → multiply**: (a²)³ = a⁶", "Any number (except 0) to the power 0 is 1: 7⁰ = 1"],
-          "pointsFr": ["**Multiplier → additionner** les exposants : a³ × a⁴ = a⁷", "**Diviser → soustraire** les exposants : a⁶ ÷ a² = a⁴", "**Puissance d'une puissance → multiplier** : (a²)³ = a⁶", "Tout nombre (sauf 0) à la puissance 0 vaut 1 : 7⁰ = 1"]
+          "title": "The laws of indices", "titleFr": "Les règles des puissances",
+          "en": "When the **bases are the same**, use these laws. Deal with any numbers in front (**coefficients**) separately: 3x² × 4x⁵ = 12x⁷.",
+          "fr": "Quand les **bases sont les mêmes**, applique ces règles. Traite à part les nombres placés devant (les **coefficients**) : 3x² × 4x⁵ = 12x⁷.",
+          "points": ["**Multiply → add** the indices: a³ × a⁴ = a⁷", "**Divide → subtract** the indices: a⁶ ÷ a² = a⁴", "**Power of a power → multiply**: (a²)³ = a⁶", "**Zero and negative indices**: a⁰ = 1 and a⁻ⁿ = 1/aⁿ, so 2⁻³ = 1/8"],
+          "pointsFr": ["**Multiplier → additionner** les exposants : a³ × a⁴ = a⁷", "**Diviser → soustraire** les exposants : a⁶ ÷ a² = a⁴", "**Puissance d'une puissance → multiplier** : (a²)³ = a⁶", "**Exposants nul et négatif** : a⁰ = 1 et a⁻ⁿ = 1/aⁿ, donc 2⁻³ = 1/8"],
+          "keywords": [["coefficient", "coefficient (nombre devant la lettre)"], ["reciprocal", "inverse (1 divisé par…)"]]
         },
         {
           "type": "mcq", "id": "math-01-q2",
-          "q": "Simplify x³ × x⁵.",
-          "qFr": "Simplifie x³ × x⁵.",
-          "options": ["x¹⁵", "x⁸", "2x⁸", "x²"],
-          "answer": 1,
-          "explain": "Multiplying with the same base: add the indices. 3 + 5 = 8, so x⁸.",
-          "explainFr": "On multiplie avec la même base : on additionne les exposants. 3 + 5 = 8, donc x⁸."
+          "q": "Simplify 5x³ × 2x⁴.",
+          "qFr": "Simplifie 5x³ × 2x⁴.",
+          "options": ["10x⁷", "7x⁷", "10x¹²", "7x¹²"],
+          "answer": 0,
+          "explain": "Multiply the coefficients (5 × 2 = 10) and add the indices (3 + 4 = 7): 10x⁷.",
+          "explainFr": "On multiplie les coefficients (5 × 2 = 10) et on additionne les exposants (3 + 4 = 7) : 10x⁷."
         },
         {
           "type": "mcq", "id": "math-01-q3",
-          "q": "Simplify y⁹ ÷ y³.",
-          "qFr": "Simplifie y⁹ ÷ y³.",
-          "options": ["y³", "y⁶", "y¹²", "y²⁷"],
-          "answer": 1,
-          "explain": "Dividing with the same base: subtract the indices. 9 − 3 = 6, so y⁶.",
-          "explainFr": "On divise avec la même base : on soustrait les exposants. 9 − 3 = 6, donc y⁶."
+          "q": "Simplify 20y⁹ ÷ 5y³.",
+          "qFr": "Simplifie 20y⁹ ÷ 5y³.",
+          "options": ["4y⁶", "15y⁶", "4y³", "4y¹²"],
+          "answer": 0,
+          "explain": "Divide the coefficients (20 ÷ 5 = 4) and subtract the indices (9 − 3 = 6): 4y⁶. A common mistake is to divide the indices (9 ÷ 3 = 3).",
+          "explainFr": "On divise les coefficients (20 ÷ 5 = 4) et on soustrait les exposants (9 − 3 = 6) : 4y⁶. Erreur fréquente : diviser les exposants (9 ÷ 3 = 3)."
         },
         {
           "type": "mcq", "id": "math-01-q4",
-          "q": "Simplify (m⁴)².",
-          "qFr": "Simplifie (m⁴)².",
-          "options": ["m⁶", "m⁸", "m¹⁶", "2m⁴"],
-          "answer": 1,
-          "explain": "A power of a power: multiply the indices. 4 × 2 = 8, so m⁸.",
-          "explainFr": "Une puissance de puissance : on multiplie les exposants. 4 × 2 = 8, donc m⁸."
+          "q": "Simplify (2m⁴)³.",
+          "qFr": "Simplifie (2m⁴)³.",
+          "options": ["8m¹²", "6m¹²", "2m¹²", "8m⁷"],
+          "answer": 0,
+          "explain": "Everything inside the bracket is cubed: 2³ = 8 and (m⁴)³ = m¹². So (2m⁴)³ = 8m¹². Careful: the 2 is cubed, not multiplied by 3.",
+          "explainFr": "Tout ce qui est dans la parenthèse est mis au cube : 2³ = 8 et (m⁴)³ = m¹². Donc (2m⁴)³ = 8m¹². Attention : le 2 est mis au cube, pas multiplié par 3."
         },
         {
-          "type": "input", "id": "math-01-i2", "numeric": true,
-          "q": "Work out 2⁷ ÷ 2⁴. (Give a number.)",
-          "qFr": "Calcule 2⁷ ÷ 2⁴. (Donne un nombre.)",
-          "answers": ["8"],
-          "explain": "2⁷ ÷ 2⁴ = 2³ = 8.",
-          "explainFr": "2⁷ ÷ 2⁴ = 2³ = 8."
+          "type": "input", "id": "math-01-i2",
+          "q": "Write 2⁻³ as a fraction.",
+          "qFr": "Écris 2⁻³ sous forme de fraction.",
+          "answers": ["1/8", "0.125"],
+          "explain": "A negative index means “one over”: 2⁻³ = 1/2³ = 1/8.",
+          "explainFr": "Un exposant négatif veut dire « un sur » : 2⁻³ = 1/2³ = 1/8."
         },
         {
           "type": "tf", "id": "math-01-t1",
-          "q": "True or false? 6⁰ = 0",
-          "qFr": "Vrai ou faux ? 6⁰ = 0",
+          "q": "True or false? 4⁻¹ is a negative number.",
+          "qFr": "Vrai ou faux ? 4⁻¹ est un nombre négatif.",
           "answer": false,
-          "explain": "False. Any number (except 0) to the power 0 equals 1, so 6⁰ = 1.",
-          "explainFr": "Faux. Tout nombre (sauf 0) à la puissance 0 vaut 1, donc 6⁰ = 1."
+          "explain": "False. 4⁻¹ = 1/4 = 0.25, which is positive. A negative index gives a reciprocal, not a negative number.",
+          "explainFr": "Faux. 4⁻¹ = 1/4 = 0,25, qui est positif. Un exposant négatif donne un inverse, pas un nombre négatif."
         },
         {
           "type": "card", "id": "math-01-c3",
           "title": "Rearranging a formula", "titleFr": "Transformer une formule",
-          "en": "To **rearrange** a formula, you make another letter the **subject**: alone on one side of the = sign. Use the **inverse operation** on both sides.\nExample: P = 4s. To find s, divide both sides by 4: **s = P ÷ 4** (or s = P/4).",
-          "fr": "**Transformer** une formule (rearrange), c'est isoler une autre lettre : la rendre **sujet** de la formule, seule d'un côté du signe =. On applique l'**opération inverse** des deux côtés.\nExemple : P = 4s. Pour trouver s, on divise les deux côtés par 4 : **s = P ÷ 4** (ou s = P/4).",
-          "points": ["Add ↔ subtract", "Multiply ↔ divide", "Always do the same thing to BOTH sides"],
-          "pointsFr": ["Additionner ↔ soustraire", "Multiplier ↔ diviser", "Toujours faire la même chose des DEUX côtés"],
+          "en": "To **rearrange** a formula, make another letter its **subject**, alone on one side of the = sign. Undo the operations in reverse order, applying each **inverse operation** to both sides.\nExample: P = 2(l + w). Divide by 2: P/2 = l + w. Subtract w: **l = P/2 − w**.",
+          "fr": "**Transformer** une formule (rearrange), c'est isoler une autre lettre : en faire le **sujet**, seule d'un côté du signe =. On défait les opérations dans l'ordre inverse, en appliquant chaque **opération inverse** des deux côtés.\nExemple : P = 2(l + w). On divise par 2 : P/2 = l + w. On soustrait w : **l = P/2 − w**.",
+          "points": ["Add ↔ subtract; multiply ↔ divide", "Undo the LAST operation first", "Always do the same thing to BOTH sides"],
+          "pointsFr": ["Additionner ↔ soustraire ; multiplier ↔ diviser", "Défaire d'abord la DERNIÈRE opération", "Toujours faire la même chose des DEUX côtés"],
           "keywords": [["subject (of a formula)", "la lettre isolée"], ["inverse operation", "opération inverse"], ["to rearrange", "transformer, isoler"]]
         },
         {
           "type": "mcq", "id": "math-01-q5",
-          "q": "Make l the subject of A = l × w.",
-          "qFr": "Isole l dans A = l × w.",
-          "options": ["l = A × w", "l = A − w", "l = A ÷ w", "l = w ÷ A"],
-          "answer": 2,
-          "explain": "l is multiplied by w, so divide both sides by w: l = A ÷ w.",
-          "explainFr": "l est multiplié par w, donc on divise les deux côtés par w : l = A ÷ w."
+          "q": "Make r the subject of C = 2πr.",
+          "qFr": "Isole r dans C = 2πr.",
+          "options": ["r = C/(2π)", "r = C − 2π", "r = 2πC", "r = C/2 − π"],
+          "answer": 0,
+          "explain": "r is multiplied by 2π, so divide both sides by 2π: r = C/(2π). This turns the circumference formula into a formula for the radius.",
+          "explainFr": "r est multiplié par 2π, donc on divise les deux côtés par 2π : r = C/(2π). La formule du périmètre du cercle devient ainsi une formule du rayon."
         },
         {
           "type": "input", "id": "math-01-i3",
-          "q": "Make x the subject of y = x + 5. Type your answer like this: x = …",
-          "qFr": "Isole x dans y = x + 5. Écris ta réponse sous la forme : x = …",
-          "answers": ["x=y-5", "y-5", "x=-5+y", "-5+y"],
-          "explain": "5 is added to x, so subtract 5 from both sides: x = y − 5.",
-          "explainFr": "On ajoute 5 à x, donc on soustrait 5 des deux côtés : x = y − 5."
+          "q": "Make x the subject of y = 3x − 7. Type your answer like this: x = …",
+          "qFr": "Isole x dans y = 3x − 7. Écris ta réponse sous la forme : x = …",
+          "answers": ["x=(y+7)/3", "(y+7)/3", "x=(7+y)/3", "(7+y)/3", "x=y/3+7/3", "y/3+7/3"],
+          "explain": "Undo the operations in reverse order: add 7 to both sides (y + 7 = 3x), then divide by 3: x = (y + 7)/3.",
+          "explainFr": "On défait les opérations dans l'ordre inverse : on ajoute 7 des deux côtés (y + 7 = 3x), puis on divise par 3 : x = (y + 7)/3."
         },
         {
           "type": "mcq", "id": "math-01-q6",
-          "q": "Distance = speed × time: d = s × t. Make t the subject.",
-          "qFr": "Distance = vitesse × temps : d = s × t. Isole t.",
-          "options": ["t = d × s", "t = d ÷ s", "t = s ÷ d", "t = d − s"],
-          "answer": 1,
-          "explain": "t is multiplied by s, so divide both sides by s: t = d ÷ s.",
-          "explainFr": "t est multiplié par s, donc on divise les deux côtés par s : t = d ÷ s."
+          "q": "A car travels 150 km in 2.5 hours. Using d = s × t, which calculation gives its average speed?",
+          "qFr": "Une voiture parcourt 150 km en 2,5 heures. Avec d = s × t, quel calcul donne sa vitesse moyenne ?",
+          "options": ["s = 150 ÷ 2.5 = 60 km/h", "s = 150 × 2.5 = 375 km/h", "s = 2.5 ÷ 150 ≈ 0.017 km/h", "s = 150 − 2.5 = 147.5 km/h"],
+          "answer": 0,
+          "explain": "Divide both sides of d = s × t by t: s = d ÷ t = 150 ÷ 2.5 = 60 km/h. A quick sense check helps: 375 km/h would be faster than a racing car.",
+          "explainFr": "On divise les deux côtés de d = s × t par t : s = d ÷ t = 150 ÷ 2,5 = 60 km/h. Une vérification de bon sens aide : 375 km/h, ce serait plus rapide qu'une voiture de course."
         },
         {
           "type": "write", "id": "math-01-w1",
-          "q": "Spot the mistake. Sam wrote: 3² × 3⁴ = 9⁶. Explain what Sam did wrong, and give the correct answer.",
-          "qFr": "Trouve l'erreur. Sam a écrit : 3² × 3⁴ = 9⁶. Explique ce que Sam a fait de faux et donne la bonne réponse.",
-          "hint": "Which rule did Sam forget? What happens to the base?",
-          "minWords": 15,
-          "model": "Sam multiplied the bases (3 × 3 = 9), but the base should stay the same. When you multiply powers with the same base, you add the indices. So 3² × 3⁴ = 3⁶, which is 729.",
-          "modelFr": "Sam a multiplié les bases (3 × 3 = 9), alors que la base doit rester la même. Quand on multiplie des puissances de même base, on additionne les exposants. Donc 3² × 3⁴ = 3⁶, soit 729.",
+          "q": "Spot the mistakes. Sam wrote: 3² × 3⁴ = 9⁶ and 5⁻² = −25. Explain what Sam did wrong each time, and give the correct answers.",
+          "qFr": "Trouve les erreurs. Sam a écrit : 3² × 3⁴ = 9⁶ et 5⁻² = −25. Explique ce que Sam a fait de faux à chaque fois, et donne les bonnes réponses.",
+          "hint": "Which law did Sam break? What should happen to the base, and what does a negative index really mean?",
+          "minWords": 30,
+          "model": "In the first calculation, Sam multiplied the bases (3 × 3 = 9), but when you multiply powers of the same base, the base stays the same and you add the indices: 3² × 3⁴ = 3⁶ = 729. In the second, Sam treated the negative index as a negative number. A negative index means the reciprocal: 5⁻² = 1/5² = 1/25.",
+          "modelFr": "Dans le premier calcul, Sam a multiplié les bases (3 × 3 = 9), alors que, quand on multiplie des puissances de même base, la base reste la même et on additionne les exposants : 3² × 3⁴ = 3⁶ = 729. Dans le second, Sam a pris l'exposant négatif pour un nombre négatif. Un exposant négatif donne l'inverse : 5⁻² = 1/5² = 1/25.",
           "checks": [
-            "J'ai dit que la base (3) ne change pas",
-            "J'ai dit qu'on additionne les exposants",
-            "J'ai donné la bonne réponse : 3⁶ (= 729)"
+            "J'ai dit que la base (3) ne change pas et qu'on additionne les exposants",
+            "J'ai donné 3⁶ (= 729)",
+            "J'ai expliqué qu'un exposant négatif donne l'inverse, pas un nombre négatif",
+            "J'ai donné 5⁻² = 1/25"
           ]
         }
       ],
@@ -277,8 +294,9 @@
         {"id": "math-01:k2", "f": "a³ × a⁴", "b": "a⁷ (on additionne les exposants)"},
         {"id": "math-01:k3", "f": "a⁶ ÷ a²", "b": "a⁴ (on soustrait les exposants)"},
         {"id": "math-01:k4", "f": "(a²)³", "b": "a⁶ (on multiplie les exposants)"},
-        {"id": "math-01:k5", "f": "7⁰", "b": "1 (une puissance 0 vaut toujours 1)"},
-        {"id": "math-01:k6", "f": "inverse operation", "b": "opération inverse"}
+        {"id": "math-01:k5", "f": "a⁰", "b": "1 (pour tout a non nul)"},
+        {"id": "math-01:k6", "f": "a⁻ⁿ", "b": "1/aⁿ (l'inverse, pas un nombre négatif)"},
+        {"id": "math-01:k7", "f": "inverse operation", "b": "opération inverse"}
       ]
     }
   ]

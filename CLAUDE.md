@@ -47,11 +47,12 @@ optional `text` `{title, body, gloss: [[word, fr], …]}` (paragraphs separated 
 | `order` | `q`, `qFr`, `items` in the CORRECT order (≤5), `explain`, `explainFr` |
 | `write` | `q`, `qFr`, `hint`, `minWords`, `model`, `modelFr`, `checks` (3–4 self-check lines, in French) |
 
-Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee` (add new SVGs to `FIG` in `index.html`).
+Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee` (the P–E–E–L paragraph; add new SVGs to `FIG` in `index.html`).
 
 ## Pedagogy rules
 
-- Level: IGCSE (9–1), Year 10. Use exam command words (state, describe, explain) and marks.
+- Level: IGCSE (9–1), Year 10, **English as a First Language** for English. Use exam command
+  words (state, describe, explain, analyse) and marks.
 - The student is 14: motivating but never childish (no baby talk, no cute mascots).
 - English first. French is only a safety net, shown when she taps FR: card `fr`, keyword
   translations and the reading glossary stay hidden until asked, and every FR tap is counted
@@ -59,11 +60,35 @@ Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee
 - Exercises test her comprehension of English: questions are shown in English only and `qFr`
   appears only after she has answered (with `explainFr`). Write questions she can answer only
   if she understood the English (meaning of words, ideas from the cards and texts).
-- Explanations in simple English; still provide full French versions (`fr`, `qFr`, `explainFr`, `modelFr`).
+
+### English level (important)
+
+- She speaks English **very well but is not a native speaker**. Never simplify the English:
+  texts, cards and explanations use natural, precise English at IGCSE First Language level
+  (textbook register in science, business and maths). Full French versions are still required
+  (`fr`, `qFr`, `explainFr`, `modelFr`).
+- Comprehension must be **demanding**. No retrieval questions answered by spotting a word
+  (who? which number?), no obvious answers, no silly distractors. Test what a fluent
+  non-native reader can miss: connotations of near-synonyms, figurative meaning, idioms and
+  phrasal verbs, register, irony and tone, implicit feelings and motives, the writer's purpose,
+  French false friends (pretend, tentative, eventually, actually…). Distractors must be
+  plausible misreadings (too literal, over-read, wrong person, wrong part of the text).
+- English extracts: original literary prose with rich vocabulary (never copy published texts),
+  ≤ ~170 words, 8–10 glossed words. Quotations inside questions stay short (≤ ~20 words) and
+  text-based questions carry `ref: "text"` (a “Revoir le texte” button in the header).
+- Flashcards: words or terms she probably does not know yet (advanced vocabulary from the
+  extract, analysis terminology, false friends), never basic words.
+- Science, business, maths: application to unfamiliar contexts, scenarios, data and “which
+  statement is correct” items rather than one-word recall; the science stays IGCSE level.
+- If the reports show high scores with little FR use, raise the difficulty further; if scores
+  drop, add scaffolding (examples, hints), but never simplify the English itself.
+
+### Format
+
 - One block ≈ 25 min: 3–5 cards, 7–10 auto-marked items, 1 short written task.
-- **Every screen must fit a phone without scrolling**: card text ≤ ~70 words, ≤ 4 points,
-  ≤ 4 options, extracts ≤ ~170 words.
-- English extracts: original texts only (never copy published texts).
+- **Every screen must fit a phone without scrolling**: card ≤ ~70 words including points,
+  ≤ 4 points, ≤ 4 options of ≤ ~14 words, explanations ≤ ~35 words (French included),
+  extracts ≤ ~170 words. Check with `tools/e2e.py` at `375 667` and `375 548`.
 - Accuracy first: re-check every fact, number and `answer` index before pushing.
 - Never reuse an id that already exists (blocks, steps, cards).
 

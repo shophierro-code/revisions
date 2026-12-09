@@ -101,7 +101,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .segs i.d{background:var(--ink)}
 .segs i.c{background:var(--pink)}
 .tmr{font-family:'Black Han Sans','Archivo Black',sans-serif;font-size:16px;min-width:44px;text-align:right}
-.kick{display:flex;justify-content:space-between;gap:.6em;font-size:.72em;font-weight:800;letter-spacing:.12em}
+.kick{display:flex;justify-content:space-between;align-items:center;gap:.6em;font-size:.72em;font-weight:800;letter-spacing:.12em}
+.kick .tbtn{margin-left:auto;font-size:1.05em;letter-spacing:0;padding:.2em .7em;line-height:1.2}
 .kick .s{color:var(--pink)}
 .kick .m{color:var(--mute)}
 .t{font-family:'Black Han Sans','Archivo Black',sans-serif;font-weight:400;font-size:1.42em;line-height:1.2;margin:0}
@@ -335,7 +336,7 @@ const FIG = {
   ptable: `<svg viewBox="0 0 300 150" role="img" aria-label="Tableau périodique simplifié : les groupes sont les colonnes, les périodes sont les lignes"><g stroke="#1E1035" stroke-width="1.5">${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4, 5, 6, 7].map(c => `<rect x="${78 + c * 26}" y="${38 + r * 26}" width="24" height="24" rx="4" fill="${c < 2 ? '#FFD3E6' : c > 4 ? '#E3F7A8' : '#fff'}"/>`).join('')).join('')}</g><rect x="76" y="36" width="28" height="106" rx="6" fill="none" stroke="#D6156A" stroke-width="3"/><rect x="76" y="88" width="212" height="28" rx="6" fill="none" stroke="#7B4DDB" stroke-width="3"/>${T(72, 24, 12, '#D6156A')}GROUP 1 ↓</text>${T(2, 100, 11, '#7B4DDB')}PERIOD 3</text>${T(2, 114, 11, '#7B4DDB')}→ → →</text>${T(168, 24, 11, '#5B4E77', 700)}metals · non-metals</text></svg>`,
   atomsize: `<svg viewBox="0 0 300 150" role="img" aria-label="Les atomes grossissent en descendant un groupe et rapetissent le long d'une période"><g fill="#EFE6FF" stroke="#1E1035" stroke-width="2"><circle cx="40" cy="24" r="11"/><circle cx="40" cy="62" r="16"/><circle cx="40" cy="117" r="22"/><circle cx="160" cy="110" r="19"/><circle cx="205" cy="110" r="16"/><circle cx="244" cy="110" r="13"/><circle cx="276" cy="110" r="11"/></g><g font-family="Gothic A1, sans-serif" font-weight="800" fill="#1E1035" text-anchor="middle"><text x="40" y="28" font-size="10">Li</text><text x="40" y="66" font-size="11">Na</text><text x="40" y="122" font-size="13">K</text><text x="160" y="114" font-size="11">Na</text><text x="205" y="114" font-size="10">Mg</text><text x="244" y="114" font-size="9">Si</text><text x="276" y="113" font-size="8">Cl</text></g>${T(74, 30, 12, '#D6156A')}down a group</text>${T(74, 47, 12, '#D6156A')}↓ bigger</text>${T(150, 66, 12, '#7B4DDB')}across a period</text>${T(150, 83, 12, '#7B4DDB')}→ smaller</text></svg>`,
   liability: `<svg viewBox="0 0 300 150" role="img" aria-label="Responsabilité illimitée : la maison et la voiture du propriétaire sont en risque. Responsabilité limitée : seul l'argent investi est en risque"><rect x="6" y="10" width="138" height="132" rx="16" fill="#FFE1EE"/><rect x="156" y="10" width="138" height="132" rx="16" fill="#EAFBC4"/>${T(20, 32, 12, '#D6156A')}UNLIMITED</text>${T(170, 32, 12, '#1E1035')}LIMITED</text><path d="M30 92 52 72l22 20v26H30z" fill="#fff" stroke="#1E1035" stroke-width="2.5" stroke-linejoin="round"/><rect x="82" y="98" width="44" height="16" rx="6" fill="#fff" stroke="#1E1035" stroke-width="2.5"/><circle cx="92" cy="116" r="5" fill="#1E1035"/><circle cx="116" cy="116" r="5" fill="#1E1035"/>${T(20, 136, 11, '#1E1035', 700)}house, car at risk</text><g fill="#C8F542" stroke="#1E1035" stroke-width="2.5"><ellipse cx="224" cy="110" rx="22" ry="7"/><ellipse cx="224" cy="100" rx="22" ry="7"/><ellipse cx="224" cy="90" rx="22" ry="7"/></g>${T(168, 136, 11, '#1E1035', 700)}only money invested</text></svg>`,
-  pee: `<svg viewBox="0 0 300 150" role="img" aria-label="Paragraphe P E E : Point, Evidence, Explain"><rect x="20" y="8" width="260" height="38" rx="19" fill="#D6156A"/><rect x="20" y="56" width="260" height="38" rx="19" fill="#1E1035"/><rect x="20" y="104" width="260" height="38" rx="19" fill="#C8F542"/>${T(38, 32, 15, '#fff')}P · Point</text>${T(130, 32, 11, '#FFE1EE', 700)}answer the question</text>${T(38, 80, 15, '#fff')}E · Evidence</text>${T(150, 80, 11, '#EFE6FF', 700)}short quotation</text>${T(38, 128, 15, '#1E1035')}E · Explain</text>${T(144, 128, 11, '#1E1035', 700)}word → effect</text></svg>`
+  pee: `<svg viewBox="0 0 300 162" role="img" aria-label="Paragraphe P E E L : Point, Evidence, Explain, Link"><rect x="20" y="4" width="260" height="34" rx="17" fill="#D6156A"/><rect x="20" y="44" width="260" height="34" rx="17" fill="#1E1035"/><rect x="20" y="84" width="260" height="34" rx="17" fill="#C8F542"/><rect x="20" y="124" width="260" height="34" rx="17" fill="#FF5FA2"/>${T(38, 26, 15, '#fff')}P · Point</text>${T(130, 26, 11, '#FFE1EE', 700)}a precise claim</text>${T(38, 66, 15, '#fff')}E · Evidence</text>${T(150, 66, 11, '#EFE6FF', 700)}embedded quotation</text>${T(38, 106, 15, '#1E1035')}E · Explain</text>${T(144, 106, 11, '#1E1035', 700)}zoom in, explore</text>${T(38, 146, 15, '#1E1035')}L · Link</text>${T(120, 146, 11, '#1E1035', 700)}purpose, reader</text></svg>`
 };
 
 /* ---------- state ---------- */
@@ -501,6 +502,7 @@ async function startSession(sid) {
   P = {sid, free: false, blocks: sess.blocks.map(b => Object.assign({}, b, {steps: [{type: 'intro'}].concat(b.steps, [{type: 'end'}])})), b: rec.cur ? rec.cur.b : 0, s: rec.cur ? rec.cur.s : 0, st: {}, combo: 0};
   P.blocks.push({id: 'rev-' + sid, subject: 'review', title: 'Révision express', titleFr: 'Révision express', minutes: 10, steps: null});
   if (P.b >= P.blocks.length) { P.b = P.blocks.length - 1; P.s = 0; }
+  const CB = P.blocks[P.b]; if (CB.steps && P.s > CB.steps.length - 2) P.s = Math.max(0, CB.steps.length - 2);
   enterBlock(); V.view = 'player'; save(); render(); pushNav();
 }
 function startFree() {
@@ -599,7 +601,7 @@ function renderPlayer() {
   const pos = Math.min(Math.max(P.s, 0), real);
   const segs = B.steps.slice(1, -1).map((x, i) => `<i class="${i < pos - 1 ? 'd' : (i === pos - 1 ? 'c' : '')}"></i>`).join('');
   const kickL = B.subject === 'review' ? 'ENCORE · RÉVISION EXPRESS' : `TRACK ${pad2(P.b + 1)} · ${subj.n.toUpperCase()}`;
-  const kick = `<div class="kick"><span class="s">${kickL}</span><span class="m">${st.type === 'intro' ? '≈ ' + (B.minutes || 25) + ' min' : st.type === 'end' ? '' : pos + ' / ' + real}</span></div>`;
+  const kick = `<div class="kick"><span class="s">${kickL}</span>${textBtn(B, st)}<span class="m">${st.type === 'intro' ? '≈ ' + (B.minutes || 25) + ' min' : st.type === 'end' ? '' : pos + ' / ' + real}</span></div>`;
   const r = renderStep(B, st, kick);
   app.innerHTML = `<div class="ptop"><button class="ib" data-a="quit" aria-label="Quitter (ta progression est gardée)">${ico('x', 20, '#1E1035', 2.6)}</button><div class="segs" style="grid-template-columns:repeat(${Math.max(1, real)},minmax(0,1fr))">${segs}</div><div class="tmr" id="tmr">${mmss(elapsed())}</div></div>
   <div class="fit"><div class="fitin" data-step="${esc(st.id || st.type)}" data-type="${st.type}">${r.body}</div></div><div class="bar">${r.bar}</div>`;
@@ -644,12 +646,12 @@ function renderStep(B, st, kick) {
     const order = (t === 'tf' || st.keep) ? opts.map((_, i) => i) : shuffled(opts.map((_, i) => i), st.id);
     const done = P.st.done;
     const btns = order.map((oi, k) => { let cls = ''; if (done) cls = oi === ans ? 'ok' : (oi === P.st.pick ? 'ko' : 'dim'); const mark = done && oi === ans ? ico('check', 20, '#fff', 3) : done && oi === P.st.pick ? ico('x', 18, '#D6156A', 3) : ''; return `<button class="opt ${cls}" data-a="pick" data-v="${oi}" ${done ? 'disabled' : ''}><span class="L">${'ABCD'[k]}</span><span class="ox">${md(opts[oi])}</span>${mark}</button>`; }).join('');
-    return {body: `${kick}${textBtn(B, st)}${st.quote ? `<div class="quote">${md(st.quote)}</div>` : ''}${qBlock(st)}<div class="opts ${t === 'tf' ? 'tf' : ''}">${btns}</div>${done ? feedback(st, P.st.ok, B) : ''}`,
+    return {body: `${kick}${st.quote ? `<div class="quote">${md(st.quote)}</div>` : ''}${qBlock(st)}<div class="opts ${t === 'tf' ? 'tf' : ''}">${btns}</div>${done ? feedback(st, P.st.ok, B) : ''}`,
       bar: done ? contBtn() : `<button class="btn ghost" data-a="skip">Je ne sais pas</button>`};
   }
   if (t === 'input') {
     const done = P.st.done;
-    return {body: `${kick}${textBtn(B, st)}${st.quote ? `<div class="quote">${md(st.quote)}</div>` : ''}${qBlock(st)}<input id="inp" class="inp ${done ? (P.st.ok ? 'ok' : 'ko') : ''}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Ta réponse…" value="${esc(P.st.val || '')}" ${done ? 'disabled' : ''}>${done && !P.st.ok ? `<div class="hint">Réponse attendue : <b>${esc(st.answers[0])}</b></div>` : ''}${done ? feedback(st, P.st.ok, B) : ''}`,
+    return {body: `${kick}${st.quote ? `<div class="quote">${md(st.quote)}</div>` : ''}${qBlock(st)}<input id="inp" class="inp ${done ? (P.st.ok ? 'ok' : 'ko') : ''}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Ta réponse…" value="${esc(P.st.val || '')}" ${done ? 'disabled' : ''}>${done && !P.st.ok ? `<div class="hint">Réponse attendue : <b>${esc(st.answers[0])}</b></div>` : ''}${done ? feedback(st, P.st.ok, B) : ''}`,
       bar: done ? contBtn() : `<button class="btn ghost" data-a="skip">Je ne sais pas</button><button class="btn pri bh grow" data-a="check">VALIDER</button>`};
   }
   if (t === 'match') {
@@ -679,7 +681,7 @@ function renderStep(B, st, kick) {
     if (!done) {
       const draft = P.st.val != null ? P.st.val : ((r.dr && r.dr[st.id]) || '');
       P.st.val = draft;
-      return {body: `${kick}${textBtn(B, st)}${qBlock(st)}${st.hint ? `<div class="hint">${md(st.hint)}</div>` : ''}<textarea class="ta" placeholder="Écris ta réponse en anglais…" aria-label="Ta réponse">${esc(draft)}</textarea><div class="wc" id="wc">${words(draft)} mot${words(draft) > 1 ? 's' : ''}${st.minWords ? ' · objectif ' + st.minWords : ''}</div>`,
+      return {body: `${kick}${qBlock(st)}${st.hint ? `<div class="hint">${md(st.hint)}</div>` : ''}<textarea class="ta" placeholder="Écris ta réponse en anglais…" aria-label="Ta réponse">${esc(draft)}</textarea><div class="wc" id="wc">${words(draft)} mot${words(draft) > 1 ? 's' : ''}${st.minWords ? ' · objectif ' + st.minWords : ''}</div>`,
         bar: `<button class="btn pri bh" data-a="wsubmit">VALIDER MA RÉPONSE</button>`};
     }
     const fr = P.st.fr && st.modelFr;
@@ -823,7 +825,7 @@ function renderPath() {
   </div></div>${nav('path')}`;
 }
 function renderCards() {
-  const per = 9; const up = [];
+  const per = 6; const up = [];
   (CI ? CI.sessions : []).forEach(s => (s.blocks || []).forEach(b => { if (!S.cards.some(c => c.id === b.id)) up.push(b); }));
   const all = S.cards.map(c => ({c})).concat(up.slice(0, 3).map(b => ({lock: b})));
   const pages = Math.max(1, Math.ceil(all.length / per)); if (V.page >= pages) V.page = pages - 1; if (V.page < 0) V.page = 0;
