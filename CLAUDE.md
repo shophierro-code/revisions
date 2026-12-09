@@ -5,6 +5,8 @@ Public repository, served by GitHub Pages at https://shophierro-code.github.io/r
 
 **Never commit personal data here**: no names, school, grades, e-mail addresses, the student's
 answers, bilans or any analysis of them. Only app code and lesson content belong in this repo.
+The report recipients come from the private setup link (`?c=` parameter, stored on the phone),
+never from the code.
 
 ## Files
 
@@ -50,7 +52,14 @@ Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee
 ## Pedagogy rules
 
 - Level: IGCSE (9–1), Year 10. Use exam command words (state, describe, explain) and marks.
-- Explanations in simple English with a full French version; questions in English with `qFr`.
+- The student is 14: motivating but never childish (no baby talk, no cute mascots).
+- English first. French is only a safety net, shown when she taps FR: card `fr`, keyword
+  translations and the reading glossary stay hidden until asked, and every FR tap is counted
+  in the report.
+- Exercises test her comprehension of English: questions are shown in English only and `qFr`
+  appears only after she has answered (with `explainFr`). Write questions she can answer only
+  if she understood the English (meaning of words, ideas from the cards and texts).
+- Explanations in simple English; still provide full French versions (`fr`, `qFr`, `explainFr`, `modelFr`).
 - One block ≈ 25 min: 3–5 cards, 7–10 auto-marked items, 1 short written task.
 - **Every screen must fit a phone without scrolling**: card text ≤ ~70 words, ≤ 4 points,
   ≤ 4 options, extracts ≤ ~170 words.

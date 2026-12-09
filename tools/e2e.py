@@ -24,7 +24,7 @@ def run(vw, vh, n_sessions, shot_dir=None, label='', wrong_every=4):
         page = ctx.new_page()
         page.on('console', lambda m: out['errors'].append(m.text) if m.type == 'error' and 'fonts.g' not in m.text and 'ERR_' not in m.text else None)
         page.on('pageerror', lambda e: out['errors'].append('PAGEERROR ' + str(e)))
-        page.goto(BASE + '#papa=papa@example.com&nom=Alex')
+        page.goto(BASE + "?c=WyJhQGV4YW1wbGUuY29tIiwiYkBleGFtcGxlLmNvbSJd#nom=Alex")
         page.wait_for_selector('#f-name')
         if shot_dir: page.screenshot(path=f'{shot_dir}/{label}00_setup.png')
         page.click('[data-a="setupSave"]')

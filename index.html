@@ -270,6 +270,9 @@ const SUBJ = {
 const RANKS = [[0, 'TRAINEE'], [500, 'DEBUT'], [1200, 'RISING STAR'], [2200, 'MAIN STAGE'], [3500, 'HEADLINER'], [5000, 'WORLD TOUR'], [7000, 'LEGEND']];
 const DAYS = ['DIMANCHE', 'LUNDI', 'MARDI', 'MERCREDI', 'JEUDI', 'VENDREDI', 'SAMEDI'];
 const PAIRC = ['#D6156A', '#7B4DDB', '#1E1035', '#0E7C86'];
+const isMail = e => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);
+const recipients = () => (S.profile.to && S.profile.to.length ? S.profile.to : (S.profile.email ? [S.profile.email] : []));
+const masked = () => recipients().map(e => e[0] + '•••@' + e.split('@')[1]).join(' et ');
 const app = document.getElementById('app');
 const sheetEl = document.getElementById('sheet');
 
@@ -322,11 +325,8 @@ const flame = s => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hid
 const star = (s, f = '#fff') => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z" fill="${f}" stroke="#1E1035" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
 const spark = s => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="#C8F542"/></svg>`;
 function bibi(mood) {
-  const eyes = mood === 'ok' ? '<path d="M22 27q3-4 6 0M32 27q3-4 6 0" fill="none" stroke="#1E1035" stroke-width="2.2" stroke-linecap="round"/>'
-    : mood === 'ko' ? '<path d="M22 25.5l5 2.5M38 25.5l-5 2.5" stroke="#1E1035" stroke-width="2.2" stroke-linecap="round"/><circle cx="25.5" cy="29.5" r="2" fill="#1E1035"/><circle cx="34.5" cy="29.5" r="2" fill="#1E1035"/>'
-    : '<circle cx="25" cy="27" r="2.6" fill="#1E1035"/><circle cx="35" cy="27" r="2.6" fill="#1E1035"/>';
-  const mouth = mood === 'ko' ? '<path d="M26 35q4-3 8 0" fill="none" stroke="#1E1035" stroke-width="2.2" stroke-linecap="round"/>' : mood === 'ok' ? '<path d="M25 32q5 6 10 0" fill="none" stroke="#1E1035" stroke-width="2.2" stroke-linecap="round"/>' : '<path d="M27 32q3 3 6 0" fill="none" stroke="#1E1035" stroke-width="2" stroke-linecap="round"/>';
-  return `<svg class="bibi" viewBox="0 0 60 60" role="img" aria-label="Bibi, ton guide"><path d="M30 3l7.4 15.2 16.6 2.2-12.2 11.6 3 16.6L30 40.5 15.2 48.6l3-16.6L6 20.4l16.6-2.2z" fill="#C8F542" stroke="#1E1035" stroke-width="2.6" stroke-linejoin="round"/>${eyes}<circle cx="21" cy="32" r="2.4" fill="#FF5FA2" opacity=".7"/><circle cx="39" cy="32" r="2.4" fill="#FF5FA2" opacity=".7"/>${mouth}</svg>`;
+  const c = mood === 'ko' ? '#FF5FA2' : '#C8F542';
+  return `<svg class="bibi" viewBox="0 0 60 60" role="img" aria-label="Coach"><circle cx="30" cy="30" r="28" fill="#1E1035"/><path d="M30 9l5 16 16 5-16 5-5 16-5-16-16-5 16-5z" fill="${c}"/><circle cx="46" cy="14" r="3" fill="${c}" opacity=".8"/></svg>`;
 }
 const T = (x, y, s, c, w) => `<text x="${x}" y="${y}" font-family="Gothic A1, sans-serif" font-weight="${w || 800}" font-size="${s || 12}" fill="${c || '#1E1035'}">`;
 const FIG = {
@@ -404,7 +404,7 @@ function nav(on) {
   return `<nav class="nav">${b('home', 'home', 'Aujourd\'hui')}${b('path', 'map', 'Parcours')}${b('cards', 'cards', 'Cartes')}</nav>`;
 }
 function render() {
-  if (!S.profile.name || !S.profile.email) V.view = V.view === 'player' ? 'player' : 'setup';
+  if (!S.profile.name) V.view = V.view === 'player' ? 'player' : 'setup';
   const fn = {setup: renderSetup, home: renderHome, player: renderPlayer, end: renderEnd, path: renderPath, cards: renderCards}[V.view] || renderHome;
   fn();
   app.scrollLeft = 0; app.scrollTop = 0;
@@ -421,13 +421,17 @@ function renderSetup() {
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const tip = standalone ? '' : `<div class="tip"><b>Astuce :</b> pour l'avoir comme une vraie appli, ${ios ? 'appuie sur le bouton <b>Partager</b> puis <b>« Sur l\'écran d\'accueil »</b>' : 'ouvre le menu <b>⋮</b> puis <b>« Ajouter à l\'écran d\'accueil »</b>'}, puis ouvre <b>Setlist</b> depuis l'icône. Fais-le avant de commencer.</div>`;
   app.innerHTML = `<div class="fit"><div class="fitin setup cen">
-    <div class="center">${bibi('ok').replace('class="bibi"', 'class="bibi" style="width:4.4em;height:4.4em"')}<h1 class="bh big">Bienvenue sur Setlist !</h1>
-    <p class="lead">Chaque jour, une séance d'environ 1 h : deux <b>tracks</b> de cours et un <b>encore</b> de révision. Tu gagnes de l'XP, des cartes et tu montes en rang.</p></div>
+    <div class="center">${bibi('ok').replace('class="bibi"', 'class="bibi" style="width:4.4em;height:4.4em"')}<h1 class="bh big">Bienvenue sur Setlist !</h1>
+    <p class="lead">Chaque jour, une séance d'environ 1 h : deux <b>tracks</b> de cours et un <b>encore</b> de révision. Tout est en anglais, avec le français seulement si tu en as besoin. À la fin, ton bilan part chez tes parents en un geste.</p></div>
     <label class="fld"><span>Ton prénom</span><input id="f-name" class="inp" autocomplete="given-name" value="${esc(S.profile.name || hp.nom || '')}"></label>
-    <label class="fld"><span>E-mail de papa <small>(il reçoit ton bilan après chaque séance)</small></span><input id="f-mail" class="inp" type="email" inputmode="email" autocomplete="off" autocapitalize="off" value="${esc(S.profile.email || hp.papa || '')}"></label>
+    ${recipients().length ? '' : `<label class="fld"><span>E-mail d'un parent <small>(pour recevoir tes bilans)</small></span><input id="f-mail" class="inp" type="email" inputmode="email" autocomplete="off" autocapitalize="off"></label>`}
     ${tip}
   </div></div>
-  <div class="bar"><button class="btn pri bh" data-a="setupSave">C'EST PARTI ! ${spark(18)}</button></div>`;
+  <div class="bar"><button class="btn pri bh" data-a="setupSave">C'EST PARTI ! ${spark(18)}</button></div>`;
+}
+function readConfig() {
+  let c = new URLSearchParams(location.search).get('c') || parseHash().c; if (!c) return;
+  try { c = c.replace(/-/g, '+').replace(/_/g, '/'); while (c.length % 4) c += '='; const arr = JSON.parse(atob(c)); if (Array.isArray(arr)) { const ok = arr.filter(isMail); if (ok.length) { S.profile.to = ok; save(); } } } catch (e) {}
 }
 function parseHash() { const o = {}; (location.hash || '').replace(/^#/, '').split('&').forEach(p => { const i = p.indexOf('='); if (i > 0) o[decodeURIComponent(p.slice(0, i))] = decodeURIComponent(p.slice(i + 1)); }); return o; }
 
@@ -460,9 +464,9 @@ function renderHome() {
   const al = albums().map(a => `<div class="alb"><div class="an">${esc((SUBJ[a.k] || SUBJ.review).n.toUpperCase())}</div><div class="av">${a.d}/${a.t}</div><div class="bar6"><i style="width:${a.t ? Math.round(a.d / a.t * 100) : 0}%"></i></div></div>`).join('');
   const lastDone = CI ? [...CI.sessions].reverse().find(s => isDone(s.id)) : null;
   let foot = '';
-  if (lastDone) { const r = recOf(lastDone.id); foot = r.bilan ? `${ico('check', 16, '#D6156A', 3)}<span>Bilan de la séance ${lastDone.n} envoyé à papa le ${frDate(r.bilan)}</span>` : `${ico('mail', 16, '#D6156A', 2.4)}<span>Bilan de la séance ${lastDone.n} pas encore envoyé · <button data-a="openEnd" data-v="${lastDone.id}">l'envoyer</button></span>`; }
+  if (lastDone) { const r = recOf(lastDone.id); foot = r.bilan ? `${ico('check', 16, '#D6156A', 3)}<span>Bilan de la séance ${lastDone.n} envoyé le ${frDate(r.bilan)}</span>` : `${ico('mail', 16, '#D6156A', 2.4)}<span>Bilan de la séance ${lastDone.n} pas encore envoyé · <button data-a="openEnd" data-v="${lastDone.id}">l'envoyer</button></span>`; }
   app.innerHTML = `<div class="fit"><div class="fitin">
-    <div class="hrow"><div class="hl"><div class="k">ÉPISODE ${ep} · ${DAYS[new Date().getDay()]}</div><h1 class="bh big">Salut ${esc(S.profile.name)} !</h1></div>
+    <div class="hrow"><div class="hl"><div class="k">ÉPISODE ${ep} · ${DAYS[new Date().getDay()]}</div><h1 class="bh big">Salut ${esc(S.profile.name)} !</h1></div>
       <div class="streak" aria-label="${st} jours d'affilée">${flame(20)}<b>${st}</b><small>jour${st > 1 ? 's' : ''}<br>d'affilée</small></div>
       <button class="gear" data-a="settings" aria-label="Réglages">${ico('gear', 18, '#1E1035', 2)}</button>
       <span class="sticker">화이팅!</span></div>
@@ -604,14 +608,14 @@ function frBtn(on, cls) { return `<button class="${cls || 'frb'} ${on ? 'on' : '
 const contBtn = (label) => `<button class="btn pri bh" data-a="next">${label || 'CONTINUER'} ${ico('next', 18, '#fff', 3)}</button>`;
 function feedback(st, ok, B) {
   const fr = P.st.fr; const ex = fr ? (st.explainFr || st.explain) : (st.explain || st.explainFr);
-  const head = ok ? pick(['Bien joué !', 'Exact !', 'Parfait !', 'Yes !', 'Bravo !'], st.id) + ' +10 XP' : (P.st.skip ? 'Pas grave, voici la réponse.' : pick(['Pas tout à fait…', 'Presque !', 'Oups…'], st.id));
+  const head = ok ? pick(['Correct!', 'Nice one!', 'Spot on!', 'Exactly!', 'Yes!'], st.id) + ' +10 XP' : (P.st.skip ? 'No problem, here is the answer.' : pick(['Not quite…', 'Almost!', 'Careful…'], st.id));
   const combo = ok && P.combo >= 3 ? ` · COMBO ×${P.combo}` : '';
-  const hasFr = !!(st.explainFr && st.explain);
+  const hasFr = !!((st.explainFr && st.explain) || st.qFr);
   return `<div class="say">${bibi(ok ? 'ok' : 'ko')}<div class="bub ${ok ? 'ok' : 'ko'}">${hasFr ? frBtn(fr) : ''}<p class="hd">${esc(head + combo)}</p>${ex ? `<p>${md(ex)}</p>` : ''}</div></div>`;
 }
 function qBlock(st) {
   const fr = P.st.fr && st.qFr; const hasFr = !!st.qFr;
-  return `<div class="qrow"><h2 class="q">${md(fr ? st.qFr : st.q)}</h2>${hasFr && !P.st.done ? frBtn(P.st.fr, 'mini-fr') : ''}</div>`;
+  return `<div class="qrow"><h2 class="q">${md(fr && P.st.done ? st.qFr : st.q)}</h2></div>`;
 }
 function textBtn(B, st) { return st.ref === 'text' && B.text ? `<button class="tbtn" data-a="text">${ico('doc', 16, '#1E1035', 2.2)} Revoir le texte</button>` : ''; }
 function ptRow(p, i) { const pro = /^\+\s/.test(p), con = /^[-–]\s/.test(p); const txt = (pro || con) ? p.replace(/^[+\-–]\s/, '') : p; return `<div class="pt ${con ? 'con' : ''}"><span class="n">${pro ? '+' : con ? '–' : i + 1}</span><span>${md(txt)}</span></div>`; }
@@ -626,13 +630,14 @@ function renderStep(B, st, kick) {
   if (t === 'card') {
     const fr = P.st.fr; const txt = fr ? (st.fr || st.en) : st.en; const pts = fr ? (st.pointsFr || st.points) : st.points;
     const flagged = blockRec().flags.includes(st.id);
-    return {body: `${kick}<h2 class="t">${esc(fr && st.titleFr ? st.titleFr : st.title)}</h2>${st.figure && FIG[st.figure] ? `<div class="fig panel">${FIG[st.figure]}</div>` : ''}<div class="say">${bibi()}<div class="bub">${st.fr ? frBtn(fr) : ''}<p>${md(txt)}</p></div></div>${pts && pts.length ? `<div class="pts">${pts.map(ptRow).join('')}</div>` : ''}${st.keywords ? `<div class="chips">${st.keywords.map(k => `<span class="chip">${esc(k[0])} <i>· ${esc(k[1])}</i></span>`).join('')}</div>` : ''}`,
+    return {body: `${kick}<h2 class="t">${esc(fr && st.titleFr ? st.titleFr : st.title)}</h2>${st.figure && FIG[st.figure] ? `<div class="fig panel">${FIG[st.figure]}</div>` : ''}<div class="say">${bibi()}<div class="bub">${st.fr ? frBtn(fr) : ''}<p>${md(txt)}</p></div></div>${pts && pts.length ? `<div class="pts">${pts.map(ptRow).join('')}</div>` : ''}${st.keywords ? `<div class="chips">${st.keywords.map(k => `<span class="chip">${esc(k[0])}${fr ? ` <i>· ${esc(k[1])}</i>` : ''}</span>`).join('')}</div>` : ''}`,
       bar: `<button class="btn ghost ${flagged ? 'on' : ''}" data-a="flag">${flagged ? 'Noté !' : 'Pas compris'}</button><button class="btn pri bh grow" data-a="next">SUIVANT ${ico('next', 18, '#fff', 3)}</button>`};
   }
   if (t === 'read') {
     const tx = B.text || {title: '', body: ''};
     const paras = String(tx.body).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('');
-    return {body: `${kick}<div class="extract"><h3>${esc(tx.title)}</h3>${paras}</div>${tx.gloss ? `<div class="gloss">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`, bar: contBtn('J\'AI LU')};
+    const gl = tx.gloss && P.st.gl;
+    return {body: `${kick}<div class="extract"><h3>${esc(tx.title)}</h3>${paras}</div>${tx.gloss ? `<button class="tbtn" data-a="gloss">${gl ? 'Masquer le vocabulaire' : 'Mots difficiles (FR)'}</button>` : ''}${gl ? `<div class="gloss">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`, bar: contBtn('J\'AI LU')};
   }
   if (t === 'mcq' || t === 'tf') {
     const opts = t === 'tf' ? ['True', 'False'] : st.options; const ans = t === 'tf' ? (st.answer ? 0 : 1) : st.answer;
@@ -694,7 +699,7 @@ function renderStep(B, st, kick) {
     else if (st.dir === 0) prompt = `<div class="prompt"><span class="pw">${esc(d.f)}</span>${hasVoice('en') ? `<button class="say2" data-a="sayen" data-v="${esc(st.cid)}">${ico('sound', 14, '#1E1035', 2.4)} écouter</button>` : ''}</div><h2 class="q">Ça veut dire…</h2>`;
     else prompt = `<div class="prompt"><span class="pm">${esc(d.b)}</span></div><h2 class="q">Quel est le mot anglais ?</h2>`;
     const btns = st.opts.map((o, k) => { let cls = ''; if (done) cls = k === st.ans ? 'ok' : (k === P.st.pick ? 'ko' : 'dim'); const mark = done && k === st.ans ? ico('check', 20, '#fff', 3) : done && k === P.st.pick ? ico('x', 18, '#D6156A', 3) : ''; return `<button class="opt ${cls}" data-a="rpick" data-v="${k}" ${done ? 'disabled' : ''}><span class="L">${'ABCD'[k]}</span><span class="ox">${esc(o)}</span>${mark}</button>`; }).join('');
-    const fb = done ? `<div class="say">${bibi(P.st.ok ? 'ok' : 'ko')}<div class="bub ${P.st.ok ? 'ok' : 'ko'}"><p class="hd">${P.st.ok ? 'Exact ! +5 XP' : 'À retenir : ' + esc(st.opts[st.ans])}</p></div></div>` : '';
+    const fb = done ? `<div class="say">${bibi(P.st.ok ? 'ok' : 'ko')}<div class="bub ${P.st.ok ? 'ok' : 'ko'}"><p class="hd">${P.st.ok ? 'Correct! +5 XP' : 'Remember: ' + esc(st.opts[st.ans])}</p></div></div>` : '';
     return {body: `${kick}${prompt}<div class="opts">${btns}</div>${fb}`, bar: done ? contBtn() : `<button class="btn ghost" data-a="rskip">Je ne sais pas</button>`};
   }
   if (t === 'end') {
@@ -705,7 +710,7 @@ function renderStep(B, st, kick) {
     const card = B.subject === 'review' ? '' : photocard({s: B.subject, t: B.titleFr || B.title, d: today()}, 'NOUVELLE CARTE');
     const conf = Array.from({length: 14}, (_, i) => `<i style="left:${(i * 37) % 100}%;animation-delay:${(i % 7) * .12}s"></i>`).join('');
     const line = n && k / n >= .8 ? 'Énorme ! Tu maîtrises ce track.' : n && k / n >= .5 ? 'Bien joué ! On reverra les points difficiles.' : 'Bravo d\'être allée au bout. On reprendra ça ensemble.';
-    return {body: `<div class="clear"><div class="conf" aria-hidden="true">${conf}</div><div class="k">${B.subject === 'review' ? 'ENCORE' : 'TRACK ' + pad2(P.b + 1) + ' · ' + esc(subjOf(B).n.toUpperCase())}</div><h2 class="bh huge">${B.subject === 'review' ? 'ENCORE CLEAR !' : 'TRACK CLEAR !'}</h2></div><div class="stats"><div><b>${k}/${n}</b><span>bonnes réponses</span></div><div><b>${Math.max(1, Math.round((r.t || 0) / 60))}'</b><span>temps</span></div><div><b>+${r.xp || 0}</b><span>XP</span></div></div>${card}<div class="say">${bibi('ok')}<div class="bub ok"><p>${esc(line)}</p></div></div>`, bar: contBtn(label)};
+    return {body: `<div class="clear"><div class="conf" aria-hidden="true">${conf}</div><div class="k">${B.subject === 'review' ? 'ENCORE' : 'TRACK ' + pad2(P.b + 1) + ' · ' + esc(subjOf(B).n.toUpperCase())}</div><h2 class="bh huge">${B.subject === 'review' ? 'ENCORE CLEAR !' : 'TRACK CLEAR !'}</h2></div><div class="stats"><div><b>${k}/${n}</b><span>bonnes réponses</span></div><div><b>${Math.max(1, Math.round((r.t || 0) / 60))}'</b><span>temps</span></div><div><b>+${r.xp || 0}</b><span>XP</span></div></div>${card}<div class="say">${bibi('ok')}<div class="bub ok"><p>${esc(line)}</p></div></div>`, bar: contBtn(label)};
   }
   return {body: `${kick}<p>Étape inconnue.</p>`, bar: contBtn()};
 }
@@ -729,18 +734,18 @@ function renderEnd() {
   const rk = rankOf(S.xp);
   const tl = (meta.blocks || []).map((b, i) => { const r = rec.blocks[b.id] || {}; const v = Object.values(r.res || {}); return `<div class="tl2"><span>TRACK ${pad2(i + 1)} · ${esc(subjOf(b).n)}</span><b>${v.filter(x => x.ok).length}/${v.length}</b></div>`; }).join('');
   const rv = rec.blocks['rev-' + sid]; const rvi = rv && rv.items ? rv.items : [];
-  const email = S.profile.email;
+  const to = recipients();
   app.innerHTML = `<div class="fit"><div class="fitin cen">
-    <div class="clear"><div class="k">SÉANCE ${meta.n} · ${frDate(rec.finished)}</div><h1 class="bh huge">CONCERT TERMINÉ !</h1></div>
+    <div class="clear"><div class="k">SÉANCE ${meta.n} · ${frDate(rec.finished)}</div><h1 class="bh huge">CONCERT TERMINÉ !</h1></div>
     <div class="stats s4"><div><b>${mins} min</b><span>de travail</span></div><div><b>${sum.pct}%</b><span>de bonnes réponses</span></div><div><b>${streakNow()}</b><span>jour${streakNow() > 1 ? 's' : ''} d'affilée</span></div><div><b>${rk.name}</b><span>${S.xp} XP</span></div></div>
     <div class="tlist">${tl}${rvi.length ? `<div class="tl2"><span>ENCORE · Révision</span><b>${rvi.filter(x => x[1]).length}/${rvi.length}</b></div>` : ''}</div>
-    <div class="say">${bibi('ok')}<div class="bub ok"><p class="hd">${rec.bilan ? 'Bilan envoyé, merci !' : 'Dernière étape : envoie ton bilan à papa.'}</p><p>${rec.bilan ? 'Tu peux le renvoyer si besoin.' : 'Ton appli de mails va s\'ouvrir avec le bilan déjà écrit : il te suffit d\'appuyer sur Envoyer.'}</p></div></div>
+    <div class="say">${bibi('ok')}<div class="bub ok"><p class="hd">${rec.bilan ? 'Bilan envoyé, merci !' : 'Dernière étape : envoie ton bilan.'}</p><p>${rec.bilan ? 'Tu peux le renvoyer si besoin.' : 'Ton appli de mails s\'ouvre avec le bilan déjà écrit pour tes parents : appuie juste sur Envoyer.'}</p></div></div>
   </div></div>
   <div class="bar" style="flex-direction:column;gap:8px">
-    <a class="btn pri bh" id="mailbtn" href="#" data-a="mailed" data-v="${sid}">${ico('mail', 20, '#fff', 2.4)} ${email ? 'ENVOYER MON BILAN À PAPA' : 'AJOUTE L\'E-MAIL DE PAPA'}</a>
+    <a class="btn pri bh" id="mailbtn" href="#" data-a="mailed" data-v="${sid}">${ico('mail', 20, '#fff', 2.4)} ${to.length ? 'ENVOYER MON BILAN' : 'AJOUTE UNE ADRESSE'}</a>
     <div style="display:flex;gap:8px"><button class="btn ghost sm" data-a="copyBilan" data-v="${sid}">${ico('copy', 16, '#1E1035', 2.2)} Copier</button>${navigator.share ? `<button class="btn ghost sm" data-a="shareBilan" data-v="${sid}">${ico('share', 16, '#1E1035', 2.2)} Partager</button>` : ''}<button class="btn dark sm" data-a="go" data-v="home">${ico('home', 16, '#fff', 2.2)} Accueil</button></div>
   </div>`;
-  if (email) bilan(sid).then(b => { const a = document.getElementById('mailbtn'); if (a) a.href = 'mailto:' + encodeURIComponent(email).replace('%40', '@') + '?subject=' + encodeURIComponent(b.subject) + '&body=' + encodeURIComponent(b.body); });
+  if (to.length) bilan(sid).then(b => { const a = document.getElementById('mailbtn'); if (a) a.href = 'mailto:' + to.join(',') + '?subject=' + encodeURIComponent(b.subject) + '&body=' + encodeURIComponent(b.body); });
 }
 function scoreOf(sid) {
   const rec = recOf(sid); let n = 0, k = 0, t = 0;
@@ -814,7 +819,7 @@ function renderPath() {
     <div class="hrow"><div class="hl"><div class="k">TON PARCOURS</div><h1 class="bh big">${doneN} séance${doneN > 1 ? 's' : ''} faite${doneN > 1 ? 's' : ''}</h1></div><div class="streak">${flame(20)}<b>${streakNow()}</b><small>jour${streakNow() > 1 ? 's' : ''}<br>d'affilée</small></div></div>
     <div class="tiles">${tiles || '<div class="tile lock"><span class="tb">Chargement…</span></div>'}</div>
     ${pages > 1 ? `<div class="pager"><button class="ib" data-a="page" data-v="-1" aria-label="Page précédente">${ico('back', 18, '#1E1035', 2.6)}</button><span>${V.page + 1} / ${pages}</span><button class="ib" data-a="page" data-v="1" aria-label="Page suivante">${ico('next', 18, '#1E1035', 2.6)}</button></div>` : ''}
-    <div class="tip">Chaque séance terminée envoie un bilan à papa. Les séances suivantes sont préparées à partir de tes réponses.</div>
+    <div class="tip">Chaque séance terminée envoie un bilan à tes parents. Les séances suivantes sont préparées à partir de tes réponses.</div>
   </div></div>${nav('path')}`;
 }
 function renderCards() {
@@ -837,8 +842,9 @@ function closeSheet() { sheetEl.innerHTML = ''; }
 function settingsSheet() {
   openSheet(`<div class="shh"><h2 class="bh">Réglages</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div>
     <label class="fld"><span>Ton prénom</span><input id="s-name" class="inp" value="${esc(S.profile.name)}"></label>
-    <label class="fld"><span>E-mail de papa</span><input id="s-mail" class="inp" type="email" inputmode="email" autocapitalize="off" value="${esc(S.profile.email)}"></label>
+    ${recipients().length ? '' : `<label class="fld"><span>E-mail d'un parent</span><input id="s-mail" class="inp" type="email" inputmode="email" autocapitalize="off"></label>`}
     <button class="btn pri" data-a="settingsSave">Enregistrer</button>
+    ${recipients().length ? `<div class="small">Les bilans partent à ${esc(masked())}.</div>` : ''}
     <hr><div class="small"><b>Sauvegarde.</b> Ta progression est gardée sur ce téléphone. Chaque bilan contient aussi un code de sauvegarde : colle-le ici pour tout récupérer sur un autre téléphone.</div>
     <button class="btn ghost" data-a="copyBackup">${ico('copy', 16, '#1E1035', 2.2)} Copier ma sauvegarde</button>
     <textarea id="s-code" class="inp" placeholder="Colle un code de sauvegarde (G:…)"></textarea>
@@ -848,7 +854,7 @@ function settingsSheet() {
 }
 function textSheet() {
   const B = curBlock(); const tx = B.text || {title: '', body: ''};
-  openSheet(`<div class="shh"><h2 class="bh">${esc(tx.title)}</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div><div class="extract" style="font-size:16px">${String(tx.body).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>${tx.gloss ? `<div class="gloss" style="font-size:16px">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`);
+  openSheet(`<div class="shh"><h2 class="bh">${esc(tx.title)}</h2><button class="ib" data-a="closeSheet" aria-label="Fermer">${ico('x', 20, '#1E1035', 2.6)}</button></div><div class="extract" style="font-size:16px">${String(tx.body).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>${tx.gloss ? `<button class="tbtn" style="font-size:16px" data-a="sgloss">${V.gl ? 'Masquer le vocabulaire' : 'Mots difficiles (FR)'}</button>` : ''}${tx.gloss && V.gl ? `<div class="gloss" style="font-size:16px">${tx.gloss.map(g => `<span>${esc(g[0])} <i>· ${esc(g[1])}</i></span>`).join('')}</div>` : ''}`);
 }
 function endSheet(sid) {
   const meta = CI.sessions.find(s => s.id === sid); const rec = recOf(sid); const sc = scoreOf(sid);
@@ -871,17 +877,18 @@ const act = {
   settings() { settingsSheet(); },
   closeSheet(v, el, e) { if (e && el.classList.contains('shb') && e.target !== el) return; closeSheet(); },
   setupSave() {
-    const n = document.getElementById('f-name').value.trim(); const m = document.getElementById('f-mail').value.trim();
+    const n = document.getElementById('f-name').value.trim(); const mf = document.getElementById('f-mail');
     if (!n) { toast('Écris ton prénom'); return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) { toast('Vérifie l\'e-mail de papa'); return; }
-    S.profile.name = n; S.profile.email = m; save();
+    if (mf) { const m = mf.value.trim(); if (!isMail(m)) { toast('Vérifie l\'adresse e-mail'); return; } S.profile.to = [m]; }
+    S.profile.name = n; save();
     if (location.hash) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
     V.view = 'home'; render();
   },
   settingsSave() {
-    const n = document.getElementById('s-name').value.trim(); const m = document.getElementById('s-mail').value.trim();
-    if (!n || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) { toast('Prénom et e-mail valides, s\'il te plaît'); return; }
-    S.profile.name = n; S.profile.email = m; save(); closeSheet(); render(); toast('Enregistré');
+    const n = document.getElementById('s-name').value.trim(); const mf = document.getElementById('s-mail');
+    if (!n) { toast('Écris ton prénom'); return; }
+    if (mf) { const m = mf.value.trim(); if (!isMail(m)) { toast('Vérifie l\'adresse e-mail'); return; } S.profile.to = [m]; }
+    S.profile.name = n; save(); closeSheet(); render(); toast('Enregistré');
   },
   async copyBackup() { copyText(await pack({v: 1, app: VERSION, backup: true, profile: S.profile, sessions: S.sessions, state: stateSnapshot(true)})); },
   async restore() {
@@ -908,7 +915,9 @@ const act = {
   },
   fr() { P.st.fr = !P.st.fr; if (P.st.fr) blockRec().fr++; save(); render(); },
   flag() { const st = curBlock().steps[P.s]; const r = blockRec(); const i = r.flags.indexOf(st.id); if (i < 0) { r.flags.push(st.id); toast('Noté : on y reviendra.'); } else r.flags.splice(i, 1); save(); render(); },
-  text() { textSheet(); },
+  text() { V.gl = false; textSheet(); },
+  gloss() { P.st.gl = !P.st.gl; if (P.st.gl) blockRec().fr++; save(); render(); },
+  sgloss() { V.gl = !V.gl; if (V.gl && P) { blockRec().fr++; save(); } textSheet(); },
   pick(v) { const st = curBlock().steps[P.s]; if (P.st.done) return; const i = Number(v); const ans = st.type === 'tf' ? (st.answer ? 0 : 1) : st.answer; result(st, i === ans, i); },
   skip() { const st = curBlock().steps[P.s]; if (P.st.done) return; P.st.skip = true; result(st, false, st.type === 'input' ? '' : -1); },
   check() {
@@ -942,7 +951,7 @@ const act = {
   openEnd(v) { endSheet(v); },
   openEndView(v) { closeSheet(); V.endSid = v; V.view = 'end'; render(); },
   mailed(v, el, e) {
-    if (!S.profile.email) { e.preventDefault(); settingsSheet(); return; }
+    if (!recipients().length) { e.preventDefault(); settingsSheet(); return; }
     if (el.getAttribute('href') === '#') { e.preventDefault(); toast('Préparation du bilan…'); return; }
     const rec = recOf(v); rec.bilan = new Date().toISOString(); save();
     setTimeout(() => { if (V.view === 'end') render(); }, 800);
@@ -975,6 +984,7 @@ document.addEventListener('click', e => {
 
 /* ---------- boot ---------- */
 (async function boot() {
+  readConfig();
   render();
   await loadIndex();
   loadArabic();
