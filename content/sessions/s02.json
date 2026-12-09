@@ -1,0 +1,263 @@
+{
+  "id": "s02",
+  "n": 2,
+  "blocks": [
+    {
+      "id": "en-02",
+      "subject": "english",
+      "title": "Close reading: find it, then read between the lines",
+      "titleFr": "Lecture attentive : trouver l'info, puis lire entre les lignes",
+      "minutes": 25,
+      "goalsFr": [
+        "Distinguer une info écrite (explicite) d'une info suggérée (implicite)",
+        "Justifier une réponse avec une courte citation",
+        "Répondre avec tes propres mots"
+      ],
+      "text": {
+        "title": "The Audition",
+        "body": "Hana's hands would not stay still. She folded the sheet of paper with her song on it, then unfolded it, then folded it again. Around her, the corridor was full of other dancers stretching, laughing and filming each other on their phones. Nobody looked at her.\n“Number forty-two,” called a voice.\nHana stood up too quickly and her chair scraped loudly across the floor. A few people turned. Her cheeks burned. She walked towards the black door, counting her steps the way her grandmother had taught her: one, two, three, breathe.\nBehind the door, three judges sat at a long table. The woman in the middle did not smile. She simply tapped her pen twice and said, “Whenever you're ready.”\nHana closed her eyes. For a moment there was only silence, and the sound of her own heart. Then the music began, and her feet remembered everything.",
+        "gloss": [["would not stay still", "ne tenaient pas en place"], ["scraped", "racla"], ["her cheeks burned", "ses joues brûlaient (elle rougit)"], ["judges", "jury"], ["tapped", "tapota"]]
+      },
+      "steps": [
+        {
+          "type": "card", "id": "en-02-c1",
+          "title": "Explicit or implicit?", "titleFr": "Explicite ou implicite ?",
+          "en": "**Explicit** information is written clearly in the text: you can point to it. **Implicit** information is only suggested: you work it out from clues. If a character's hands “would not stay still”, the text never says “she was nervous”, but we can **infer** it.",
+          "fr": "Une information **explicite** est écrite clairement dans le texte : tu peux la montrer du doigt. Une information **implicite** est seulement suggérée : tu la déduis grâce à des indices. Si les mains d'un personnage « would not stay still », le texte ne dit jamais « elle était nerveuse », mais on peut le **déduire** (to infer).",
+          "keywords": [["explicit", "explicite"], ["implicit", "implicite"], ["to infer", "déduire"], ["evidence", "preuve, citation"]]
+        },
+        {"type": "read", "id": "en-02-r1"},
+        {
+          "type": "input", "id": "en-02-i1", "ref": "text",
+          "q": "Which number is called before Hana stands up? (write the number)",
+          "qFr": "Quel numéro est appelé avant que Hana se lève ? (écris le nombre)",
+          "answers": ["42", "forty-two", "forty two", "number 42", "number forty-two"],
+          "explain": "The text says: “Number forty-two,” called a voice. This is explicit information: it is written in the text.",
+          "explainFr": "Le texte dit : « Number forty-two », appela une voix. C'est une information explicite : elle est écrite dans le texte."
+        },
+        {
+          "type": "mcq", "id": "en-02-q1", "ref": "text",
+          "q": "Who taught Hana to count her steps?",
+          "qFr": "Qui a appris à Hana à compter ses pas ?",
+          "options": ["Her teacher", "Her mother", "Her grandmother", "One of the judges"],
+          "answer": 2,
+          "explain": "“…the way her grandmother had taught her.” You can find it directly in the text.",
+          "explainFr": "« …the way her grandmother had taught her » : on le trouve directement dans le texte."
+        },
+        {
+          "type": "card", "id": "en-02-c2",
+          "title": "How to make an inference", "titleFr": "Comment faire une déduction",
+          "en": "Use the **clue → meaning** method. Find a detail (the clue), then ask: what does it tell me about the character's feelings or personality?\nClue: “She folded the sheet… then unfolded it, then folded it again.”\nMeaning: she is anxious and cannot keep calm.",
+          "fr": "Utilise la méthode **indice → sens**. Trouve un détail (l'indice), puis demande-toi : qu'est-ce qu'il m'apprend sur les sentiments ou la personnalité du personnage ?\nIndice : « She folded the sheet… then unfolded it, then folded it again. »\nSens : elle est anxieuse et n'arrive pas à rester calme."
+        },
+        {
+          "type": "mcq", "id": "en-02-q2",
+          "q": "At the start of the text, how does Hana feel?",
+          "qFr": "Au début du texte, comment se sent Hana ?",
+          "options": ["Bored", "Confident", "Nervous", "Angry"],
+          "answer": 2,
+          "explain": "Her hands “would not stay still” and she keeps folding and unfolding the paper: these are signs of nerves.",
+          "explainFr": "Ses mains « ne tiennent pas en place » et elle plie et déplie sans arrêt la feuille : ce sont des signes de nervosité."
+        },
+        {
+          "type": "mcq", "id": "en-02-q3",
+          "quote": "“Nobody looked at her.”",
+          "q": "What does this sentence suggest?",
+          "qFr": "Que suggère cette phrase ?",
+          "options": ["Hana is famous", "Hana feels alone and invisible", "The other dancers are kind to her", "The corridor is empty"],
+          "answer": 1,
+          "explain": "Everyone else is laughing and filming together, but nobody notices Hana. She seems isolated, like an outsider.",
+          "explainFr": "Tous les autres rient et se filment ensemble, mais personne ne remarque Hana. Elle semble isolée, comme mise à l'écart."
+        },
+        {
+          "type": "mcq", "id": "en-02-q4",
+          "q": "Why do Hana's cheeks burn?",
+          "qFr": "Pourquoi les joues de Hana brûlent-elles ?",
+          "options": ["She is hot after dancing", "She is embarrassed because people turned to look at her", "She is angry with the judges", "She has a fever"],
+          "answer": 1,
+          "explain": "Her chair “scraped loudly” and “a few people turned”. We infer that she is embarrassed: the text never says it directly.",
+          "explainFr": "Sa chaise « racle bruyamment » et « quelques personnes se retournent ». On déduit qu'elle est gênée : le texte ne le dit jamais directement."
+        },
+        {
+          "type": "match", "id": "en-02-m1",
+          "q": "Match each clue to what we can infer.",
+          "qFr": "Associe chaque indice à ce qu'on peut en déduire.",
+          "pairs": [["“Her hands would not stay still.”", "She is nervous."], ["“The woman in the middle did not smile.”", "The judge seems strict."], ["“counting her steps… breathe”", "She is trying to calm down."], ["“her feet remembered everything”", "She is going to dance well."]],
+          "explain": "Each clue is a small detail; the inference is what it tells us about the character or about what will happen.",
+          "explainFr": "Chaque indice est un petit détail ; la déduction, c'est ce qu'il nous apprend sur le personnage ou sur la suite."
+        },
+        {
+          "type": "card", "id": "en-02-c3",
+          "title": "In your own words + evidence", "titleFr": "Avec tes mots + une preuve",
+          "en": "Some questions say **“in your own words”**: don't copy the text, explain it. Others ask for **evidence**: copy a short quotation (3 to 6 words) in quotation marks. A strong answer often does both: “Hana is nervous because her hands ‘would not stay still’.”",
+          "fr": "Certaines questions disent **« in your own words »** (avec tes propres mots) : ne recopie pas le texte, explique-le. D'autres demandent une **preuve** (evidence) : recopie une courte citation (3 à 6 mots) entre guillemets. Une bonne réponse fait souvent les deux : « Hana is nervous because her hands ‘would not stay still’. »"
+        },
+        {
+          "type": "mcq", "id": "en-02-q5",
+          "q": "What impression do we get of the judge in the middle? Which answer is the best?",
+          "qFr": "Quelle impression avons-nous de la juge du milieu ? Quelle réponse est la meilleure ?",
+          "options": ["“The woman in the middle did not smile. She simply tapped her pen twice.”", "She is a judge.", "She seems cold and strict, because she “did not smile” and just “tapped her pen”.", "She likes Hana."],
+          "answer": 2,
+          "explain": "The best answer gives an impression in your own words (cold, strict) AND supports it with short quotations. Just copying the text is not enough.",
+          "explainFr": "La meilleure réponse donne une impression avec tes mots (froide, sévère) ET l'appuie avec de courtes citations. Recopier le texte ne suffit pas."
+        },
+        {
+          "type": "tf", "id": "en-02-t1",
+          "q": "True or false? The text tells us explicitly that Hana is a good dancer.",
+          "qFr": "Vrai ou faux ? Le texte dit explicitement que Hana danse bien.",
+          "answer": false,
+          "explain": "False. It is implicit: “her feet remembered everything” suggests that she has practised a lot and will dance well, but it is never said directly.",
+          "explainFr": "Faux. C'est implicite : « her feet remembered everything » suggère qu'elle s'est beaucoup entraînée et qu'elle va bien danser, mais ce n'est jamais dit directement."
+        },
+        {
+          "type": "write", "id": "en-02-w1", "ref": "text",
+          "q": "How does the writer show that Hana's feelings change from the beginning to the end of the extract? Use evidence. (3–4 sentences)",
+          "qFr": "Comment l'auteur montre-t-il que les sentiments de Hana changent entre le début et la fin de l'extrait ? Utilise des citations. (3 ou 4 phrases)",
+          "hint": "At the start, Hana is… because… By the end, …",
+          "minWords": 35,
+          "model": "At the start, Hana is very nervous: her hands “would not stay still” and she keeps folding the paper. When her chair scrapes, she is embarrassed because her “cheeks burned”. By the end, she becomes calmer and more confident: when the music begins, “her feet remembered everything”, which suggests that her nerves disappear and her training takes over.",
+          "modelFr": "Au début, Hana est très nerveuse : ses mains « would not stay still » et elle plie la feuille sans arrêt. Quand sa chaise racle le sol, elle est gênée, car ses « cheeks burned ». À la fin, elle devient plus calme et plus sûre d'elle : quand la musique commence, « her feet remembered everything », ce qui suggère que son stress disparaît et que son entraînement prend le dessus.",
+          "checks": [
+            "J'ai décrit ses sentiments au DÉBUT",
+            "J'ai décrit ses sentiments à la FIN",
+            "J'ai utilisé au moins une courte citation entre guillemets",
+            "J'ai expliqué avec mes mots (because / which suggests)"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "en-02:k1", "f": "explicit", "b": "explicite : écrit clairement"},
+        {"id": "en-02:k2", "f": "implicit", "b": "implicite : suggéré"},
+        {"id": "en-02:k3", "f": "to infer", "b": "déduire"},
+        {"id": "en-02:k4", "f": "evidence", "b": "preuve (une citation)"},
+        {"id": "en-02:k5", "f": "in your own words", "b": "avec tes propres mots"},
+        {"id": "en-02:k6", "f": "embarrassed", "b": "gêné(e)"}
+      ]
+    },
+    {
+      "id": "chem-01",
+      "subject": "chemistry",
+      "title": "The periodic table: groups, periods and trends",
+      "titleFr": "Le tableau périodique : groupes, périodes et tendances",
+      "minutes": 25,
+      "goalsFr": [
+        "Savoir ce que sont un groupe et une période",
+        "Relier la place d'un élément à ses électrons",
+        "Connaître la tendance de la taille des atomes"
+      ],
+      "steps": [
+        {
+          "type": "card", "id": "chem-01-c1", "figure": "ptable",
+          "title": "How the table is organised", "titleFr": "Comment le tableau est organisé",
+          "en": "The periodic table lists the elements in order of **atomic number** (the number of protons). The columns are called **groups** and the rows are called **periods**. Metals are on the left and in the middle; non-metals are on the right.",
+          "fr": "Le tableau périodique range les éléments par **numéro atomique** (le nombre de protons). Les colonnes s'appellent des **groupes** et les lignes des **périodes**. Les métaux sont à gauche et au milieu ; les non-métaux à droite.",
+          "keywords": [["atomic number", "numéro atomique"], ["group", "groupe (colonne)"], ["period", "période (ligne)"], ["metals / non-metals", "métaux / non-métaux"]]
+        },
+        {
+          "type": "mcq", "id": "chem-01-q1",
+          "q": "In the periodic table, a vertical column is called a…",
+          "qFr": "Dans le tableau périodique, une colonne s'appelle un(e)…",
+          "options": ["period", "group", "shell", "row"],
+          "answer": 1,
+          "explain": "Columns are groups; rows are periods.",
+          "explainFr": "Les colonnes sont des groupes ; les lignes sont des périodes."
+        },
+        {
+          "type": "card", "id": "chem-01-c2",
+          "title": "Groups = outer electrons", "titleFr": "Groupe = électrons de la couche externe",
+          "en": "Elements in the same group have the **same number of electrons in their outer shell**. That is why they react in similar ways. For groups 1 to 7, the group number = the number of outer electrons. Example: sodium is 2,8,**1**, so it is in **group 1**. The elements of group 0 (the **noble gases**) have a **full outer shell**, so they are very unreactive.",
+          "fr": "Les éléments d'un même groupe ont le **même nombre d'électrons sur leur couche externe**. C'est pour ça qu'ils réagissent de façon semblable. Pour les groupes 1 à 7, le numéro du groupe = le nombre d'électrons externes. Exemple : le sodium est 2,8,**1**, il est donc dans le **groupe 1**. Les éléments du groupe 0 (les **gaz nobles**) ont une **couche externe pleine** : ils sont très peu réactifs.",
+          "keywords": [["outer shell", "couche externe"], ["electron arrangement", "configuration électronique"], ["noble gases", "gaz nobles"], ["unreactive", "peu réactif"]]
+        },
+        {
+          "type": "mcq", "id": "chem-01-q2", "keep": true,
+          "q": "Chlorine has the electron arrangement 2,8,7. Which group is it in?",
+          "qFr": "Le chlore a la configuration électronique 2,8,7. Dans quel groupe est-il ?",
+          "options": ["Group 1", "Group 2", "Group 7", "Group 0"],
+          "answer": 2,
+          "explain": "7 electrons in the outer shell → group 7.",
+          "explainFr": "7 électrons sur la couche externe → groupe 7."
+        },
+        {
+          "type": "card", "id": "chem-01-c3",
+          "title": "Periods = number of shells", "titleFr": "Période = nombre de couches",
+          "en": "The **period** number tells you how many **electron shells** an atom has. Sodium (2,8,1) has 3 shells, so it is in **period 3**. Lithium (2,1) has 2 shells, so it is in **period 2**.",
+          "fr": "Le numéro de la **période** indique combien de **couches électroniques** possède un atome. Le sodium (2,8,1) a 3 couches : il est dans la **période 3**. Le lithium (2,1) a 2 couches : il est dans la **période 2**.",
+          "keywords": [["electron shell", "couche électronique"], ["period", "période"]]
+        },
+        {
+          "type": "mcq", "id": "chem-01-q3",
+          "q": "An atom has the electron arrangement 2,8,2. Where is it in the periodic table?",
+          "qFr": "Un atome a la configuration 2,8,2. Où est-il dans le tableau ?",
+          "options": ["Group 2, period 3", "Group 3, period 2", "Group 8, period 2", "Group 2, period 2"],
+          "answer": 0,
+          "explain": "2 outer electrons → group 2; 3 shells → period 3. This is magnesium.",
+          "explainFr": "2 électrons externes → groupe 2 ; 3 couches → période 3. C'est le magnésium."
+        },
+        {
+          "type": "tf", "id": "chem-01-t1",
+          "q": "True or false? Lithium and potassium are in the same group, so they react in a similar way.",
+          "qFr": "Vrai ou faux ? Le lithium et le potassium sont dans le même groupe, donc ils réagissent de façon semblable.",
+          "answer": true,
+          "explain": "True. Both are in group 1: each has 1 outer electron, so they have similar chemical properties.",
+          "explainFr": "Vrai. Les deux sont dans le groupe 1 : chacun a 1 électron externe, donc ils ont des propriétés chimiques semblables."
+        },
+        {
+          "type": "card", "id": "chem-01-c4", "figure": "atomsize",
+          "title": "Trend: the size of atoms", "titleFr": "Tendance : la taille des atomes",
+          "en": "**Down a group**, atoms get **bigger**: each new period adds an extra electron shell. **Across a period** (from left to right), atoms get **smaller**: the number of shells stays the same, but there are more protons in the nucleus, which pull the electrons closer.",
+          "fr": "**En descendant un groupe**, les atomes deviennent **plus gros** : chaque nouvelle période ajoute une couche d'électrons. **Le long d'une période** (de gauche à droite), les atomes deviennent **plus petits** : le nombre de couches ne change pas, mais il y a plus de protons dans le noyau, qui attirent les électrons plus près.",
+          "keywords": [["atomic radius", "rayon atomique"], ["down a group", "en descendant un groupe"], ["across a period", "le long d'une période"], ["nucleus", "noyau"]]
+        },
+        {
+          "type": "mcq", "id": "chem-01-q4", "keep": true,
+          "q": "Which atom is the largest?",
+          "qFr": "Quel atome est le plus gros ?",
+          "options": ["Lithium (period 2)", "Sodium (period 3)", "Potassium (period 4)", "They are all the same size"],
+          "answer": 2,
+          "explain": "All three are in group 1. Going down the group, atoms gain shells, so potassium (period 4) is the largest.",
+          "explainFr": "Les trois sont dans le groupe 1. En descendant le groupe, les atomes gagnent des couches : le potassium (période 4) est le plus gros."
+        },
+        {
+          "type": "mcq", "id": "chem-01-q5",
+          "q": "Why do atoms get smaller across a period?",
+          "qFr": "Pourquoi les atomes deviennent-ils plus petits le long d'une période ?",
+          "options": ["They lose electron shells", "More protons pull the electrons closer", "They become metals", "Their electrons stop moving"],
+          "answer": 1,
+          "explain": "Across a period, the number of shells stays the same, but the nucleus has more protons. It attracts the electrons more strongly and pulls them closer.",
+          "explainFr": "Le long d'une période, le nombre de couches reste le même, mais le noyau a plus de protons : il attire plus fort les électrons et les rapproche."
+        },
+        {
+          "type": "match", "id": "chem-01-m1",
+          "q": "Match each element to its place in the table.",
+          "qFr": "Associe chaque élément à sa place dans le tableau.",
+          "pairs": [["Lithium 2,1", "Group 1, period 2"], ["Magnesium 2,8,2", "Group 2, period 3"], ["Oxygen 2,6", "Group 6, period 2"], ["Argon 2,8,8", "Group 0, period 3"]],
+          "explain": "The last number gives the outer electrons (the group); how many numbers there are gives the shells (the period). Argon has a full outer shell, so it is in group 0.",
+          "explainFr": "Le dernier nombre donne les électrons externes (le groupe) ; le nombre de chiffres donne les couches (la période). L'argon a une couche externe pleine : il est dans le groupe 0."
+        },
+        {
+          "type": "write", "id": "chem-01-w1",
+          "q": "Sodium (2,8,1) and potassium (2,8,8,1) both react with water in a similar way. Explain why, using their electron arrangements. [2 marks]",
+          "qFr": "Le sodium (2,8,1) et le potassium (2,8,8,1) réagissent tous les deux de la même façon avec l'eau. Explique pourquoi en utilisant leurs configurations électroniques. [2 points]",
+          "hint": "Look at the LAST number of each arrangement.",
+          "minWords": 15,
+          "model": "Sodium and potassium both have one electron in their outer shell, so they are both in group 1. Elements with the same number of outer electrons have similar chemical properties, so they react in a similar way.",
+          "modelFr": "Le sodium et le potassium ont tous les deux un électron sur leur couche externe : ils sont dans le groupe 1. Les éléments qui ont le même nombre d'électrons externes ont des propriétés chimiques semblables, donc ils réagissent de la même façon.",
+          "checks": [
+            "J'ai dit qu'ils ont tous les deux 1 électron sur la couche externe",
+            "J'ai dit qu'ils sont dans le même groupe (groupe 1)",
+            "J'ai relié ça à des propriétés chimiques semblables"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "chem-01:k1", "f": "group", "b": "groupe : une colonne (même nombre d'électrons externes)"},
+        {"id": "chem-01:k2", "f": "period", "b": "période : une ligne (même nombre de couches)"},
+        {"id": "chem-01:k3", "f": "outer shell", "b": "couche externe"},
+        {"id": "chem-01:k4", "f": "noble gases", "b": "gaz nobles (groupe 0, très peu réactifs)"},
+        {"id": "chem-01:k5", "f": "atomic number", "b": "numéro atomique (nombre de protons)"},
+        {"id": "chem-01:k6", "f": "atomic radius", "b": "rayon atomique (taille de l'atome)"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "v": "2026-12-09.1",
+  "updated": "2026-12-09",
+  "sessions": [
+    {"id": "s01", "n": 1, "file": "sessions/s01.json", "blocks": [
+      {"id": "bio-01", "subj": "biology", "title": "Gas exchange: why your lungs work so well", "titleFr": "Les échanges gazeux", "min": 25},
+      {"id": "en-01", "subj": "english", "title": "Word choices: what a word suggests", "titleFr": "Le choix des mots", "min": 25}
+    ]},
+    {"id": "s02", "n": 2, "file": "sessions/s02.json", "blocks": [
+      {"id": "en-02", "subj": "english", "title": "Close reading: find it, then read between the lines", "titleFr": "Lire entre les lignes", "min": 25},
+      {"id": "chem-01", "subj": "chemistry", "title": "The periodic table: groups, periods and trends", "titleFr": "Le tableau périodique", "min": 25}
+    ]},
+    {"id": "s03", "n": 3, "file": "sessions/s03.json", "blocks": [
+      {"id": "bus-01", "subj": "business", "title": "Who owns the business?", "titleFr": "À qui appartient l'entreprise ?", "min": 25},
+      {"id": "en-03", "subj": "english", "title": "Structure: how a writer organises a text", "titleFr": "La structure d'un texte", "min": 25}
+    ]},
+    {"id": "s04", "n": 4, "file": "sessions/s04.json", "blocks": [
+      {"id": "en-04", "subj": "english", "title": "Writing a strong analysis paragraph", "titleFr": "Le paragraphe d'analyse (P–E–E)", "min": 25},
+      {"id": "math-01", "subj": "maths", "title": "Indices and rearranging formulas", "titleFr": "Puissances et formules", "min": 25}
+    ]}
+  ]
+}

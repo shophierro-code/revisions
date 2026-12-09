@@ -1,0 +1,71 @@
+# Setlist — revision app: content pipeline guide
+
+Public repository, served by GitHub Pages at https://shophierro-code.github.io/revisions/
+(deploys automatically about one minute after a push to `main`).
+
+**Never commit personal data here**: no names, school, grades, e-mail addresses, the student's
+answers, bilans or any analysis of them. Only app code and lesson content belong in this repo.
+
+## Files
+
+- `index.html` — the whole app (vanilla JS, no build step). Progress lives in the phone's
+  `localStorage`; nothing is sent anywhere except the e-mail report the student sends herself.
+- `content/index.json` — the published sessions, with a short summary of each block.
+  **Bump `v`** (e.g. `"2026-12-14.1"`) on every content change: it busts the caches.
+- `content/sessions/sNN.json` — one file per session: **2 blocks of about 25 min**. The app
+  appends a 10-minute spaced-repetition "encore" automatically (block `cards` + Arabic deck).
+- `content/arabic.json` — Arabic vocabulary deck, 4 new words per session.
+- `tools/validate.py <repo>` — structural checks (run before every push).
+- `tools/e2e.py W H N` — headless end-to-end run of N sessions (needs `python3 -m http.server 8765`
+  in the repo root and Chrome at `/usr/bin/google-chrome`).
+- `tools/decode_bilan.py` — decodes the data code of an e-mail report.
+
+## Session file
+
+```json
+{"id": "s05", "n": 5, "blocks": [BLOCK, BLOCK]}
+```
+
+BLOCK: `id` (`<subj>-NN`, e.g. `bio-02`), `subject` (english | biology | chemistry | physics |
+maths | business | psychology), `title` (EN), `titleFr`, `minutes` (25), `goalsFr` (3 short goals),
+optional `text` `{title, body, gloss: [[word, fr], …]}` (paragraphs separated by `\n`), `steps`, `cards`.
+
+`cards`: 6–7 flashcards `{id: "<blockId>:kN", f: English term, b: short French meaning}`.
+
+## Step types (every step has a unique `id`)
+
+| type | fields |
+|---|---|
+| `card` | `title`, `titleFr`, `en`, `fr` (both full, `**bold**` and `\n` allowed), optional `points` + `pointsFr` (same length; prefix `+ ` / `- ` for pros/cons), `keywords` [[en, fr]], `figure` |
+| `read` | shows the block `text` |
+| `mcq` | `q`, `qFr`, `options` (≤4), `answer` (index), `explain`, `explainFr`, optional `quote`, `ref: "text"`, `keep: true` (no shuffle) |
+| `tf` | `q`, `qFr`, `answer` (true/false), `explain`, `explainFr` |
+| `input` | `q`, `qFr`, `answers` (accepted, compared case/space/accent-insensitive), optional `numeric: true` |
+| `match` | `q`, `qFr`, `pairs` (≤4, right side unique), `explain`, `explainFr` |
+| `order` | `q`, `qFr`, `items` in the CORRECT order (≤5), `explain`, `explainFr` |
+| `write` | `q`, `qFr`, `hint`, `minWords`, `model`, `modelFr`, `checks` (3–4 self-check lines, in French) |
+
+Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee` (add new SVGs to `FIG` in `index.html`).
+
+## Pedagogy rules
+
+- Level: IGCSE (9–1), Year 10. Use exam command words (state, describe, explain) and marks.
+- Explanations in simple English with a full French version; questions in English with `qFr`.
+- One block ≈ 25 min: 3–5 cards, 7–10 auto-marked items, 1 short written task.
+- **Every screen must fit a phone without scrolling**: card text ≤ ~70 words, ≤ 4 points,
+  ≤ 4 options, extracts ≤ ~170 words.
+- English extracts: original texts only (never copy published texts).
+- Accuracy first: re-check every fact, number and `answer` index before pushing.
+- Never reuse an id that already exists (blocks, steps, cards).
+
+## Publishing new sessions
+
+1. Write `content/sessions/sNN.json`. 2. Add it to `content/index.json` (block summaries: `id`,
+`subj`, `title`, short `titleFr`, `min`) and bump `v`. 3. `python3 tools/validate.py .`
+4. Commit (e.g. "Séances 5 à 8") and push to `main`.
+
+## Report data (decoded)
+
+`{sid, n, started, finished, blocks: {<blockId>: {t: seconds, res: {stepId: {ok, a}}, w: {stepId:
+{text, checks, words}}, flags: [card ids marked "pas compris"], fr: FR-button uses, xp}, "rev-sNN":
+{items: [[cardId, ok]]}}, state: {xp, streak, deck: {cardId: [box, due, n, ok]}, cards, arIdx, done}}`

@@ -1,0 +1,305 @@
+{
+  "id": "s01",
+  "n": 1,
+  "blocks": [
+    {
+      "id": "bio-01",
+      "subject": "biology",
+      "title": "Gas exchange: why your lungs work so well",
+      "titleFr": "Les échanges gazeux : pourquoi les poumons sont si efficaces",
+      "minutes": 25,
+      "goalsFr": [
+        "Connaître le trajet de l'air jusqu'aux alvéoles",
+        "Expliquer comment l'oxygène et le CO₂ passent par diffusion",
+        "Citer les adaptations des alvéoles (question d'examen classique)"
+      ],
+      "steps": [
+        {
+          "type": "card", "id": "bio-01-c1", "figure": "airway",
+          "title": "The journey of air", "titleFr": "Le trajet de l'air",
+          "en": "When you breathe in, air travels down the **trachea** (windpipe). The trachea splits into two **bronchi**, one for each lung. Each bronchus divides again and again into thousands of tiny tubes called **bronchioles**. At the end of the bronchioles are millions of tiny air sacs: the **alveoli**.",
+          "fr": "Quand tu inspires, l'air descend dans la **trachée**. La trachée se divise en deux **bronches**, une pour chaque poumon. Chaque bronche se divise encore et encore en milliers de petits tubes : les **bronchioles**. Au bout des bronchioles, il y a des millions de minuscules sacs d'air : les **alvéoles**.",
+          "keywords": [["trachea", "trachée"], ["bronchi", "bronches"], ["bronchioles", "bronchioles"], ["alveoli", "alvéoles"]]
+        },
+        {
+          "type": "order", "id": "bio-01-o1",
+          "q": "Put the path of air in order, starting from the mouth.",
+          "qFr": "Remets le trajet de l'air dans l'ordre, en partant de la bouche.",
+          "items": ["trachea", "bronchi", "bronchioles", "alveoli"],
+          "explain": "Trachea → bronchi → bronchioles → alveoli: the tubes get smaller and smaller.",
+          "explainFr": "Trachée → bronches → bronchioles → alvéoles : les tubes sont de plus en plus petits."
+        },
+        {
+          "type": "card", "id": "bio-01-c2", "figure": "alveolus",
+          "title": "Gas exchange happens by diffusion", "titleFr": "Les échanges gazeux se font par diffusion",
+          "en": "**Diffusion** is the movement of particles from an area of **high concentration** to an area of **low concentration**. In the alveoli, the air contains more oxygen than the blood, so oxygen diffuses **into the blood**. The blood contains more carbon dioxide than the air, so CO₂ diffuses **out of the blood**, and you breathe it out.",
+          "fr": "La **diffusion** est le déplacement de particules d'une zone de **forte concentration** vers une zone de **faible concentration**. Dans les alvéoles, l'air contient plus d'oxygène que le sang : l'oxygène diffuse **vers le sang**. Le sang contient plus de dioxyde de carbone que l'air : le CO₂ diffuse **hors du sang**, puis tu l'expires.",
+          "keywords": [["diffusion", "diffusion"], ["concentration", "concentration"], ["oxygen", "oxygène"], ["carbon dioxide (CO₂)", "dioxyde de carbone"]]
+        },
+        {
+          "type": "mcq", "id": "bio-01-q1",
+          "q": "In the alveoli, oxygen moves…",
+          "qFr": "Dans les alvéoles, l'oxygène va…",
+          "options": ["from the blood into the air", "from the air into the blood", "from the blood into the bronchi", "only when you breathe out"],
+          "answer": 1,
+          "explain": "The air in the alveoli has more oxygen than the blood, so oxygen diffuses from the air into the blood.",
+          "explainFr": "L'air des alvéoles contient plus d'oxygène que le sang : l'oxygène diffuse donc de l'air vers le sang."
+        },
+        {
+          "type": "input", "id": "bio-01-i1",
+          "q": "Gases move between the alveoli and the blood by ________. (one word)",
+          "qFr": "Les gaz passent entre les alvéoles et le sang par ________. (un mot)",
+          "answers": ["diffusion"],
+          "explain": "Diffusion: particles spread out from high to low concentration. It needs no energy.",
+          "explainFr": "La diffusion : les particules se répartissent de la forte vers la faible concentration. Elle ne demande pas d'énergie."
+        },
+        {
+          "type": "card", "id": "bio-01-c3",
+          "title": "Why are the alveoli so efficient?", "titleFr": "Pourquoi les alvéoles sont-elles si efficaces ?",
+          "en": "Exam questions often ask how the alveoli are **adapted** for gas exchange. Learn these four features:",
+          "fr": "Les questions d'examen demandent souvent comment les alvéoles sont **adaptées** aux échanges gazeux. Retiens ces quatre caractéristiques :",
+          "points": [
+            "**Large surface area**: hundreds of millions of alveoli, so a lot of gas can diffuse at the same time",
+            "**Thin walls**: only one cell thick, so the diffusion distance is short",
+            "**Good blood supply**: many capillaries carry oxygen away and bring CO₂, which keeps a steep concentration gradient",
+            "**Moist surface**: gases dissolve in the moisture before they diffuse"
+          ],
+          "pointsFr": [
+            "**Grande surface d'échange** : des centaines de millions d'alvéoles, donc beaucoup de gaz diffusent en même temps",
+            "**Parois très fines** : une seule cellule d'épaisseur, donc la distance de diffusion est courte",
+            "**Bonne irrigation sanguine** : de nombreux capillaires emportent l'oxygène et apportent le CO₂, ce qui maintient un fort gradient de concentration",
+            "**Surface humide** : les gaz se dissolvent dans l'humidité avant de diffuser"
+          ],
+          "keywords": [["adapted", "adapté"], ["surface area", "surface d'échange"], ["capillaries", "capillaires"], ["concentration gradient", "gradient de concentration"]]
+        },
+        {
+          "type": "mcq", "id": "bio-01-q2",
+          "q": "Why is it important that the wall of an alveolus is only one cell thick?",
+          "qFr": "Pourquoi est-ce important que la paroi d'une alvéole ne fasse qu'une cellule d'épaisseur ?",
+          "options": ["It makes the lungs lighter", "It gives a short diffusion distance", "It stops bacteria getting in", "It makes the alveoli bigger"],
+          "answer": 1,
+          "explain": "A thin wall means the gases only travel a very short distance, so diffusion is fast.",
+          "explainFr": "Une paroi fine signifie que les gaz ont très peu de distance à parcourir : la diffusion est rapide."
+        },
+        {
+          "type": "tf", "id": "bio-01-t1",
+          "q": "True or false? Blood flowing past the alveoli carries oxygen away. This keeps the oxygen concentration in the blood low, so oxygen keeps diffusing in.",
+          "qFr": "Vrai ou faux ? Le sang qui passe le long des alvéoles emporte l'oxygène. Cela garde une concentration d'oxygène basse dans le sang, donc l'oxygène continue de diffuser.",
+          "answer": true,
+          "explain": "True. Because the blood keeps moving, a steep concentration gradient is maintained and diffusion continues.",
+          "explainFr": "Vrai. Comme le sang circule sans arrêt, le gradient de concentration reste fort et la diffusion continue."
+        },
+        {
+          "type": "match", "id": "bio-01-m1",
+          "q": "Match each feature of the alveoli to why it helps.",
+          "qFr": "Associe chaque caractéristique des alvéoles à son utilité.",
+          "pairs": [["Many alveoli", "Large surface area"], ["Walls one cell thick", "Short diffusion distance"], ["Lots of capillaries", "Steep concentration gradient"], ["Moist lining", "Gases dissolve"]],
+          "explain": "Each feature makes diffusion faster or lets more gas diffuse at once.",
+          "explainFr": "Chaque caractéristique rend la diffusion plus rapide ou permet à plus de gaz de diffuser en même temps."
+        },
+        {
+          "type": "card", "id": "bio-01-c4",
+          "title": "Air in, air out", "titleFr": "L'air inspiré et l'air expiré",
+          "en": "The air you breathe out is not the same as the air you breathe in:",
+          "fr": "L'air que tu expires n'est pas le même que l'air que tu inspires :",
+          "points": [
+            "Oxygen: about **21%** breathed in → about **16%** breathed out",
+            "Carbon dioxide: about **0.04%** in → about **4%** out",
+            "Water vapour: there is more in the air you breathe out",
+            "Test for CO₂: bubble the gas through **limewater**. It turns **cloudy (milky)**."
+          ],
+          "pointsFr": [
+            "Oxygène : environ **21 %** à l'inspiration → environ **16 %** à l'expiration",
+            "Dioxyde de carbone : environ **0,04 %** → environ **4 %**",
+            "Vapeur d'eau : il y en a plus dans l'air expiré",
+            "Test du CO₂ : on fait buller le gaz dans de l'**eau de chaux**, qui devient **trouble (laiteuse)**."
+          ],
+          "keywords": [["inhaled air", "air inspiré"], ["exhaled air", "air expiré"], ["limewater", "eau de chaux"]]
+        },
+        {
+          "type": "mcq", "id": "bio-01-q3", "keep": true,
+          "q": "Exhaled air contains about 4% carbon dioxide. Inhaled air contains about…",
+          "qFr": "L'air expiré contient environ 4 % de CO₂. L'air inspiré en contient environ…",
+          "options": ["0.04%", "4%", "16%", "21%"],
+          "answer": 0,
+          "explain": "Inhaled air has only about 0.04% CO₂. Your cells produce CO₂ during respiration, so exhaled air has about 4%.",
+          "explainFr": "L'air inspiré ne contient qu'environ 0,04 % de CO₂. Tes cellules produisent du CO₂ pendant la respiration cellulaire : l'air expiré en contient environ 4 %."
+        },
+        {
+          "type": "mcq", "id": "bio-01-q4",
+          "q": "Which test shows that exhaled air contains more carbon dioxide?",
+          "qFr": "Quel test montre que l'air expiré contient plus de dioxyde de carbone ?",
+          "options": ["It relights a glowing splint", "Limewater turns cloudy", "It makes a squeaky pop with a lit splint", "Universal indicator turns purple"],
+          "answer": 1,
+          "explain": "Carbon dioxide turns limewater cloudy (milky). A glowing splint relighting is the test for oxygen; the squeaky pop is the test for hydrogen.",
+          "explainFr": "Le dioxyde de carbone rend l'eau de chaux trouble (laiteuse). L'allumette incandescente qui se rallume, c'est le test de l'oxygène ; la petite détonation (« pop »), celui de l'hydrogène."
+        },
+        {
+          "type": "write", "id": "bio-01-w1",
+          "q": "Explain how the alveoli are adapted for efficient gas exchange. [4 marks]",
+          "qFr": "Explique comment les alvéoles sont adaptées à des échanges gazeux efficaces. [4 points]",
+          "hint": "Give at least two features, and for each one say WHY it helps: “…, so…”.",
+          "minWords": 30,
+          "model": "There are millions of alveoli, which gives a very large surface area, so a lot of gas can diffuse at the same time. Their walls are only one cell thick, so the diffusion distance is short. They are surrounded by many capillaries, so oxygen is carried away quickly and a steep concentration gradient is kept.",
+          "modelFr": "Il y a des millions d'alvéoles, ce qui donne une très grande surface d'échange : beaucoup de gaz peuvent diffuser en même temps. Leurs parois ne font qu'une cellule d'épaisseur : la distance de diffusion est courte. Elles sont entourées de nombreux capillaires : l'oxygène est emporté rapidement et un fort gradient de concentration est maintenu.",
+          "checks": [
+            "J'ai parlé de la grande surface d'échange",
+            "J'ai parlé de la paroi très fine (une cellule) → distance courte",
+            "J'ai parlé des capillaires → gradient de concentration",
+            "Pour chaque idée, j'ai expliqué POURQUOI (… so …)"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "bio-01:k1", "f": "alveoli", "b": "alvéoles (sacs d'air des poumons)"},
+        {"id": "bio-01:k2", "f": "trachea", "b": "trachée"},
+        {"id": "bio-01:k3", "f": "bronchioles", "b": "bronchioles (petits tubes des poumons)"},
+        {"id": "bio-01:k4", "f": "diffusion", "b": "déplacement de la forte vers la faible concentration"},
+        {"id": "bio-01:k5", "f": "capillaries", "b": "capillaires (minuscules vaisseaux sanguins)"},
+        {"id": "bio-01:k6", "f": "limewater", "b": "eau de chaux (devient trouble avec le CO₂)"},
+        {"id": "bio-01:k7", "f": "surface area", "b": "surface d'échange"}
+      ]
+    },
+    {
+      "id": "en-01",
+      "subject": "english",
+      "title": "Word choices: what a word suggests",
+      "titleFr": "Le choix des mots : ce qu'un mot suggère",
+      "minutes": 25,
+      "goalsFr": [
+        "Comprendre pourquoi un écrivain choisit un mot plutôt qu'un autre",
+        "Repérer verbes forts, comparaisons, métaphores et personnifications",
+        "Écrire une phrase d'analyse : « The verb … suggests that… »"
+      ],
+      "text": {
+        "title": "The Storm",
+        "body": "The storm arrived without warning. One moment the sky over the desert was a calm, endless blue; the next, a brown wall of sand swallowed the horizon.\nThe wind hurled grit against the windows of the little station, and the old building groaned like a tired animal. Palm trees bowed low, as if begging the storm for mercy.\nInside, Mina pressed her face to the glass. The platform had vanished. Somewhere out there, the evening train was crawling towards them, its single yellow light trembling in the dark.\nShe held her breath.\nThe storm was not just weather any more. It was a living thing, and it was hungry.",
+        "gloss": [["swallowed", "engloutit"], ["hurled", "lançait violemment"], ["grit", "grains de sable"], ["groaned", "gémissait"], ["bowed", "s'inclinaient"], ["mercy", "pitié"], ["crawling", "rampait"], ["trembling", "tremblait"]]
+      },
+      "steps": [
+        {
+          "type": "card", "id": "en-01-c1",
+          "title": "Every word is a choice", "titleFr": "Chaque mot est un choix",
+          "en": "Writers choose every word on purpose. Two words can mean almost the same thing but create a very different picture. “The car **went** down the street” tells us very little. “The car **raced** down the street” or “The car **crept** down the street” shows HOW it moved, and makes us feel something.",
+          "fr": "Les écrivains choisissent chaque mot exprès. Deux mots peuvent avoir presque le même sens mais créer une image très différente. « The car **went** down the street » ne nous dit pas grand-chose. « The car **raced**… » (foncer) ou « The car **crept**… » (avancer à pas de loup) montre COMMENT elle avançait, et nous fait ressentir quelque chose.",
+          "keywords": [["word choice", "choix des mots"], ["to suggest", "suggérer"]]
+        },
+        {
+          "type": "card", "id": "en-01-c2",
+          "title": "Connotations", "titleFr": "Les connotations",
+          "en": "A word's **connotations** are the extra ideas and feelings it carries. “Slim” and “skinny” both mean thin, but “slim” sounds positive and “skinny” sounds negative. “Home” feels warmer than “house”. When you analyse a word, ask yourself: what does it make me picture, and how does it make me feel?",
+          "fr": "Les **connotations** d'un mot sont les idées et les sentiments supplémentaires qu'il transporte. « Slim » et « skinny » veulent tous les deux dire mince, mais « slim » est positif et « skinny » négatif. « Home » est plus chaleureux que « house ». Pour analyser un mot, demande-toi : qu'est-ce qu'il me fait imaginer, et qu'est-ce qu'il me fait ressentir ?",
+          "keywords": [["connotations", "connotations"], ["positive / negative", "positif / négatif"]]
+        },
+        {
+          "type": "card", "id": "en-01-c3",
+          "title": "Three techniques to spot", "titleFr": "Trois procédés à repérer",
+          "en": "Writers make descriptions vivid with these techniques:",
+          "fr": "Les écrivains rendent leurs descriptions vivantes avec ces procédés :",
+          "points": [
+            "**Simile**: a comparison using “like” or “as” → “groaned like a tired animal”",
+            "**Metaphor**: saying something IS something else → “a brown wall of sand”",
+            "**Personification**: giving human actions or feelings to a thing → “palm trees bowed low, as if begging”"
+          ],
+          "pointsFr": [
+            "**Simile** (comparaison) : avec « like » ou « as » → « gémissait comme un animal fatigué »",
+            "**Metaphor** (métaphore) : dire qu'une chose EST autre chose → « un mur de sable brun »",
+            "**Personification** (personnification) : donner des actions ou des sentiments humains à une chose → « les palmiers s'inclinaient, comme pour supplier »"
+          ]
+        },
+        {"type": "read", "id": "en-01-r1"},
+        {
+          "type": "mcq", "id": "en-01-q1", "ref": "text",
+          "q": "Which verb shows that the wind is violent?",
+          "qFr": "Quel verbe montre que le vent est violent ?",
+          "options": ["arrived", "hurled", "pressed", "held"],
+          "answer": 1,
+          "explain": "“Hurled” means threw with great force. The wind sounds aggressive, as if it is attacking the station.",
+          "explainFr": "« Hurled » veut dire lancer avec une grande force. Le vent paraît agressif, comme s'il attaquait la gare."
+        },
+        {
+          "type": "mcq", "id": "en-01-q2",
+          "quote": "“…the old building groaned like a tired animal.”",
+          "q": "Which technique is this?",
+          "qFr": "Quel est ce procédé ?",
+          "options": ["Metaphor", "Simile", "Alliteration", "Rhetorical question"],
+          "answer": 1,
+          "explain": "It compares the building to an animal using “like”, so it is a simile. It is also personification, because a building cannot really groan.",
+          "explainFr": "Le bâtiment est comparé à un animal avec « like » : c'est une comparaison (simile). C'est aussi une personnification, car un bâtiment ne peut pas vraiment gémir."
+        },
+        {
+          "type": "mcq", "id": "en-01-q3",
+          "quote": "“…the evening train was crawling towards them…”",
+          "q": "What does the verb “crawling” suggest about the train?",
+          "qFr": "Que suggère le verbe « crawling » à propos du train ?",
+          "options": ["It is moving quickly and confidently", "It is moving slowly, as if it is struggling", "It has stopped completely", "It is brand new"],
+          "answer": 1,
+          "explain": "“Crawling” makes us picture something moving slowly and with effort, like a creature on its hands and knees. The train seems weak against the storm.",
+          "explainFr": "« Crawling » (ramper) nous fait imaginer quelque chose qui avance lentement et avec effort, comme une créature à quatre pattes. Le train paraît faible face à la tempête."
+        },
+        {
+          "type": "mcq", "id": "en-01-q4",
+          "q": "Which word has the most negative connotation?",
+          "qFr": "Quel mot a la connotation la plus négative ?",
+          "options": ["slim", "slender", "skinny", "thin"],
+          "answer": 2,
+          "explain": "“Skinny” suggests too thin, almost unhealthy. “Slim” and “slender” sound positive; “thin” is neutral.",
+          "explainFr": "« Skinny » suggère trop maigre, presque malade. « Slim » et « slender » sont positifs ; « thin » est neutre."
+        },
+        {
+          "type": "match", "id": "en-01-m1",
+          "q": "Match each quotation to its technique.",
+          "qFr": "Associe chaque citation à son procédé.",
+          "pairs": [["“a brown wall of sand”", "Metaphor"], ["“groaned like a tired animal”", "Simile"], ["“Palm trees bowed low, as if begging”", "Personification"], ["“She held her breath.”", "Short sentence for tension"]],
+          "explain": "A metaphor says something IS something else; a simile uses “like” or “as”; personification gives a thing human actions; a very short sentence creates tension.",
+          "explainFr": "Une métaphore dit qu'une chose EST autre chose ; une comparaison utilise « like » ou « as » ; la personnification donne des actions humaines à une chose ; une phrase très courte crée de la tension."
+        },
+        {
+          "type": "input", "id": "en-01-i1", "ref": "text",
+          "q": "Find ONE word in the text that makes the storm sound like a monster eating everything.",
+          "qFr": "Trouve UN mot du texte qui fait penser que la tempête est un monstre qui dévore tout.",
+          "answers": ["swallowed", "hungry"],
+          "explain": "“Swallowed” makes the storm sound like a monster eating the horizon. The last sentence confirms it: “It was a living thing, and it was hungry.”",
+          "explainFr": "« Swallowed » (engloutit) fait de la tempête un monstre qui avale l'horizon. La dernière phrase le confirme : « It was a living thing, and it was hungry. »"
+        },
+        {
+          "type": "mcq", "id": "en-01-q5",
+          "q": "Which sentence is the best analysis of a word?",
+          "qFr": "Quelle phrase est la meilleure analyse d'un mot ?",
+          "options": ["The writer uses a good word.", "The verb “hurled” suggests that the wind is violent, as if it is attacking the station.", "“Hurled” is a verb.", "The writer describes the wind."],
+          "answer": 1,
+          "explain": "A good analysis names the word, says what it suggests, and adds an effect: “The verb ‘hurled’ suggests that… as if…”.",
+          "explainFr": "Une bonne analyse cite le mot, dit ce qu'il suggère et ajoute un effet : « The verb ‘hurled’ suggests that… as if… »."
+        },
+        {
+          "type": "card", "id": "en-01-c4",
+          "title": "How to write about a word", "titleFr": "Comment écrire sur un mot",
+          "en": "Use this sentence frame:\n**The verb / adjective “…” suggests that…**\nThen add the effect on the reader: “This makes the reader feel…”. Useful verbs: **suggests**, **implies**, **emphasises**, **creates an image of**.",
+          "fr": "Utilise cette structure :\n**The verb / adjective “…” suggests that…** (le verbe / l'adjectif « … » suggère que…)\nPuis ajoute l'effet sur le lecteur : « This makes the reader feel… ». Verbes utiles : **suggests** (suggère), **implies** (laisse entendre), **emphasises** (souligne), **creates an image of** (crée l'image de)."
+        },
+        {
+          "type": "write", "id": "en-01-w1", "ref": "text",
+          "q": "How does the writer make the storm seem dangerous? Choose ONE quotation and explain what it suggests. (2–3 sentences)",
+          "qFr": "Comment l'écrivain rend-il la tempête dangereuse ? Choisis UNE citation et explique ce qu'elle suggère. (2 ou 3 phrases)",
+          "hint": "Start like this: The writer says… The verb “…” suggests that…",
+          "minWords": 25,
+          "model": "The writer says that the wind “hurled grit against the windows”. The verb “hurled” suggests that the wind is throwing the sand with great force, as if it is deliberately attacking the station. This makes the reader feel that the characters are in danger.",
+          "modelFr": "L'écrivain dit que le vent « hurled grit against the windows » (lançait violemment du sable contre les vitres). Le verbe « hurled » suggère que le vent projette le sable avec une grande force, comme s'il attaquait volontairement la gare. Le lecteur sent que les personnages sont en danger.",
+          "checks": [
+            "J'ai mis une citation courte entre guillemets",
+            "J'ai dit ce que le mot suggère (« suggests that… »)",
+            "J'ai expliqué l'effet sur le lecteur"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "en-01:k1", "f": "connotations", "b": "idées et sentiments qu'un mot transporte"},
+        {"id": "en-01:k2", "f": "simile", "b": "comparaison avec « like » ou « as »"},
+        {"id": "en-01:k3", "f": "metaphor", "b": "métaphore : dire qu'une chose EST autre chose"},
+        {"id": "en-01:k4", "f": "personification", "b": "personnification : actions humaines données à une chose"},
+        {"id": "en-01:k5", "f": "to suggest", "b": "suggérer"},
+        {"id": "en-01:k6", "f": "to hurl", "b": "lancer violemment"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "s03",
+  "n": 3,
+  "blocks": [
+    {
+      "id": "bus-01",
+      "subject": "business",
+      "title": "Who owns the business?",
+      "titleFr": "À qui appartient l'entreprise ?",
+      "minutes": 25,
+      "goalsFr": [
+        "Connaître les 4 formes de propriété d'une entreprise",
+        "Comprendre la responsabilité limitée et illimitée",
+        "Donner un avantage et un inconvénient de chacune"
+      ],
+      "steps": [
+        {
+          "type": "card", "id": "bus-01-c1",
+          "title": "Sole trader", "titleFr": "L'entrepreneur individuel",
+          "en": "A **sole trader** is a business owned by **one person**, for example a hairdresser, a plumber or a small café. The owner can employ other people, but makes all the decisions.",
+          "fr": "Un **sole trader** (entrepreneur individuel) est une entreprise possédée par **une seule personne** : un coiffeur, un plombier, un petit café… Le propriétaire peut employer d'autres personnes, mais il prend toutes les décisions.",
+          "points": ["+ Easy and cheap to set up", "+ The owner keeps all the profit", "- **Unlimited liability**", "- Hard to raise money, and often long working hours"],
+          "pointsFr": ["+ Facile et pas cher à créer", "+ Le propriétaire garde tout le bénéfice", "- **Responsabilité illimitée**", "- Difficile de trouver de l'argent, et souvent de longues journées"],
+          "keywords": [["sole trader", "entrepreneur individuel"], ["owner", "propriétaire"], ["profit", "bénéfice"]]
+        },
+        {
+          "type": "card", "id": "bus-01-c2", "figure": "liability",
+          "title": "Unlimited or limited liability?", "titleFr": "Responsabilité illimitée ou limitée ?",
+          "en": "**Liability** means responsibility for the business's **debts**. With **unlimited liability**, if the business cannot pay its debts, the owner may have to sell **personal possessions**, such as a house or a car. With **limited liability**, the owners (**shareholders**) can only lose the money they **invested** in the business.",
+          "fr": "La **liability** (responsabilité), c'est le fait d'être responsable des **dettes** de l'entreprise. Avec une **responsabilité illimitée**, si l'entreprise ne peut pas payer ses dettes, le propriétaire peut devoir vendre ses **biens personnels**, comme sa maison ou sa voiture. Avec une **responsabilité limitée**, les propriétaires (les **actionnaires**) ne peuvent perdre que l'argent qu'ils ont **investi** dans l'entreprise.",
+          "keywords": [["liability", "responsabilité (des dettes)"], ["debts", "dettes"], ["shareholders", "actionnaires"], ["to invest", "investir"]]
+        },
+        {
+          "type": "mcq", "id": "bus-01-q1",
+          "q": "Amira is a sole trader. Her shop cannot pay a debt of 20,000 dirhams. What could happen?",
+          "qFr": "Amira est entrepreneuse individuelle. Sa boutique ne peut pas rembourser une dette de 20 000 dirhams. Que peut-il se passer ?",
+          "options": ["Nothing: the debt disappears", "She may have to sell personal possessions to pay it", "The shareholders pay the debt", "The government must pay the debt"],
+          "answer": 1,
+          "explain": "A sole trader has unlimited liability: the owner is personally responsible, so her personal possessions can be used to pay the debt.",
+          "explainFr": "Une entrepreneuse individuelle a une responsabilité illimitée : elle est personnellement responsable, donc ses biens personnels peuvent servir à payer la dette."
+        },
+        {
+          "type": "card", "id": "bus-01-c3",
+          "title": "Partnership", "titleFr": "La société de personnes (partnership)",
+          "en": "A **partnership** is owned by **2 to 20 people**, called **partners**. They usually sign a **deed of partnership**, which says how profits are shared and who does what.",
+          "fr": "Une **partnership** appartient à **2 à 20 personnes**, les **associés** (partners). Ils signent en général un **contrat d'association** (deed of partnership) qui dit comment le bénéfice est partagé et qui fait quoi.",
+          "points": ["+ More money (capital) and more skills", "+ Work and decisions are shared", "- Usually unlimited liability", "- Partners can disagree, and profits are shared"],
+          "pointsFr": ["+ Plus d'argent (capital) et plus de compétences", "+ Le travail et les décisions sont partagés", "- En général, responsabilité illimitée", "- Les associés peuvent ne pas être d'accord, et le bénéfice est partagé"],
+          "keywords": [["partner", "associé"], ["deed of partnership", "contrat d'association"], ["capital", "capital (argent investi)"]]
+        },
+        {
+          "type": "tf", "id": "bus-01-t1",
+          "q": "True or false? In a partnership, the profits are usually shared between the partners.",
+          "qFr": "Vrai ou faux ? Dans une partnership, le bénéfice est en général partagé entre les associés.",
+          "answer": true,
+          "explain": "True. The deed of partnership usually says how the profits are divided.",
+          "explainFr": "Vrai. Le contrat d'association dit en général comment le bénéfice est réparti."
+        },
+        {
+          "type": "card", "id": "bus-01-c4",
+          "title": "Limited companies: Ltd and plc", "titleFr": "Les sociétés : Ltd et plc",
+          "en": "A **limited company** is owned by **shareholders**, who have **limited liability**. The company has a **separate legal identity**: the company itself can own things, sign contracts and be taken to court.",
+          "fr": "Une **limited company** (société) appartient à des **actionnaires**, qui ont une **responsabilité limitée**. La société a une **personnalité juridique distincte** : c'est elle-même qui possède des biens, signe des contrats et peut aller au tribunal.",
+          "points": ["**Private limited company (Ltd)**: shares are NOT sold to the general public; often a family business", "**Public limited company (plc)**: shares can be sold to the public on the **stock exchange**, so it can raise a lot of money", "- A plc is expensive to set up, must publish its accounts and can be **taken over**"],
+          "pointsFr": ["**Private limited company (Ltd)** : les actions ne sont PAS vendues au grand public ; souvent une entreprise familiale", "**Public limited company (plc)** : les actions peuvent être vendues au public en **Bourse**, donc elle peut lever beaucoup d'argent", "- Une plc coûte cher à créer, doit publier ses comptes et peut être **rachetée**"],
+          "keywords": [["shareholder", "actionnaire"], ["share", "action (part de la société)"], ["stock exchange", "Bourse"], ["takeover", "rachat"]]
+        },
+        {
+          "type": "mcq", "id": "bus-01-q2", "keep": true,
+          "q": "Which type of business can sell shares to the general public on the stock exchange?",
+          "qFr": "Quel type d'entreprise peut vendre des actions au grand public en Bourse ?",
+          "options": ["Sole trader", "Partnership", "Private limited company (Ltd)", "Public limited company (plc)"],
+          "answer": 3,
+          "explain": "Only a plc can sell shares to the public on the stock exchange. A Ltd can only sell shares privately, for example to family and friends.",
+          "explainFr": "Seule une plc peut vendre des actions au public en Bourse. Une Ltd ne peut vendre ses actions qu'en privé, par exemple à la famille et aux amis."
+        },
+        {
+          "type": "match", "id": "bus-01-m1",
+          "q": "Match each business to the most likely type of ownership.",
+          "qFr": "Associe chaque entreprise à son type de propriété le plus probable.",
+          "pairs": [["A plumber working alone", "Sole trader"], ["Three dentists sharing a clinic", "Partnership"], ["A family bakery whose shares belong to the family", "Private limited company (Ltd)"], ["A big airline whose shares anyone can buy", "Public limited company (plc)"]],
+          "explain": "One owner → sole trader; a few professionals together → partnership; shares kept private → Ltd; shares sold to the public → plc.",
+          "explainFr": "Un seul propriétaire → sole trader ; quelques professionnels ensemble → partnership ; actions gardées en privé → Ltd ; actions vendues au public → plc."
+        },
+        {
+          "type": "mcq", "id": "bus-01-q3",
+          "q": "What does “limited liability” mean for a shareholder?",
+          "qFr": "Que signifie « responsabilité limitée » pour un actionnaire ?",
+          "options": ["They can only lose the money they invested", "They can never lose any money", "They are responsible for all the company's debts", "They are not allowed to sell their shares"],
+          "answer": 0,
+          "explain": "With limited liability, the most a shareholder can lose is the money they put into the company. Their personal possessions are safe.",
+          "explainFr": "Avec une responsabilité limitée, un actionnaire peut au pire perdre l'argent qu'il a mis dans la société. Ses biens personnels sont protégés."
+        },
+        {
+          "type": "mcq", "id": "bus-01-q4",
+          "q": "Which of these is a DISADVANTAGE of being a sole trader?",
+          "qFr": "Lequel est un INCONVÉNIENT d'être entrepreneur individuel ?",
+          "options": ["Keeping all the profit", "Making all the decisions", "Unlimited liability", "Being easy to set up"],
+          "answer": 2,
+          "explain": "Unlimited liability is a big risk: the owner could lose personal possessions. The other three are advantages.",
+          "explainFr": "La responsabilité illimitée est un gros risque : le propriétaire peut perdre ses biens personnels. Les trois autres sont des avantages."
+        },
+        {
+          "type": "order", "id": "bus-01-o1",
+          "q": "Put these types of business in order, usually from the SMALLEST to the BIGGEST.",
+          "qFr": "Range ces types d'entreprises, en général de la PLUS PETITE à la PLUS GRANDE.",
+          "items": ["Sole trader", "Partnership", "Private limited company (Ltd)", "Public limited company (plc)"],
+          "explain": "Usually: sole trader (1 owner) → partnership (2 to 20 partners) → Ltd → plc (can have thousands of shareholders).",
+          "explainFr": "En général : sole trader (1 propriétaire) → partnership (2 à 20 associés) → Ltd → plc (peut avoir des milliers d'actionnaires)."
+        },
+        {
+          "type": "write", "id": "bus-01-w1",
+          "q": "Omar wants to open a bike-repair shop as a sole trader. Explain ONE advantage and ONE disadvantage for Omar. [4 marks]",
+          "qFr": "Omar veut ouvrir un atelier de réparation de vélos en tant qu'entrepreneur individuel. Explique UN avantage et UN inconvénient pour Omar. [4 points]",
+          "hint": "One advantage is… This means that… One disadvantage is… This means that…",
+          "minWords": 30,
+          "model": "One advantage is that Omar keeps all the profit, so he will earn more money if the shop does well. One disadvantage is that he has unlimited liability. This means that if the shop cannot pay its debts, Omar could lose his personal possessions, such as his car.",
+          "modelFr": "Un avantage est qu'Omar garde tout le bénéfice : il gagnera plus d'argent si l'atelier marche bien. Un inconvénient est qu'il a une responsabilité illimitée. Cela veut dire que si l'atelier ne peut pas payer ses dettes, Omar peut perdre ses biens personnels, comme sa voiture.",
+          "checks": [
+            "J'ai donné un avantage",
+            "J'ai expliqué pourquoi c'est un avantage pour Omar (so / this means that)",
+            "J'ai donné un inconvénient",
+            "J'ai expliqué la conséquence de cet inconvénient"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "bus-01:k1", "f": "sole trader", "b": "entrepreneur individuel (1 propriétaire)"},
+        {"id": "bus-01:k2", "f": "partnership", "b": "société de 2 à 20 associés"},
+        {"id": "bus-01:k3", "f": "unlimited liability", "b": "responsabilité illimitée (biens personnels en risque)"},
+        {"id": "bus-01:k4", "f": "limited liability", "b": "responsabilité limitée (on ne perd que l'argent investi)"},
+        {"id": "bus-01:k5", "f": "shareholder", "b": "actionnaire"},
+        {"id": "bus-01:k6", "f": "plc", "b": "société dont les actions sont vendues au public"},
+        {"id": "bus-01:k7", "f": "Ltd", "b": "société dont les actions ne sont pas vendues au public"}
+      ]
+    },
+    {
+      "id": "en-03",
+      "subject": "english",
+      "title": "Structure: how a writer organises a text",
+      "titleFr": "La structure : comment un écrivain organise un texte",
+      "minutes": 25,
+      "goalsFr": [
+        "Repérer sur quoi le texte se concentre au début, au milieu et à la fin",
+        "Comprendre l'effet d'un zoom, d'un changement ou d'une phrase très courte",
+        "Écrire sur la structure avec le bon vocabulaire"
+      ],
+      "text": {
+        "title": "The Lighthouse",
+        "body": "From the cliff, the whole bay looked like a postcard. Fishing boats rested on the water, children shouted on the beach, and the white lighthouse stood at the end of the rocks, proud and still in the afternoon sun.\nCloser to the lighthouse, things were different. Paint was peeling from its walls. Its door hung from one hinge, knocking gently in the wind, and the stone steps were covered in green slime.\nInside, on the highest step, sat a small wooden box.\nLeo had seen the box every summer for six years. Nobody ever touched it. Nobody ever talked about it. But today, the lid was open.\nAnd it was empty.",
+        "gloss": [["cliff", "falaise"], ["bay", "baie"], ["peeling", "s'écaillait"], ["hinge", "gond"], ["slime", "dépôt gluant"], ["lid", "couvercle"]]
+      },
+      "steps": [
+        {
+          "type": "card", "id": "en-03-c1",
+          "title": "Structure = the order of ideas", "titleFr": "La structure = l'ordre des idées",
+          "en": "**Structure** is how a writer **organises** a text: what we see first, how the **focus** changes, and how it ends. In the exam you might read: “How has the writer structured the text to interest you as a reader?” Imagine the writer is a film director moving a camera.",
+          "fr": "La **structure**, c'est la façon dont un écrivain **organise** un texte : ce qu'on voit en premier, comment le **focus** (ce sur quoi on se concentre) change, et comment le texte se termine. À l'examen, tu peux lire : « How has the writer structured the text to interest you as a reader? » Imagine que l'écrivain est un réalisateur qui déplace sa caméra.",
+          "keywords": [["structure", "structure"], ["focus", "ce sur quoi on se concentre"], ["to organise", "organiser"]]
+        },
+        {
+          "type": "card", "id": "en-03-c2",
+          "title": "Zooming in and shifting", "titleFr": "Zoomer et changer de focus",
+          "en": "Writers often start with a **wide view** (a whole place) and then **zoom in** on a small detail, like a camera. They can also **shift** the focus: from a place to a character, from outside to inside, or from the present to the past (a **flashback**).",
+          "fr": "Les écrivains commencent souvent par une **vue d'ensemble** (tout un lieu), puis **zooment** sur un petit détail, comme une caméra. Ils peuvent aussi **changer de focus** : d'un lieu à un personnage, de l'extérieur à l'intérieur, ou du présent au passé (un **flashback**).",
+          "points": ["**Wide shot**: the whole place", "**Zoom in**: one building, then one object", "**Shift**: from a description to a character", "**Time shift**: a memory or a flashback"],
+          "pointsFr": ["**Plan large** : tout le lieu", "**Zoom** : un bâtiment, puis un objet", "**Changement** : d'une description à un personnage", "**Saut dans le temps** : un souvenir, un flashback"]
+        },
+        {"type": "read", "id": "en-03-r1"},
+        {
+          "type": "mcq", "id": "en-03-q1", "ref": "text",
+          "q": "What is the focus at the very beginning of the text?",
+          "qFr": "Sur quoi le texte se concentre-t-il tout au début ?",
+          "options": ["A wide view of the whole bay", "The wooden box", "Leo's memories", "The inside of the lighthouse"],
+          "answer": 0,
+          "explain": "The text opens with a wide view “from the cliff” of the whole bay, like a postcard.",
+          "explainFr": "Le texte s'ouvre sur une vue d'ensemble de toute la baie « from the cliff » (depuis la falaise), comme une carte postale."
+        },
+        {
+          "type": "mcq", "id": "en-03-q2", "ref": "text",
+          "q": "How does the focus change in the second paragraph?",
+          "qFr": "Comment le focus change-t-il dans le deuxième paragraphe ?",
+          "options": ["It moves far away from the lighthouse", "It zooms in on the lighthouse and shows that it is damaged", "It jumps to the next day", "It describes the children on the beach"],
+          "answer": 1,
+          "explain": "“Closer to the lighthouse”: the camera zooms in, and we see peeling paint, a broken door and slime.",
+          "explainFr": "« Closer to the lighthouse » : la caméra zoome, et on voit la peinture qui s'écaille, la porte cassée et le dépôt gluant."
+        },
+        {
+          "type": "mcq", "id": "en-03-q3",
+          "q": "Why does the writer show the bay as perfect first, and then the lighthouse as damaged?",
+          "qFr": "Pourquoi l'écrivain montre-t-il d'abord une baie parfaite, puis un phare abîmé ?",
+          "options": ["To create a contrast that makes us feel that something is wrong", "To show that the writer likes boats", "To make the text longer", "Because the lighthouse is new"],
+          "answer": 0,
+          "explain": "The contrast between the perfect “postcard” and the decaying lighthouse creates a feeling that something is wrong.",
+          "explainFr": "Le contraste entre la « carte postale » parfaite et le phare qui se dégrade donne l'impression que quelque chose ne va pas."
+        },
+        {
+          "type": "mcq", "id": "en-03-q4",
+          "quote": "“Inside, on the highest step, sat a small wooden box.”",
+          "q": "This paragraph is only one sentence long. What is the effect?",
+          "qFr": "Ce paragraphe ne fait qu'une phrase. Quel est l'effet ?",
+          "options": ["It makes the box seem important and mysterious", "It shows the writer ran out of ideas", "It describes the weather", "It introduces Leo's family"],
+          "answer": 0,
+          "explain": "A one-sentence paragraph isolates the box, so the reader focuses on it and wonders why it matters.",
+          "explainFr": "Un paragraphe d'une seule phrase isole la boîte : le lecteur se concentre sur elle et se demande pourquoi elle est importante."
+        },
+        {
+          "type": "order", "id": "en-03-o1",
+          "q": "Put the focus of the text in the right order.",
+          "qFr": "Remets les focus du texte dans le bon ordre.",
+          "items": ["The whole bay", "The outside of the lighthouse", "The wooden box", "Leo and his memories", "The empty box"],
+          "explain": "Wide view → zoom in on the lighthouse → one object → a character and the past → a surprise ending.",
+          "explainFr": "Vue d'ensemble → zoom sur le phare → un objet → un personnage et le passé → une fin surprise."
+        },
+        {
+          "type": "mcq", "id": "en-03-q5",
+          "quote": "“And it was empty.”",
+          "q": "Why is this a powerful ending?",
+          "qFr": "Pourquoi cette fin est-elle forte ?",
+          "options": ["It is a short, surprising last line that leaves a mystery", "It explains everything about the box", "It describes the lighthouse again", "It is a question"],
+          "answer": 0,
+          "explain": "The very short last sentence, starting with “And”, creates a twist and a cliffhanger: we want to know who opened the box and what was inside.",
+          "explainFr": "La dernière phrase, très courte et qui commence par « And », crée un rebondissement et du suspense : on veut savoir qui a ouvert la boîte et ce qu'elle contenait."
+        },
+        {
+          "type": "card", "id": "en-03-c3",
+          "title": "How to write about structure", "titleFr": "Comment écrire sur la structure",
+          "en": "Use structure words: **At the beginning**, the writer focuses on… **Then** the focus **shifts / zooms in** to… **At the end**… **This makes the reader**… Always say WHERE in the text (beginning, middle, end) and the EFFECT (curiosity, tension, surprise).",
+          "fr": "Utilise des mots de structure : **At the beginning** (au début), the writer focuses on… **Then** the focus **shifts / zooms in** to… (ensuite le focus change / zoome sur…) **At the end** (à la fin)… **This makes the reader**… (cela donne au lecteur…). Dis toujours OÙ dans le texte (début, milieu, fin) et l'EFFET (curiosité, tension, surprise)."
+        },
+        {
+          "type": "match", "id": "en-03-m1",
+          "q": "Match each structural feature to its effect.",
+          "qFr": "Associe chaque procédé de structure à son effet.",
+          "pairs": [["A wide opening view", "Sets the scene"], ["Zooming in on details", "Builds curiosity"], ["A one-sentence paragraph", "Makes a detail stand out"], ["A very short last line", "Creates a cliffhanger"]],
+          "explain": "Structure is about what the writer shows, in what order, and why.",
+          "explainFr": "La structure, c'est ce que l'écrivain montre, dans quel ordre, et pourquoi."
+        },
+        {
+          "type": "write", "id": "en-03-w1", "ref": "text",
+          "q": "How does the writer structure the text to make you want to read on? Write about the beginning AND the end. (3–4 sentences)",
+          "qFr": "Comment l'écrivain structure-t-il le texte pour te donner envie de lire la suite ? Parle du début ET de la fin. (3 ou 4 phrases)",
+          "hint": "At the beginning… Then… At the end… This makes the reader…",
+          "minWords": 35,
+          "model": "At the beginning, the writer gives a wide view of the bay, which looks perfect, “like a postcard”. Then the focus zooms in on the damaged lighthouse and finally on a single wooden box, which creates mystery. The text ends with a very short sentence, “And it was empty.”, which is a cliffhanger that makes the reader want to find out what happened.",
+          "modelFr": "Au début, l'écrivain donne une vue d'ensemble de la baie, qui paraît parfaite, « like a postcard ». Ensuite, le focus zoome sur le phare abîmé, puis sur une seule boîte en bois, ce qui crée du mystère. Le texte se termine par une phrase très courte, « And it was empty. », un suspense qui donne envie au lecteur de savoir ce qui s'est passé.",
+          "checks": [
+            "J'ai parlé du DÉBUT du texte",
+            "J'ai parlé de la FIN du texte",
+            "J'ai utilisé des mots de structure (focus, zooms in, shifts, short sentence…)",
+            "J'ai donné l'effet sur le lecteur"
+          ]
+        }
+      ],
+      "cards": [
+        {"id": "en-03:k1", "f": "structure", "b": "l'organisation d'un texte"},
+        {"id": "en-03:k2", "f": "focus", "b": "ce sur quoi le texte se concentre"},
+        {"id": "en-03:k3", "f": "to zoom in", "b": "zoomer sur un détail"},
+        {"id": "en-03:k4", "f": "flashback", "b": "retour dans le passé"},
+        {"id": "en-03:k5", "f": "cliffhanger", "b": "fin à suspense"},
+        {"id": "en-03:k6", "f": "contrast", "b": "contraste, opposition"}
+      ]
+    }
+  ]
+}
