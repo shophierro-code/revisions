@@ -1,0 +1,22 @@
+{
+  "v": "2026-12-10.1",
+  "updated": "2026-12-10",
+  "sessions": [
+    {"id": "k01", "n": 1, "file": "sessions/k01.json", "parts": [
+      {"id": "snd-01", "kind": "warmup", "title": "Sounds: sh, ch and th", "titleFr": "Les sons sh, ch et th", "min": 12, "skills": ["LIS", "SPE"]},
+      {"id": "rw-01", "kind": "main", "title": "I am, he is, we are", "titleFr": "am, is, are : le verbe « être »", "min": 12, "skills": ["REA", "WRI"]}
+    ]},
+    {"id": "k02", "n": 2, "file": "sessions/k02.json", "parts": [
+      {"id": "snd-02", "kind": "warmup", "title": "Long sounds: ee, ai and oa", "titleFr": "Les sons longs ee, ai et oa", "min": 12, "skills": ["LIS", "WRI"]},
+      {"id": "spk-01", "kind": "main", "title": "I can, I can't", "titleFr": "Ce que je sais faire : can / can't", "min": 12, "skills": ["LIS", "SPE"]}
+    ]},
+    {"id": "k03", "n": 3, "file": "sessions/k03.json", "parts": [
+      {"id": "snd-03", "kind": "warmup", "title": "Yesterday: the -ed ending", "titleFr": "Le passé en -ed : trois façons de le dire", "min": 12, "skills": ["LIS", "WRI"]},
+      {"id": "rw-02", "kind": "main", "title": "A match report", "titleFr": "Raconter un match au passé", "min": 12, "skills": ["REA", "WRI"]}
+    ]},
+    {"id": "k04", "n": 4, "file": "sessions/k04.json", "parts": [
+      {"id": "sci-01", "kind": "warmup", "title": "Science words: heart and lungs", "titleFr": "Sciences : le cœur et les poumons", "min": 12, "skills": ["LIS", "REA"]},
+      {"id": "rw-03", "kind": "main", "title": "What are you doing?", "titleFr": "Ce que tu es en train de faire : -ing", "min": 12, "skills": ["REA", "WRI"]}
+    ]}
+  ]
+}

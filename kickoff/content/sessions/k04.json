@@ -1,0 +1,120 @@
+{
+  "id": "k04",
+  "n": 4,
+  "parts": [
+    {
+      "id": "sci-01",
+      "kind": "warmup",
+      "title": "Science words: heart and lungs",
+      "titleFr": "Sciences : le cœur et les poumons",
+      "minutes": 12,
+      "skills": ["LIS", "REA"],
+      "goals": ["Learn 6 science words.", "Listen and find the main idea.", "Remember two details."],
+      "goalsFr": ["Apprendre 6 mots de sciences.", "Écouter et trouver l'idée principale.", "Retenir deux détails."],
+      "words": [
+        {"id": "sci-01:w1", "en": "heart", "pic": "❤️", "fr": "le cœur", "x": "The heart = le cœur. Attention à l'orthographe, h-e-a-r-t : ici « ea » se dit « aa » (« haart »).", "e": "Your heart pumps blood around your body."},
+        {"id": "sci-01:w2", "en": "lungs", "pic": "🫁", "fr": "les poumons", "x": "Lungs = les poumons. Ils prennent l'air quand tu respires.", "e": "Your lungs take in air when you breathe."},
+        {"id": "sci-01:w3", "en": "blood", "pic": "🩸", "fr": "le sang", "x": "Blood = le sang. Ici « oo » se dit comme un « eu » court : « bleud ».", "e": "Your heart pumps blood."},
+        {"id": "sci-01:w4", "en": "muscles", "pic": "💪", "fr": "les muscles", "x": "Le même mot qu'en français, mais le c ne se prononce pas : « meussels ».", "e": "When you run, your muscles work hard."},
+        {"id": "sci-01:w5", "en": "breathe", "pic": "🌬️", "fr": "respirer", "x": "To breathe = respirer (le th se dit avec la langue entre les dents). Ne confonds pas avec breath, la respiration, le souffle.", "e": "You breathe faster when you run."},
+        {"id": "sci-01:w6", "en": "body", "pic": "🧍", "fr": "le corps", "x": "The body = le corps. Body parts = les parties du corps.", "e": "Your blood goes around your body."}
+      ],
+      "audio": {
+        "title": "Your body in a football match",
+        "pic": "⚽",
+        "script": "When you play football, you run a lot. Your muscles work hard and they need more oxygen. So you breathe faster, and your heart beats faster. After the match, you rest. Slowly, your heart beats slower again. Remember to drink water!"
+      },
+      "steps": [
+        {"type": "card", "id": "sci-01-c1", "title": "Your heart and lungs", "titleFr": "Ton cœur et tes poumons",
+         "en": "Your **heart** pumps **blood** around your **body**.\nYour **lungs** take in air when you **breathe**.\nWhen you run, your **muscles** need more oxygen.",
+         "fr": "Ton cœur envoie (pompe) le sang dans tout ton corps.\nTes poumons prennent l'air quand tu respires.\nQuand tu cours, tes muscles ont besoin de plus d'oxygène.",
+         "ex": ["Your heart pumps blood.", "Your lungs take in air.", "Your muscles need oxygen."]},
+        {"type": "words", "id": "sci-01-w", "ids": ["sci-01:w1", "sci-01:w2", "sci-01:w3", "sci-01:w4", "sci-01:w5", "sci-01:w6"]},
+        {"type": "listen", "id": "sci-01-l1", "say": "lungs",
+         "options": [{"t": "heart", "pic": "❤️"}, {"t": "lungs", "pic": "🫁"}, {"t": "blood", "pic": "🩸"}, {"t": "muscles", "pic": "💪"}], "answer": 1,
+         "explain": "**lungs**: they take in air.", "explainFr": "Lungs = les poumons : ils prennent l'air.", "lex": ["sci-01:w2"]},
+        {"type": "listen", "id": "sci-01-l2", "say": "It pumps blood around your body.", "q": "Listen. What is it?", "qFr": "Écoute. Qu'est-ce que c'est ?",
+         "options": [{"t": "heart", "pic": "❤️"}, {"t": "lungs", "pic": "🫁"}, {"t": "muscles", "pic": "💪"}, {"t": "bone", "pic": "🦴"}], "answer": 0,
+         "explain": "The **heart** pumps blood around your body.", "explainFr": "Le cœur envoie (pompe) le sang dans tout le corps.", "lex": ["sci-01:w1", "sci-01:w3"]},
+        {"type": "match", "id": "sci-01-m1", "q": "Match each word with its job.", "qFr": "Relie chaque mot à son rôle.",
+         "pairs": [["heart", "It pumps blood."], ["lungs", "They take in air."], ["muscles", "They help you move."], ["blood", "It goes around your body."]],
+         "explain": "heart → pumps blood · lungs → take in air · muscles → help you move · blood → goes around your body.", "explainFr": "cœur → pompe le sang · poumons → prennent l'air · muscles → font bouger · sang → circule dans le corps.", "lex": ["sci-01:w1", "sci-01:w2", "sci-01:w3", "sci-01:w4"]},
+        {"type": "audio", "id": "sci-01-a1"},
+        {"type": "mcq", "id": "sci-01-q1", "ref": "audio", "q": "What is the main idea?", "qFr": "Quelle est l'idée principale ?", "options": ["When you exercise, you breathe faster and your heart beats faster.", "Football is a good sport.", "You must drink water every day.", "Your heart is red."], "answer": 0, "skill": "LIS",
+         "explain": "The story is about what happens in your body when you run: that is the **main idea**.", "explainFr": "L'histoire explique ce qui se passe dans ton corps quand tu fais du sport : c'est l'idée principale."},
+        {"type": "mcq", "id": "sci-01-q2", "ref": "audio", "q": "Why do you breathe faster? Because your muscles need more…", "qFr": "Pourquoi respires-tu plus vite ? Parce que tes muscles ont besoin de plus de…", "options": ["oxygen", "water", "food", "sleep"], "answer": 0, "skill": "LIS",
+         "explain": "\"Your muscles work hard and they need more **oxygen**.\"", "explainFr": "Les muscles travaillent dur : ils ont besoin de plus d'oxygène.", "lex": ["sci-01:w5"]},
+        {"type": "mcq", "id": "sci-01-q3", "ref": "audio", "q": "What happens after the match?", "qFr": "Que se passe-t-il après le match ?", "options": ["Your heart beats slower again.", "Your heart stops.", "You run faster.", "You breathe faster."], "answer": 0, "skill": "LIS",
+         "explain": "\"After the match, you rest. Slowly, your heart beats **slower** again.\"", "explainFr": "Après le match, on se repose et le cœur bat de nouveau plus lentement."},
+        {"type": "spell", "id": "sci-01-sp1", "say": "heart", "pic": "❤️", "hint": "h _ _ r t", "answers": ["heart"],
+         "explain": "h-**ea**-r-t: a tricky word! You hear aa, but you write ea.", "explainFr": "Mot piège : on entend « aa », mais on écrit h-e-a-r-t.", "lex": ["sci-01:w1"]},
+        {"type": "say", "id": "sci-01-y1", "pic": "🏃❤️", "model": "When I run, my heart beats faster.", "modelFr": "Quand je cours, mon cœur bat plus vite."}
+      ]
+    },
+    {
+      "id": "rw-03",
+      "kind": "main",
+      "title": "What are you doing?",
+      "titleFr": "Ce que tu es en train de faire : -ing",
+      "minutes": 12,
+      "skills": ["REA", "WRI"],
+      "goals": ["Use am, is, are + -ing.", "Read a chat and answer questions.", "Write questions with a question mark."],
+      "goalsFr": ["Utiliser am, is, are + -ing.", "Lire des messages et répondre aux questions.", "Écrire des questions avec un point d'interrogation."],
+      "words": [
+        {"id": "rw-03:w1", "en": "read", "pic": "📖", "fr": "lire", "x": "To read = lire. I am reading = je suis en train de lire. « ea » se dit ici comme un i long : « riid ».", "e": "I am reading a book."},
+        {"id": "rw-03:w2", "en": "write", "pic": "✍️", "fr": "écrire", "x": "To write = écrire. Le w ne se prononce pas : « raït ». Avec -ing, on enlève le e : writing.", "e": "I am writing a story."},
+        {"id": "rw-03:w3", "en": "eat", "pic": "🍽️", "fr": "manger", "x": "To eat = manger. She is eating = elle est en train de manger.", "e": "She is eating."},
+        {"id": "rw-03:w4", "en": "drink", "pic": "🥤", "fr": "boire ; une boisson", "x": "To drink = boire ; a drink = une boisson.", "e": "Remember to drink water!"},
+        {"id": "rw-03:w5", "en": "sleep", "pic": "😴", "fr": "dormir", "x": "To sleep = dormir. The baby is sleeping = le bébé dort (en ce moment).", "e": "The baby is sleeping."},
+        {"id": "rw-03:w6", "en": "cook", "pic": "🍳", "fr": "cuisiner, préparer à manger", "x": "To cook = cuisiner. My mum is cooking dinner = ma mère prépare le dîner. Un cuisinier se dit aussi a cook.", "e": "My mum is cooking dinner now."}
+      ],
+      "text": {
+        "title": "A Message from Omar",
+        "pic": "💬",
+        "body": "Omar: Hi Sam! What are you doing?\nSam: I am doing my homework. I am writing a story.\nOmar: Are you coming to the park later? We are playing football at five.\nSam: Yes! My mum is cooking dinner now. I can come after dinner.\nOmar: Great! Bring your ball!",
+        "gloss": [
+          {"w": "homework", "fr": "les devoirs", "x": "Homework = les devoirs à faire à la maison. On dit do my homework (pas make). Pas de -s au pluriel."},
+          {"w": "story", "fr": "une histoire", "x": "A story = une histoire qu'on raconte ou qu'on écrit. Au pluriel : stories."},
+          {"w": "coming", "fr": "venir (en train de venir)", "x": "Come = venir. Are you coming? = tu viens ? Avec -ing, on enlève le e : come → coming."},
+          {"w": "park", "fr": "un parc", "x": "Comme en français : un parc, un jardin public. Attention, to park veut aussi dire se garer."},
+          {"w": "later", "fr": "plus tard", "x": "Later = plus tard. See you later! = à plus tard !"},
+          {"w": "dinner", "fr": "le dîner, le repas du soir", "x": "Dinner = le repas du soir. Le déjeuner se dit lunch, le petit-déjeuner breakfast."},
+          {"w": "bring", "fr": "apporter, amener", "x": "To bring = apporter. Bring your ball! = apporte ton ballon !"},
+          {"w": "writing", "fr": "en train d'écrire", "k": "rw-03:w2"},
+          {"w": "cooking", "fr": "en train de cuisiner", "k": "rw-03:w6"}
+        ]
+      },
+      "steps": [
+        {"type": "card", "id": "rw-03-c1", "title": "Happening now: -ing", "titleFr": "En ce moment : -ing",
+         "en": "To say what is happening now: **am / is / are + -ing**.\nI **am reading**. She **is running**. They **are playing**.\nA question: **What are** you **doing**? **Are** you **playing**?\nA question ends with a question mark: **?**",
+         "fr": "Pour dire ce qui se passe en ce moment : am / is / are + verbe en -ing.\nI am reading = je suis en train de lire. She is running = elle court (maintenant).\nUne question : What are you doing? (Qu'est-ce que tu fais ?) Are you playing? (Tu joues ?)\nUne question finit par un point d'interrogation : ?",
+         "ex": ["I am reading.", "She is running.", "What are you doing?"]},
+        {"type": "words", "id": "rw-03-w", "q": "Action words. Tap, listen and say.", "qFr": "Les mots d'action. Touche, écoute et répète.", "ids": ["rw-03:w1", "rw-03:w2", "rw-03:w3", "rw-03:w4", "rw-03:w5", "rw-03:w6"]},
+        {"type": "listen", "id": "rw-03-l1", "say": "She is eating.", "q": "Listen. What is she doing?", "qFr": "Écoute. Qu'est-ce qu'elle est en train de faire ?",
+         "options": [{"t": "eating", "pic": "🍽️"}, {"t": "drinking", "pic": "🥤"}, {"t": "sleeping", "pic": "😴"}, {"t": "cooking", "pic": "🍳"}], "answer": 0,
+         "explain": "She **is eating** = she is having food now.", "explainFr": "She is eating = elle est en train de manger.", "lex": ["rw-03:w3"]},
+        {"type": "mcq", "id": "rw-03-g1", "q": "Choose the right word.", "qFr": "Choisis le bon mot.", "sentence": "Look! The baby ___ sleeping.", "options": ["am", "is", "are"], "keep": true, "answer": 1, "skill": "WRI",
+         "explain": "The baby = he or she → **is** sleeping.", "explainFr": "The baby = il ou elle → is.", "lex": ["rw-03:w5"]},
+        {"type": "mcq", "id": "rw-03-g2", "q": "Choose the right word.", "qFr": "Choisis le bon mot.", "sentence": "We are ___ football.", "options": ["play", "playing", "played"], "keep": true, "answer": 1, "skill": "WRI",
+         "explain": "are + **-ing**: We are playing.", "explainFr": "are + verbe en -ing : we are playing (nous sommes en train de jouer)."},
+        {"type": "read", "id": "rw-03-r1"},
+        {"type": "mcq", "id": "rw-03-q1", "ref": "text", "q": "What is Sam doing?", "qFr": "Qu'est-ce que Sam est en train de faire ?", "options": ["He is doing his homework.", "He is playing football.", "He is cooking dinner.", "He is sleeping."], "answer": 0,
+         "explain": "\"I am doing my homework. I am writing a story.\"", "explainFr": "Il fait ses devoirs : il écrit une histoire.", "lex": ["w:homework"]},
+        {"type": "mcq", "id": "rw-03-q2", "ref": "text", "q": "When are they playing football?", "qFr": "Quand vont-ils jouer au foot ?", "options": ["at five", "at nine", "now", "in the morning"], "answer": 0,
+         "explain": "\"We are playing football **at five**.\"", "explainFr": "À cinq heures (at five)."},
+        {"type": "mcq", "id": "rw-03-q3", "ref": "text", "q": "Why can't Sam come now? I think… because…", "qFr": "Pourquoi Sam ne peut-il pas venir maintenant ? Je pense que… parce que…", "options": ["he must do his homework and eat dinner first", "he doesn't like football", "the park is closed", "Omar is sleeping"], "answer": 0,
+         "explain": "Sam is doing his homework and his mum is cooking dinner. He can come **after dinner**.", "explainFr": "Sam fait ses devoirs et sa mère prépare le dîner : il viendra après le dîner.", "lex": ["w:dinner"]},
+        {"type": "build", "id": "rw-03-b1", "q": "Make the question. Don't forget the question mark!", "qFr": "Fais la question. N'oublie pas le point d'interrogation !", "words": ["What", "are", "you", "doing", "?"],
+         "explain": "A question ends with **?**: What are you doing?", "explainFr": "Une question finit par ? : What are you doing? (Qu'est-ce que tu fais ?)"},
+        {"type": "mcq", "id": "rw-03-p1", "q": "Choose the right ending.", "qFr": "Choisis la bonne fin de phrase.", "sentence": "Are you coming to the park___", "options": ["?", "."], "keep": true, "answer": 0, "skill": "WRI",
+         "explain": "It is a question, so it ends with a question mark: **?**", "explainFr": "C'est une question : elle finit par un point d'interrogation."},
+        {"type": "write", "id": "rw-03-wr1", "q": "Imagine a football match. Write 4 sentences: what are the people doing?", "qFr": "Imagine un match de foot. Écris 4 phrases : que sont en train de faire les gens ?", "pic": "🏟️",
+         "stems": ["The goalkeeper is …", "The players are …", "The coach is …", "The fans are …"], "sentences": 4, "minWords": 16,
+         "model": "The goalkeeper is jumping.\nThe players are running.\nThe coach is shouting.\nThe fans are singing.",
+         "modelFr": "Le gardien est en train de sauter.\nLes joueurs courent.\nL'entraîneur crie.\nLes supporters chantent.",
+         "checks": ["I used is or are + -ing.", "I wrote 4 sentences.", "Every sentence starts with a capital letter.", "Every sentence ends with a full stop."],
+         "checksFr": ["J'ai utilisé is ou are + -ing.", "J'ai écrit 4 phrases.", "Chaque phrase commence par une majuscule.", "Chaque phrase finit par un point."]}
+      ]
+    }
+  ]
+}

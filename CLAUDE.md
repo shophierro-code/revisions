@@ -8,6 +8,10 @@ answers, bilans or any analysis of them. Only app code and lesson content belong
 The report recipients come from the private setup link (`?c=` parameter, stored on the phone),
 never from the code.
 
+This repository also hosts a second, separate app: **Kick-off**, a beginner English course in `kickoff/`
+(https://shophierro-code.github.io/revisions/kickoff/). Its format and rules are in `kickoff/CLAUDE.md`;
+everything below is about Setlist only.
+
 ## Files
 
 - `index.html` — the whole app (vanilla JS, no build step). Progress lives in the phone's

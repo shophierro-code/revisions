@@ -1,0 +1,112 @@
+{
+  "id": "k03",
+  "n": 3,
+  "parts": [
+    {
+      "id": "snd-03",
+      "kind": "warmup",
+      "title": "Yesterday: the -ed ending",
+      "titleFr": "Le passé en -ed : trois façons de le dire",
+      "minutes": 12,
+      "skills": ["LIS", "WRI"],
+      "goals": ["Hear the three sounds of -ed.", "Use the past after yesterday.", "Spell verbs with -ed."],
+      "goalsFr": ["Entendre les trois sons de -ed.", "Utiliser le passé après yesterday (hier).", "Écrire des verbes en -ed."],
+      "words": [
+        {"id": "snd-03:w1", "en": "played", "pic": "🎮", "fr": "a joué (to play : jouer)", "x": "Play + ed = played. Ici, -ed se dit « d » : « pléid ». Yesterday I played = hier, j'ai joué.", "e": "Last Saturday, my team played a big match."},
+        {"id": "snd-03:w2", "en": "jumped", "pic": "🦘", "fr": "a sauté (to jump : sauter)", "x": "Jump + ed = jumped. Ici, -ed se dit « t » : « djeumpt ».", "e": "We jumped and shouted."},
+        {"id": "snd-03:w3", "en": "watched", "pic": "📺", "fr": "a regardé (to watch : regarder)", "x": "Watch + ed = watched ; -ed se dit « t ». To watch TV = regarder la télé.", "e": "Yesterday I watched TV."},
+        {"id": "snd-03:w4", "en": "scored", "pic": "⚽", "fr": "a marqué (un but)", "x": "Score + d = scored ; -ed se dit « d ». To score a goal = marquer un but.", "e": "Omar scored a goal!"},
+        {"id": "snd-03:w5", "en": "started", "pic": "🏁", "fr": "a commencé (to start : commencer)", "x": "Start + ed = started. Après un t, -ed se dit « id » : « star-tid ».", "e": "The match started at ten o'clock."},
+        {"id": "snd-03:w6", "en": "painted", "pic": "🎨", "fr": "a peint (to paint : peindre)", "x": "Paint + ed = painted. Après un t, -ed se dit « id » : « péin-tid ».", "e": "I painted a picture."}
+      ],
+      "steps": [
+        {"type": "card", "id": "snd-03-c1", "title": "Yesterday: -ed", "titleFr": "Hier : -ed",
+         "en": "Add **-ed** to talk about the past (yesterday, last week).\n-ed has three sounds:\n**t** → jumped, watched\n**d** → played, scored\n**id** (after t or d) → started, painted",
+         "fr": "On ajoute -ed pour parler du passé (hier, la semaine dernière).\n-ed se prononce de trois façons :\n« t » → jumped, watched\n« d » → played, scored\n« id » (après un t ou un d) → started, painted",
+         "ex": ["I jumped.", "We played.", "It started."]},
+        {"type": "words", "id": "snd-03-w", "ids": ["snd-03:w1", "snd-03:w2", "snd-03:w3", "snd-03:w4", "snd-03:w5", "snd-03:w6"]},
+        {"type": "sort", "id": "snd-03-s1", "q": "Listen. Which sound do you hear at the end?", "qFr": "Écoute. Quel son entends-tu à la fin ?", "skill": "LIS",
+         "buckets": ["t", "d", "id"],
+         "items": [{"t": "jumped", "pic": "🦘", "b": 0}, {"t": "played", "pic": "🎮", "b": 1}, {"t": "started", "pic": "🏁", "b": 2}, {"t": "kicked", "pic": "🦵", "b": 0}, {"t": "cleaned", "pic": "🧽", "b": 1}, {"t": "painted", "pic": "🎨", "b": 2}, {"t": "scored", "pic": "⚽", "b": 1}, {"t": "waited", "pic": "⏳", "b": 2}],
+         "explain": "t: jumped, kicked · d: played, cleaned, scored · id: started, painted, waited (after t or d).", "explainFr": "« t » : jumped, kicked · « d » : played, cleaned, scored · « id » : started, painted, waited (après un t ou un d)."},
+        {"type": "listen", "id": "snd-03-l1", "say": "Yesterday I played football.", "q": "Listen. Which word do you hear?", "qFr": "Écoute. Quel mot entends-tu ?",
+         "options": ["play", "played", "playing", "plays"], "keep": true, "answer": 1,
+         "explain": "**Yesterday** → the past: I **played**.", "explainFr": "Yesterday (hier) → passé : played.", "lex": ["snd-03:w1"]},
+        {"type": "listen", "id": "snd-03-l2", "say": "The match started at ten.", "q": "Listen. Which word do you hear?", "qFr": "Écoute. Quel mot entends-tu ?",
+         "options": ["start", "started", "starts", "starting"], "keep": true, "answer": 1,
+         "explain": "**started**: after t, -ed sounds like id.", "explainFr": "Started : après un t, -ed se dit « id ».", "lex": ["snd-03:w5"]},
+        {"type": "mcq", "id": "snd-03-g1", "q": "Choose the right word.", "qFr": "Choisis le bon mot.", "sentence": "Last Saturday we ___ a match.", "options": ["play", "played", "playing"], "keep": true, "answer": 1, "skill": "WRI",
+         "explain": "**Last Saturday** is in the past → played.", "explainFr": "Last Saturday (samedi dernier) = passé → played."},
+        {"type": "mcq", "id": "snd-03-g2", "q": "Choose the right word.", "qFr": "Choisis le bon mot.", "sentence": "Yesterday my sister ___ TV.", "options": ["watch", "watched", "watches"], "keep": true, "answer": 1, "skill": "WRI",
+         "explain": "**Yesterday** → the past: watched.", "explainFr": "Yesterday → passé : watched.", "lex": ["snd-03:w3"]},
+        {"type": "spell", "id": "snd-03-sp1", "say": "jumped", "pic": "🦘", "hint": "j u m p _ _", "answers": ["jumped"],
+         "explain": "jump + **ed** = jumped. You hear t, but you write -ed!", "explainFr": "On entend « t », mais on écrit -ed : jumped.", "lex": ["snd-03:w2"]},
+        {"type": "spell", "id": "snd-03-sp2", "say": "painted", "pic": "🎨", "hint": "p a i n t _ _", "answers": ["painted"],
+         "explain": "paint + **ed** = painted.", "explainFr": "paint + ed = painted (« péin-tid »).", "lex": ["snd-03:w6"]},
+        {"type": "mcq", "id": "snd-03-m1", "q": "Which sentence is about yesterday?", "qFr": "Quelle phrase parle d'hier ?", "options": ["I play football.", "I played football.", "I am playing football.", "I can play football."], "answer": 1, "skill": "REA",
+         "explain": "**played** is the past. The other sentences are about now or in general.", "explainFr": "Played = passé. Les autres phrases parlent de maintenant ou d'habitude."},
+        {"type": "say", "id": "snd-03-y1", "pic": "⚽🥅", "model": "Yesterday I played football and I scored a goal.", "modelFr": "Hier, j'ai joué au foot et j'ai marqué un but."}
+      ]
+    },
+    {
+      "id": "rw-02",
+      "kind": "main",
+      "title": "A match report",
+      "titleFr": "Raconter un match au passé",
+      "minutes": 12,
+      "skills": ["REA", "WRI"],
+      "goals": ["Read a match report.", "Find information and say what you think.", "Write 4 or 5 sentences about your weekend."],
+      "goalsFr": ["Lire le récit d'un match.", "Trouver des informations et dire ce que tu penses.", "Écrire 4 ou 5 phrases sur ton week-end."],
+      "words": [
+        {"id": "rw-02:w1", "en": "sun", "pic": "☀️", "fr": "le soleil", "x": "The sun = le soleil ; sunny = ensoleillé. Ne confonds pas avec son (un fils), qui se prononce pareil.", "e": "The sun was very hot."},
+        {"id": "rw-02:w2", "en": "hot", "pic": "🥵", "fr": "chaud, très chaud", "x": "Hot = chaud. Le contraire est cold (froid). Pour une chaleur agréable, on dit warm.", "e": "The sun was very hot."},
+        {"id": "rw-02:w3", "en": "sad", "pic": "😢", "fr": "triste", "x": "Sad = triste. Le contraire est happy (content).", "e": "We were sad."},
+        {"id": "rw-02:w4", "en": "shout", "pic": "🗣️", "fr": "crier", "x": "To shout = crier fort, pour appeler ou de joie. Au passé : shouted.", "e": "We jumped and shouted."},
+        {"id": "rw-02:w5", "en": "smile", "pic": "😊", "fr": "sourire", "x": "To smile = sourire ; a smile = un sourire. Au passé : smiled.", "e": "Our coach smiled."},
+        {"id": "rw-02:w6", "en": "match", "pic": "🏟️", "fr": "un match", "x": "A match = un match. Attention, ça veut aussi dire une allumette !", "e": "My team played a big match."}
+      ],
+      "text": {
+        "title": "The Big Match",
+        "pic": "🏟️",
+        "body": "Last Saturday, my team played a big match. It started at ten o'clock. The sun was very hot.\nIn the first half, the other team scored a goal. We were sad.\nIn the second half, I passed the ball to Omar and he scored! Then I kicked the ball into the goal.\nAt the end, the score was 2–1 to us! We jumped and shouted. Our coach smiled.",
+        "gloss": [
+          {"w": "half", "fr": "une mi-temps", "x": "Au foot, un match a deux mi-temps : the first half et the second half. Le l ne se prononce pas : « haaf »."},
+          {"w": "was", "fr": "était (passé de is)", "x": "Was est le passé de is et de am : it was hot = il faisait chaud. Avec we, you et they, on dit were."},
+          {"w": "were", "fr": "étaient, étions (passé de are)", "x": "Were est le passé de are : we were sad = nous étions tristes."},
+          {"w": "passed", "fr": "a fait une passe", "x": "To pass the ball = faire une passe. Passed est le passé de pass ; -ed se dit « t »."},
+          {"w": "score", "fr": "le score", "x": "The score = le score, le nombre de buts. 2–1 to us = 2 à 1 pour nous."},
+          {"w": "sad", "fr": "triste", "k": "rw-02:w3"},
+          {"w": "shouted", "fr": "a crié", "k": "rw-02:w4"},
+          {"w": "smiled", "fr": "a souri", "k": "rw-02:w5"}
+        ]
+      },
+      "steps": [
+        {"type": "words", "id": "rw-02-w", "q": "New words for the story. Tap, listen and say.", "qFr": "Les nouveaux mots de l'histoire. Touche, écoute et répète.", "ids": ["rw-02:w1", "rw-02:w2", "rw-02:w3", "rw-02:w4", "rw-02:w5", "rw-02:w6"]},
+        {"type": "read", "id": "rw-02-r1"},
+        {"type": "mcq", "id": "rw-02-q1", "ref": "text", "q": "When was the match?", "qFr": "Quand a eu lieu le match ?", "options": ["last Saturday", "last Sunday", "yesterday", "today"], "answer": 0,
+         "explain": "\"**Last Saturday**, my team played a big match.\"", "explainFr": "Samedi dernier (last Saturday)."},
+        {"type": "mcq", "id": "rw-02-q2", "ref": "text", "q": "Who scored first?", "qFr": "Qui a marqué en premier ?", "options": ["the other team", "Omar", "the coach", "nobody"], "answer": 0,
+         "explain": "\"In the **first half**, the other team scored a goal.\"", "explainFr": "En première mi-temps, c'est l'autre équipe qui a marqué.", "lex": ["w:half"]},
+        {"type": "mcq", "id": "rw-02-q3", "ref": "text", "q": "The score was 2–1 **to us**. What does it mean?", "qFr": "Le score était de 2–1 « to us ». Qu'est-ce que ça veut dire ?", "options": ["We won.", "We lost.", "Nobody won.", "There was no goal."], "answer": 0,
+         "explain": "2–1 **to us** = 2 goals for us, 1 for them: we won!", "explainFr": "2–1 pour nous : 2 buts pour nous, 1 pour eux. Nous avons gagné !", "lex": ["w:score"]},
+        {"type": "mcq", "id": "rw-02-q4", "ref": "text", "q": "How did the team feel at the end? I think… because…", "qFr": "Comment se sentait l'équipe à la fin ? Je pense que… parce que…", "options": ["happy, because they jumped and shouted", "sad, because the sun was hot", "angry, because the coach smiled", "tired, because the match started at ten"], "answer": 0,
+         "explain": "They **jumped and shouted** and the coach **smiled**: I think they were happy!", "explainFr": "Ils ont sauté et crié, et l'entraîneur a souri : ils étaient contents !"},
+        {"type": "match", "id": "rw-02-m1", "q": "Match the two parts of each sentence.", "qFr": "Relie les deux parties de chaque phrase.",
+         "pairs": [["Last Saturday,", "my team played a match."], ["In the first half,", "the other team scored."], ["In the second half,", "Omar scored."], ["At the end,", "we jumped and shouted."]],
+         "explain": "This is the order of the story: before, during and after the match.", "explainFr": "C'est l'ordre de l'histoire : avant, pendant et après le match."},
+        {"type": "build", "id": "rw-02-b1", "words": ["Yesterday", "I", "played", "football", "."],
+         "explain": "**Yesterday** → played (the past).", "explainFr": "Yesterday (hier) → verbe au passé : played."},
+        {"type": "build", "id": "rw-02-b2", "words": ["We", "kicked", "the", "ball", "."], "extra": ["kick"],
+         "explain": "We **kicked**: -ed for the past.", "explainFr": "Kicked : -ed pour le passé."},
+        {"type": "mcq", "id": "rw-02-p1", "q": "Which sentence is correct?", "qFr": "Quelle phrase est correcte ?", "options": ["last saturday we played football.", "Last Saturday we played football.", "Last saturday we played football", "last Saturday we Played football."], "answer": 1, "skill": "WRI",
+         "explain": "Capital letter at the start (**L**ast), capital letter for days (**S**aturday), full stop at the end.", "explainFr": "Majuscule au début, majuscule aux jours de la semaine (Saturday), point à la fin."},
+        {"type": "write", "id": "rw-02-wr1", "q": "Write 4 or 5 sentences about last weekend.", "qFr": "Écris 4 ou 5 phrases sur ton week-end dernier.",
+         "stems": ["Last Saturday, I …", "In the morning, I …", "Then I …", "In the evening, I …", "I was happy because …"], "sentences": 4, "minWords": 20,
+         "model": "Last Saturday, I played football with my friends.\nIn the morning, I watched TV.\nThen I helped my mum.\nIn the evening, I played a video game.\nI was happy because I scored a goal.",
+         "modelFr": "Samedi dernier, j'ai joué au foot avec mes amis.\nLe matin, j'ai regardé la télé.\nEnsuite, j'ai aidé ma mère.\nLe soir, j'ai joué à un jeu vidéo.\nJ'étais content parce que j'ai marqué un but.",
+         "checks": ["I wrote 4 or 5 sentences.", "I used verbs with -ed (played, watched…).", "Every sentence starts with a capital letter.", "Every sentence ends with a full stop."],
+         "checksFr": ["J'ai écrit 4 ou 5 phrases.", "J'ai utilisé des verbes en -ed (played, watched…).", "Chaque phrase commence par une majuscule.", "Chaque phrase finit par un point."]}
+      ]
+    }
+  ]
+}

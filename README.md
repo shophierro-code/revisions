@@ -8,3 +8,10 @@ en français, une explication et un exemple. Les mots cherchés ou ratés revien
 Adresse : https://shophierro-code.github.io/revisions/
 
 La progression reste sur le téléphone. Le bilan de chaque séance part par e-mail ; aucune donnée personnelle n'est stockée dans ce dépôt.
+
+## Kick-off
+
+Deuxième appli, dans le dossier `kickoff/` : un entraînement d'anglais d'environ 30 minutes par jour pour débutant,
+sur le thème du football (sons, mots en images, écoute, lecture, écriture, oral enregistré sur le téléphone).
+
+Adresse : https://shophierro-code.github.io/revisions/kickoff/
