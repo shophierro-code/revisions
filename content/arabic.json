@@ -36,6 +36,26 @@
     {"id": "ar:33", "ar": "اِقْرَئِي", "tr": "iqraʾī", "fr": "lis ! (à une fille)", "en": "read!"},
     {"id": "ar:34", "ar": "اِسْتَمِعِي", "tr": "istamiʿī", "fr": "écoute ! (à une fille)", "en": "listen!"},
     {"id": "ar:35", "ar": "وَاحِد، اِثْنَان، ثَلَاثَة", "tr": "wāḥid, ithnān, thalātha", "fr": "un, deux, trois", "en": "one, two, three"},
-    {"id": "ar:36", "ar": "أَرْبَعَة، خَمْسَة", "tr": "arbaʿa, khamsa", "fr": "quatre, cinq", "en": "four, five"}
+    {"id": "ar:36", "ar": "أَرْبَعَة، خَمْسَة", "tr": "arbaʿa, khamsa", "fr": "quatre, cinq", "en": "four, five"},
+    {"id": "ar:37", "ar": "سِتَّة، سَبْعَة، ثَمَانِيَة", "tr": "sitta, sabʿa, thamāniya", "fr": "six, sept, huit", "en": "six, seven, eight"},
+    {"id": "ar:38", "ar": "تِسْعَة، عَشَرَة", "tr": "tisʿa, ʿashara", "fr": "neuf, dix", "en": "nine, ten"},
+    {"id": "ar:39", "ar": "أَمْس", "tr": "ams", "fr": "hier", "en": "yesterday"},
+    {"id": "ar:40", "ar": "صَدِيق", "tr": "ṣadīq", "fr": "ami", "en": "friend (boy)"},
+    {"id": "ar:41", "ar": "صَدِيقَة", "tr": "ṣadīqa", "fr": "amie", "en": "friend (girl)"},
+    {"id": "ar:42", "ar": "خُبْز", "tr": "khubz", "fr": "pain", "en": "bread"},
+    {"id": "ar:43", "ar": "حَلِيب", "tr": "ḥalīb", "fr": "lait", "en": "milk"},
+    {"id": "ar:44", "ar": "طَعَام", "tr": "ṭaʿām", "fr": "nourriture", "en": "food"},
+    {"id": "ar:45", "ar": "سَيَّارَة", "tr": "sayyāra", "fr": "voiture", "en": "car"},
+    {"id": "ar:46", "ar": "مَدِينَة", "tr": "madīna", "fr": "ville", "en": "city"},
+    {"id": "ar:47", "ar": "سُوق", "tr": "sūq", "fr": "marché", "en": "market"},
+    {"id": "ar:48", "ar": "بَحْر", "tr": "baḥr", "fr": "mer", "en": "sea"},
+    {"id": "ar:49", "ar": "كَبِير", "tr": "kabīr", "fr": "grand", "en": "big"},
+    {"id": "ar:50", "ar": "صَغِير", "tr": "ṣaghīr", "fr": "petit", "en": "small"},
+    {"id": "ar:51", "ar": "جَمِيل", "tr": "jamīl", "fr": "beau", "en": "beautiful"},
+    {"id": "ar:52", "ar": "أَيْنَ؟", "tr": "ayna?", "fr": "où ?", "en": "where?"},
+    {"id": "ar:53", "ar": "مَتَى؟", "tr": "matā?", "fr": "quand ?", "en": "when?"},
+    {"id": "ar:54", "ar": "مَاذَا؟", "tr": "mādhā?", "fr": "quoi ? qu'est-ce que ?", "en": "what?"},
+    {"id": "ar:55", "ar": "أُحِبُّ", "tr": "uḥibbu", "fr": "j'aime", "en": "I like / I love"},
+    {"id": "ar:56", "ar": "أُرِيدُ", "tr": "urīdu", "fr": "je veux", "en": "I want"}
   ]
 }

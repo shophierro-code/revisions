@@ -1,0 +1,735 @@
+{
+  "id": "s06",
+  "n": 6,
+  "blocks": [
+    {
+      "id": "en-06",
+      "subject": "english",
+      "title": "Explaining in your own words",
+      "titleFr": "Expliquer avec ses propres mots",
+      "minutes": 25,
+      "goalsFr": [
+        "Reformuler une idée du texte sans recopier ses mots clés",
+        "Comprendre les expressions figurées et idiomatiques en contexte",
+        "Garder le sens exact, et la nuance, en reformulant"
+      ],
+      "text": {
+        "title": "Grandfather's Hands",
+        "body": "Everyone noticed my grandfather's hands first: broad and knotted, the skin as cracked as a dry riverbed. As a boy, he had dived for pearls off the coast of Abu Dhabi, plunging again and again into the brine with a stone tied to his foot and a clip of turtle shell pinching his nose shut.\nThe season lasted four months. The divers worked from dawn until the light failed, and many came home with little more than their debts. A fine pearl could feed a family for a year; most oysters held nothing but grit.\nThen cultured pearls from Japan flooded the market, and within a few years the trade had withered. Grandfather never complained. “The sea gave what it gave,” he would say, with a shrug, as if hardship were simply a kind of weather.\nOnly once did I see him lost for words: when my little cousin held up a string of shop-bought pearls, flawless and identical, and asked him if they were real.",
+        "gloss": [
+          {
+            "w": "knotted",
+            "fr": "noueux, plein de nœuds",
+            "x": "Couvert de bosses et de nœuds, comme un vieux tronc d'arbre. Pour des mains : des articulations gonflées par l'âge et le travail."
+          },
+          {
+            "w": "riverbed",
+            "fr": "lit d'une rivière",
+            "x": "Le fond d'une rivière. À sec, la boue durcit au soleil et se craquelle en plaques."
+          },
+          {
+            "w": "plunging",
+            "fr": "plongeant (d'un coup)",
+            "x": "« To plunge » : plonger brusquement, se jeter dans l'eau. Plus fort et plus soudain que « to dive »."
+          },
+          {
+            "w": "brine",
+            "fr": "eau salée, eau de mer",
+            "x": "De l'eau très salée. Un mot littéraire pour la mer, qui insiste sur le sel qui brûle les yeux et la peau."
+          },
+          {
+            "w": "grit",
+            "fr": "grains de sable, gravillons",
+            "x": "De minuscules grains de sable ou de pierre. Au figuré, « grit » veut aussi dire courage, ténacité."
+          },
+          {
+            "w": "cultured pearls",
+            "fr": "perles de culture",
+            "k": "en-06:k2"
+          },
+          {
+            "w": "flooded the market",
+            "fr": "ont inondé le marché",
+            "k": "en-06:k3"
+          },
+          {
+            "w": "withered",
+            "fr": "avait dépéri, s'était flétri",
+            "k": "en-06:k4"
+          },
+          {
+            "w": "shrug",
+            "fr": "haussement d'épaules",
+            "x": "Le geste de lever les épaules pour dire « je n'y peux rien » ou « ce n'est pas grave ». Verbe : « to shrug »."
+          },
+          {
+            "w": "lost for words",
+            "fr": "sans voix",
+            "k": "en-06:k6"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "type": "card",
+          "id": "en-06-c1",
+          "title": "Explaining “in your own words”",
+          "titleFr": "Expliquer « avec tes propres mots »",
+          "en": "When a question says **“in your own words”**, it is testing understanding, not your ability to find the line. Rephrase the idea in different words, keeping its **exact meaning and strength**: “The crowd fell silent” → “everyone stopped talking at once”, not “the crowd was quiet” (too weak) or “the crowd fell silent” (copied).",
+          "fr": "Quand une question dit **« in your own words »** (avec tes propres mots), elle teste ta compréhension, pas ta capacité à retrouver la ligne. Reformule l'idée avec d'autres mots, en gardant son **sens exact et sa force** : « The crowd fell silent » → « tout le monde s'est tu d'un coup », et non « la foule était calme » (trop faible) ou « the crowd fell silent » (recopié).",
+          "keywords": [
+            [
+              "to rephrase",
+              "reformuler"
+            ],
+            [
+              "to copy",
+              "recopier"
+            ],
+            [
+              "vague",
+              "vague, imprécis"
+            ]
+          ]
+        },
+        {
+          "type": "card",
+          "id": "en-06-c2",
+          "title": "Figurative phrases and idioms",
+          "titleFr": "Expressions figurées et idiomatiques",
+          "en": "Many phrases mean more than their words. Picture the image, then check the context:",
+          "fr": "Beaucoup d'expressions veulent dire plus que leurs mots. Imagine l'image, puis vérifie le contexte :",
+          "points": [
+            "**to make ends meet**: to have just enough money to live on",
+            "**a drop in the ocean**: an amount too small to make a difference",
+            "**to keep your head above water**: to only just manage to survive, especially financially",
+            "**to be in the same boat**: to share the same difficult situation"
+          ],
+          "pointsFr": [
+            "**to make ends meet** : joindre les deux bouts",
+            "**a drop in the ocean** : une goutte d'eau dans la mer",
+            "**to keep your head above water** : garder la tête hors de l'eau, s'en sortir de justesse",
+            "**to be in the same boat** : être dans le même bateau, dans la même galère"
+          ]
+        },
+        {
+          "type": "read",
+          "id": "en-06-r1"
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q1",
+          "ref": "text",
+          "quote": "“…the skin as cracked as a dry riverbed.”",
+          "q": "Which explanation of this simile, in your own words, is the most accurate?",
+          "qFr": "Quelle explication de cette comparaison, reformulée, est la plus exacte ?",
+          "options": [
+            "Years of hard work had left his skin rough and deeply lined.",
+            "His hands were often dirty, caked with dried mud from the river.",
+            "His hands were permanently damp and wrinkled from years in the sea.",
+            "His old skin had become thin and fragile, and bruised easily."
+          ],
+          "answer": 0,
+          "explain": "A dry riverbed splits into deep cracks under the sun. The simile suggests rough, deeply lined skin, marked by sun, salt and a lifetime of physical labour.",
+          "explainFr": "Le lit d'une rivière à sec se fend en profondes crevasses au soleil. La comparaison évoque une peau rugueuse et profondément marquée par le soleil, le sel et une vie de travail physique.",
+          "lex": [
+            "w:riverbed",
+            "w:knotted"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q2",
+          "ref": "text",
+          "quote": "“…many came home with little more than their debts.”",
+          "q": "What does this mean?",
+          "qFr": "Qu'est-ce que cela veut dire ?",
+          "options": [
+            "Many divers earned almost nothing and were still in debt.",
+            "Many divers earned slightly more than they owed, but not much.",
+            "Many divers brought only small gifts home for their families.",
+            "Many divers refused to pay back the money that they owed."
+          ],
+          "answer": 0,
+          "explain": "“Little more than” means “hardly anything except”. After four months of danger, many divers had almost nothing to show for it, apart from what they owed. Do not confuse it with “a little more” (slightly more).",
+          "explainFr": "« Little more than » veut dire « presque rien d'autre que ». Après quatre mois de danger, beaucoup de plongeurs n'avaient presque rien, à part leurs dettes. Ne confonds pas avec « a little more » (un peu plus).",
+          "lex": [
+            "en-06:k1"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q3",
+          "ref": "text",
+          "quote": "“A fine pearl could feed a family for a year; most oysters held nothing but grit.”",
+          "q": "What does this sentence suggest about pearl diving?",
+          "qFr": "Que suggère cette phrase sur la pêche aux perles ?",
+          "options": [
+            "It was a gamble: rarely a fortune, usually nothing at all.",
+            "It was a reliable way to feed a whole family for a year.",
+            "The divers' families ate the oysters they could not sell.",
+            "Most pearls they found were too gritty to be worth selling."
+          ],
+          "answer": 0,
+          "explain": "The semicolon sets two extremes side by side: a rare fortune, or nothing at all. Divers risked their lives on very long odds.",
+          "explainFr": "Le point-virgule met deux extrêmes côte à côte : une fortune rare, ou rien du tout. Les plongeurs risquaient leur vie pour une chance minuscule.",
+          "lex": [
+            "w:grit"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q4",
+          "ref": "text",
+          "quote": "“Then cultured pearls from Japan flooded the market…”",
+          "q": "What does “flooded the market” mean here?",
+          "qFr": "Que veut dire « flooded the market » ici ?",
+          "options": [
+            "Arrived in such quantities that natural pearls lost their value.",
+            "Were damaged by seawater on their way to the market.",
+            "Became too expensive for most buyers to afford.",
+            "Were sold only in the markets of coastal towns."
+          ],
+          "answer": 0,
+          "explain": "To flood a market is to supply a product in huge quantities. Cheaper cultured pearls were so plentiful that natural pearls lost much of their value, and diving no longer paid.",
+          "explainFr": "Inonder un marché, c'est y mettre un produit en énormes quantités. Les perles de culture, moins chères, étaient si abondantes que les perles naturelles ont perdu une grande partie de leur valeur : plonger ne rapportait plus.",
+          "lex": [
+            "en-06:k3",
+            "en-06:k2"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q5",
+          "ref": "text",
+          "quote": "“…within a few years the trade had withered.”",
+          "q": "Which paraphrase keeps the full meaning of “the trade had withered”?",
+          "qFr": "Quelle reformulation garde tout le sens de « the trade had withered » ?",
+          "options": [
+            "The pearl business had shrunk and faded until it almost died.",
+            "The pearl business had collapsed overnight, in a single season.",
+            "The pearl business had lost its glamour but still made money.",
+            "The pearl business had become far more dangerous for the divers."
+          ],
+          "answer": 0,
+          "explain": "A plant withers when it dries up and dies. Applied to a trade, the image suggests a decline that is fatal but takes time: “within a few years”, not overnight.",
+          "explainFr": "Une plante « withers » quand elle se dessèche et meurt. Appliquée à un commerce, l'image suggère un déclin fatal mais progressif : « within a few years », pas du jour au lendemain.",
+          "lex": [
+            "en-06:k4"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q6",
+          "ref": "text",
+          "quote": "“The sea gave what it gave,” he would say, with a shrug…",
+          "q": "What does this suggest about Grandfather's attitude to his past?",
+          "qFr": "Que suggère cette phrase sur l'attitude du grand-père envers son passé ?",
+          "options": [
+            "He accepted hardship calmly, without bitterness or self-pity.",
+            "He was still angry with the sea for ruining his life.",
+            "He believed that the sea had made him a rich man.",
+            "He no longer remembered much about his diving days."
+          ],
+          "answer": 0,
+          "explain": "The circular phrase “gave what it gave” and the shrug both express acceptance: the sea could not be argued with, any more than the weather. He refuses to complain or to see himself as a victim.",
+          "explainFr": "La formule circulaire « gave what it gave » et le haussement d'épaules expriment l'acceptation : on ne discute pas avec la mer, pas plus qu'avec la météo. Il refuse de se plaindre ou de se voir en victime.",
+          "lex": [
+            "w:shrug",
+            "en-06:k5"
+          ]
+        },
+        {
+          "type": "match",
+          "id": "en-06-m1",
+          "ref": "text",
+          "q": "Match each phrase from the text to its meaning.",
+          "qFr": "Associe chaque expression du texte à son sens.",
+          "pairs": [
+            [
+              "“until the light failed”",
+              "Until it grew dark"
+            ],
+            [
+              "“nothing but grit”",
+              "Only tiny bits of sand"
+            ],
+            [
+              "“lost for words”",
+              "Too moved to speak"
+            ],
+            [
+              "“with a shrug”",
+              "Showing it could not be helped"
+            ]
+          ],
+          "explain": "Figurative phrases must be read in context: the light “fails” when the sun sets, and a shrug signals that nothing can be done about something.",
+          "explainFr": "Les expressions figurées se lisent en contexte : la lumière « faiblit » quand le soleil se couche, et un haussement d'épaules signifie qu'on n'y peut rien.",
+          "lex": [
+            "en-06:k6",
+            "w:grit",
+            "w:shrug"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-06-q7",
+          "ref": "text",
+          "quote": "“…flawless and identical, and asked him if they were real.”",
+          "q": "Why might Grandfather have been lost for words?",
+          "qFr": "Pourquoi le grand-père a-t-il pu rester sans voix ?",
+          "options": [
+            "Pearls like these had ruined the trade he risked his life for.",
+            "His eyesight was too poor to tell whether the pearls were real.",
+            "He was upset that his grandchild had wasted money on cheap jewellery.",
+            "He was so moved by their beauty that he wanted them himself."
+          ],
+          "answer": 0,
+          "explain": "Flawless, identical pearls are cultured, like those that ruined his trade, or even fake. Are they “real”? There is no simple answer, hence his silence.",
+          "explainFr": "Ces perles parfaites et identiques sont des perles de culture, comme celles qui ont ruiné son métier, ou même des fausses. Sont-elles « vraies » ? Pas de réponse simple, d'où son silence.",
+          "lex": [
+            "en-06:k7",
+            "en-06:k6"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "en-06-c3",
+          "title": "A precise answer in three steps",
+          "titleFr": "Une réponse précise en trois étapes",
+          "en": "1. **Locate** the exact words.\n2. Work out what they mean **here**: literal or figurative? positive or negative?\n3. **Rephrase** with words that keep the same shade of meaning: “hardship” is not just “work”, and “complained” is not “criticised”.",
+          "fr": "1. **Repère** les mots exacts.\n2. Détermine ce qu'ils veulent dire **ici** : sens propre ou figuré ? positif ou négatif ?\n3. **Reformule** avec des mots qui gardent la même nuance : « hardship » (épreuves) n'est pas seulement « work » (travail), et « complained » (se plaindre) n'est pas « criticised » (critiquer).",
+          "keywords": [
+            [
+              "literal / figurative",
+              "sens propre / figuré"
+            ],
+            [
+              "shade of meaning",
+              "nuance"
+            ]
+          ]
+        },
+        {
+          "type": "write",
+          "id": "en-06-w1",
+          "ref": "text",
+          "q": "Using your own words, explain why pearl diving was such a hard way to earn a living. (3–4 sentences)",
+          "qFr": "Avec tes propres mots, explique pourquoi la pêche aux perles était un moyen si difficile de gagner sa vie. (3 ou 4 phrases)",
+          "hint": "Find three ideas in paragraphs 1 and 2 (danger, hours, money). Rephrase each one: do not copy “brine”, “debts” or “grit”.",
+          "minWords": 40,
+          "model": "Pearl diving was exhausting and dangerous, because the divers had to go down to the seabed over and over again, weighed down by a stone and unable to breathe through their noses. They worked from sunrise to sunset for months at a time. Worst of all, the reward was unreliable: only a tiny number of oysters contained a valuable pearl, so many men ended the season owing money instead of earning it.",
+          "modelFr": "La pêche aux perles était épuisante et dangereuse, car les plongeurs devaient descendre au fond de la mer encore et encore, lestés d'une pierre et sans pouvoir respirer par le nez. Ils travaillaient du lever au coucher du soleil pendant des mois. Pire encore, le gain était incertain : très peu d'huîtres contenaient une perle de valeur, si bien que beaucoup d'hommes finissaient la saison en devant de l'argent au lieu d'en avoir gagné.",
+          "checks": [
+            "J'ai donné au moins trois raisons différentes (danger, durée, argent…)",
+            "Je n'ai pas recopié les mots clés du texte (brine, debts, grit…)",
+            "J'ai gardé le sens exact, par ex. « little more than » = presque rien",
+            "J'ai relié mes idées avec des connecteurs (because, so, worst of all…)"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "en-06:k1",
+          "f": "little more than",
+          "b": "à peine plus que, presque rien d'autre que",
+          "x": "Indique qu'il n'y a presque rien de plus : « little more than their debts » = presque rien, à part leurs dettes. À ne pas confondre avec « a little more » (un peu plus).",
+          "e": "Many came home with little more than their debts."
+        },
+        {
+          "id": "en-06:k2",
+          "f": "cultured pearl",
+          "b": "perle de culture",
+          "x": "Une perle produite par une huître d'élevage, dans laquelle on a introduit un noyau. Attention : pour une personne, « cultured » veut dire « cultivé ».",
+          "e": "Cultured pearls from Japan flooded the market."
+        },
+        {
+          "id": "en-06:k3",
+          "f": "to flood the market",
+          "b": "inonder le marché",
+          "x": "Mettre en vente une énorme quantité d'un produit, si bien que son prix s'effondre.",
+          "e": "Cheap copies soon flooded the market."
+        },
+        {
+          "id": "en-06:k4",
+          "f": "to wither",
+          "b": "se flétrir, dépérir",
+          "x": "Se dit d'une plante qui sèche et meurt faute d'eau. Au figuré : décliner jusqu'à presque disparaître (un commerce, un espoir).",
+          "e": "Within a few years the trade had withered."
+        },
+        {
+          "id": "en-06:k5",
+          "f": "hardship",
+          "b": "épreuves, grande difficulté (souvent la pauvreté)",
+          "x": "Des conditions de vie très dures : manque d'argent, de nourriture, travail épuisant. Bien plus fort que « difficulty ».",
+          "e": "He spoke of hardship as if it were simply a kind of weather."
+        },
+        {
+          "id": "en-06:k6",
+          "f": "lost for words",
+          "b": "sans voix, à court de mots",
+          "x": "Tellement ému, surpris ou bouleversé qu'on ne sait plus quoi dire.",
+          "e": "Only once did I see him lost for words."
+        },
+        {
+          "id": "en-06:k7",
+          "f": "flawless",
+          "b": "sans défaut, parfait",
+          "x": "Sans le moindre défaut (« a flaw » : un défaut, une imperfection). Ici, la perfection des perles fabriquées devient presque suspecte.",
+          "e": "She held up a string of flawless, identical pearls."
+        }
+      ]
+    },
+    {
+      "id": "chem-02",
+      "subject": "chemistry",
+      "title": "Ionic bonding: transferring electrons",
+      "titleFr": "La liaison ionique : le transfert d'électrons",
+      "minutes": 25,
+      "goalsFr": [
+        "Expliquer comment un atome devient un ion (perte ou gain d'électrons)",
+        "Représenter la formation d'un composé ionique par un schéma points-croix",
+        "Écrire la formule d'un composé ionique et expliquer ses propriétés"
+      ],
+      "steps": [
+        {
+          "type": "card",
+          "id": "chem-02-c1",
+          "title": "From atoms to ions",
+          "titleFr": "Des atomes aux ions",
+          "en": "Atoms are neutral: they have equal numbers of protons (+) and electrons (−). When a **metal** reacts with a **non-metal**, electrons are **transferred**. The metal atom **loses** its outer electrons and becomes a **positive ion**; the non-metal atom **gains** electrons and becomes a **negative ion**. Both ions end up with a **full outer shell**, like a noble gas.",
+          "fr": "Les atomes sont neutres : autant de protons (+) que d'électrons (−). Quand un **métal** réagit avec un **non-métal**, des électrons sont **transférés**. L'atome du métal **perd** ses électrons externes et devient un **ion positif** ; l'atome du non-métal **gagne** des électrons et devient un **ion négatif**. Les deux ions finissent avec une **couche externe complète**, comme un gaz noble.",
+          "keywords": [
+            [
+              "ion",
+              "ion"
+            ],
+            [
+              "to transfer",
+              "transférer"
+            ],
+            [
+              "positive / negative ion",
+              "ion positif / négatif"
+            ],
+            [
+              "full outer shell",
+              "couche externe complète"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q1",
+          "q": "Magnesium (2,8,2) reacts with oxygen (2,6). Which statement describes what happens?",
+          "qFr": "Le magnésium (2,8,2) réagit avec l'oxygène (2,6). Quelle affirmation décrit ce qui se passe ?",
+          "options": [
+            "Each magnesium atom transfers two electrons to an oxygen atom.",
+            "Each oxygen atom transfers two electrons to a magnesium atom.",
+            "Magnesium and oxygen share two pairs of electrons.",
+            "Each magnesium atom gains six electrons to fill its outer shell."
+          ],
+          "answer": 0,
+          "explain": "Losing two electrons is far easier for magnesium than gaining six. It gives them to oxygen, forming Mg²⁺ (2,8) and O²⁻ (2,8). Sharing electrons is covalent bonding, between non-metals.",
+          "explainFr": "Pour le magnésium, perdre deux électrons est bien plus facile qu'en gagner six. Il les donne à l'oxygène : on obtient Mg²⁺ (2,8) et O²⁻ (2,8). Partager des électrons, c'est la liaison covalente, entre non-métaux.",
+          "lex": [
+            "chem-02:k2"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "chem-02-i1",
+          "q": "Aluminium is in group 3. What is the charge on an aluminium ion? (Type it like this: 2+)",
+          "qFr": "L'aluminium est dans le groupe 3. Quelle est la charge d'un ion aluminium ? (Écris-la comme ceci : 2+)",
+          "answers": [
+            "3+",
+            "+3"
+          ],
+          "explain": "An aluminium atom (2,8,3) loses its three outer electrons. It still has 13 protons but only 10 electrons, so its charge is 3+: Al³⁺.",
+          "explainFr": "Un atome d'aluminium (2,8,3) perd ses trois électrons externes. Il garde 13 protons mais n'a plus que 10 électrons : sa charge est 3+, c'est l'ion Al³⁺.",
+          "lex": [
+            "chem-02:k1"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "chem-02-c2",
+          "figure": "ionic",
+          "title": "Dot-and-cross diagrams",
+          "titleFr": "Les schémas points-croix",
+          "en": "A **dot-and-cross diagram** shows the transfer: one atom's electrons are drawn as dots, the other's as crosses. Sodium (2,8,1) gives its single outer electron to chlorine (2,8,7), forming **Na⁺** (2,8) and **Cl⁻** (2,8,8). Each ion is drawn in **square brackets**, with its **charge** outside.",
+          "fr": "Un **schéma points-croix** montre le transfert : les électrons d'un atome sont des points, ceux de l'autre des croix. Le sodium (2,8,1) donne son unique électron externe au chlore (2,8,7) : on obtient **Na⁺** (2,8) et **Cl⁻** (2,8,8). Chaque ion est dessiné entre **crochets**, avec sa **charge** à l'extérieur.",
+          "keywords": [
+            [
+              "dot-and-cross diagram",
+              "schéma points-croix"
+            ],
+            [
+              "square brackets",
+              "crochets"
+            ],
+            [
+              "charge",
+              "charge électrique"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q2",
+          "q": "In the dot-and-cross diagram for sodium chloride, which electron arrangement does the chloride ion have?",
+          "qFr": "Dans le schéma points-croix du chlorure de sodium, quelle configuration électronique a l'ion chlorure ?",
+          "options": [
+            "2,8,8",
+            "2,8,7",
+            "2,8,8,1",
+            "2,8"
+          ],
+          "answer": 0,
+          "explain": "Chlorine (2,8,7) gains the electron that sodium loses, giving 2,8,8: a full outer shell, like argon. The ion has 17 protons and 18 electrons, so its charge is 1−.",
+          "explainFr": "Le chlore (2,8,7) gagne l'électron perdu par le sodium : 2,8,8, une couche externe complète, comme l'argon. L'ion a 17 protons et 18 électrons : sa charge est 1−.",
+          "lex": [
+            "chem-02:k3"
+          ]
+        },
+        {
+          "type": "tf",
+          "id": "chem-02-t1",
+          "q": "True or false? A sodium ion (Na⁺) has the same electron arrangement as an atom of neon.",
+          "qFr": "Vrai ou faux ? Un ion sodium (Na⁺) a la même configuration électronique qu'un atome de néon.",
+          "answer": true,
+          "explain": "True. Na⁺ is 2,8, like neon. But it is still sodium: it has 11 protons, not 10, which is why it carries a 1+ charge.",
+          "explainFr": "Vrai. Na⁺ a la configuration 2,8, comme le néon. Mais c'est toujours du sodium : il a 11 protons et non 10, d'où sa charge 1+."
+        },
+        {
+          "type": "card",
+          "id": "chem-02-c3",
+          "title": "Writing ionic formulae",
+          "titleFr": "Écrire la formule d'un composé ionique",
+          "en": "An ionic compound has **no overall charge**: the positive and negative charges must **balance**.",
+          "fr": "Un composé ionique n'a **pas de charge globale** : les charges positives et négatives doivent s'**équilibrer**.",
+          "points": [
+            "Na⁺ and Cl⁻ → one of each → **NaCl**",
+            "Mg²⁺ and O²⁻ → one of each → **MgO**",
+            "Mg²⁺ and Cl⁻ → two Cl⁻ for one Mg²⁺ → **MgCl₂**",
+            "Na⁺ and O²⁻ → two Na⁺ for one O²⁻ → **Na₂O**"
+          ],
+          "pointsFr": [
+            "Na⁺ et Cl⁻ → un de chaque → **NaCl**",
+            "Mg²⁺ et O²⁻ → un de chaque → **MgO**",
+            "Mg²⁺ et Cl⁻ → deux Cl⁻ pour un Mg²⁺ → **MgCl₂**",
+            "Na⁺ et O²⁻ → deux Na⁺ pour un O²⁻ → **Na₂O**"
+          ],
+          "keywords": [
+            [
+              "overall charge",
+              "charge globale"
+            ],
+            [
+              "to balance",
+              "équilibrer"
+            ],
+            [
+              "ionic compound",
+              "composé ionique"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q3",
+          "q": "Calcium forms Ca²⁺ ions and chlorine forms Cl⁻ ions. What is the formula of calcium chloride?",
+          "qFr": "Le calcium forme des ions Ca²⁺ et le chlore des ions Cl⁻. Quelle est la formule du chlorure de calcium ?",
+          "options": [
+            "CaCl₂",
+            "CaCl",
+            "Ca₂Cl",
+            "Ca₂Cl₄"
+          ],
+          "answer": 0,
+          "explain": "One Ca²⁺ carries two positive charges, so it needs two Cl⁻ ions to balance them: CaCl₂. Ca₂Cl₄ has the right ratio, but the formula of an ionic compound always uses the simplest ratio.",
+          "explainFr": "Un ion Ca²⁺ porte deux charges positives : il faut deux ions Cl⁻ pour les équilibrer, d'où CaCl₂. Ca₂Cl₄ a le bon rapport, mais la formule d'un composé ionique utilise toujours le rapport le plus simple."
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q4",
+          "q": "Aluminium forms Al³⁺ ions and oxygen forms O²⁻ ions. What is the formula of aluminium oxide?",
+          "qFr": "L'aluminium forme des ions Al³⁺ et l'oxygène des ions O²⁻. Quelle est la formule de l'oxyde d'aluminium ?",
+          "options": [
+            "Al₂O₃",
+            "AlO",
+            "Al₃O₂",
+            "AlO₃"
+          ],
+          "answer": 0,
+          "explain": "Find the smallest total that both charges divide into: 6. Two Al³⁺ give 6+ and three O²⁻ give 6−, so the formula is Al₂O₃. Shortcut: the charges “cross over”.",
+          "explainFr": "Cherche le plus petit multiple commun aux deux charges : 6. Deux Al³⁺ donnent 6+ et trois O²⁻ donnent 6− : la formule est Al₂O₃. Astuce : les charges « se croisent »."
+        },
+        {
+          "type": "card",
+          "id": "chem-02-c4",
+          "title": "Giant ionic lattices",
+          "titleFr": "Les réseaux ioniques géants",
+          "en": "In an ionic compound, a huge number of ions are packed in a regular 3D pattern, a **giant ionic lattice**, held together by strong **electrostatic attraction** between opposite charges, in all directions.",
+          "fr": "Dans un composé ionique, un nombre immense d'ions forment un motif régulier en 3D, un **réseau ionique géant**, maintenu par une forte **attraction électrostatique** entre charges opposées, dans toutes les directions.",
+          "points": [
+            "**High melting points**: a lot of energy is needed to overcome these forces",
+            "**Conduct when molten or dissolved**: the ions are free to move",
+            "**Do not conduct as solids**: the ions are fixed in place"
+          ],
+          "pointsFr": [
+            "**Points de fusion élevés** : il faut beaucoup d'énergie pour vaincre ces forces",
+            "**Conduisent à l'état fondu ou dissous** : les ions sont libres de se déplacer",
+            "**Ne conduisent pas à l'état solide** : les ions sont fixes"
+          ],
+          "keywords": [
+            [
+              "giant ionic lattice",
+              "réseau ionique géant"
+            ],
+            [
+              "electrostatic attraction",
+              "attraction électrostatique"
+            ],
+            [
+              "molten",
+              "fondu"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q5",
+          "q": "Solid sodium chloride does not conduct electricity, but a solution of it does. Why?",
+          "qFr": "Le chlorure de sodium solide ne conduit pas l'électricité, mais sa solution oui. Pourquoi ?",
+          "options": [
+            "Dissolved, its ions are free to move and carry charge.",
+            "The water itself supplies the free electrons that carry the current.",
+            "Dissolving turns the ions back into neutral atoms that conduct.",
+            "The solid contains no ions until it is dissolved."
+          ],
+          "answer": 0,
+          "explain": "Ionic compounds contain ions even when solid, but the ions are locked in the lattice. Dissolved or molten, they can move and carry charge. Pure water itself conducts very poorly.",
+          "explainFr": "Les composés ioniques contiennent des ions même à l'état solide, mais ils sont bloqués dans le réseau. Dissous ou fondus, ils peuvent se déplacer et transporter les charges. L'eau pure, elle, conduit très mal.",
+          "lex": [
+            "chem-02:k5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "chem-02-q6",
+          "q": "Magnesium oxide melts at 2852 °C, but sodium chloride melts at 801 °C. Which is the best explanation?",
+          "qFr": "L'oxyde de magnésium fond à 2852 °C, mais le chlorure de sodium à 801 °C. Quelle est la meilleure explication ?",
+          "options": [
+            "Mg²⁺ and O²⁻ have larger charges, so they attract each other more strongly.",
+            "Magnesium oxide has covalent bonds, which are stronger than ionic bonds.",
+            "Sodium chloride contains fewer ions, so its lattice is smaller.",
+            "Magnesium atoms are heavier than sodium atoms, so they are harder to melt."
+          ],
+          "answer": 0,
+          "explain": "The ions in MgO carry charges of 2+ and 2−, compared with 1+ and 1− in NaCl. The stronger attraction between the ions means much more energy is needed to break up the lattice.",
+          "explainFr": "Les ions de MgO portent des charges 2+ et 2−, contre 1+ et 1− dans NaCl. L'attraction entre les ions est plus forte : il faut beaucoup plus d'énergie pour défaire le réseau.",
+          "lex": [
+            "chem-02:k7"
+          ]
+        },
+        {
+          "type": "match",
+          "id": "chem-02-m1",
+          "q": "Match each element to the charge on its ion.",
+          "qFr": "Associe chaque élément à la charge de son ion.",
+          "pairs": [
+            [
+              "Potassium (group 1)",
+              "1+"
+            ],
+            [
+              "Calcium (group 2)",
+              "2+"
+            ],
+            [
+              "Sulfur (group 6)",
+              "2−"
+            ],
+            [
+              "Bromine (group 7)",
+              "1−"
+            ]
+          ],
+          "explain": "Metals in groups 1, 2 and 3 lose 1, 2 or 3 electrons; non-metals in groups 6 and 7 gain 2 or 1. The charge equals the number of electrons lost (+) or gained (−).",
+          "explainFr": "Les métaux des groupes 1, 2 et 3 perdent 1, 2 ou 3 électrons ; les non-métaux des groupes 6 et 7 en gagnent 2 ou 1. La charge est égale au nombre d'électrons perdus (+) ou gagnés (−).",
+          "lex": [
+            "chem-02:k1"
+          ]
+        },
+        {
+          "type": "write",
+          "id": "chem-02-w1",
+          "q": "Describe how sodium and chlorine atoms form sodium chloride, using electron arrangements. Then explain why sodium chloride has a high melting point. [5 marks]",
+          "qFr": "Décris comment les atomes de sodium et de chlore forment le chlorure de sodium, en utilisant les configurations électroniques. Puis explique pourquoi le chlorure de sodium a un point de fusion élevé. [5 points]",
+          "hint": "Na (2,8,1) → loses… → Na⁺ (…). Cl (2,8,7) → gains… → Cl⁻ (…). Then: lattice, attraction, energy.",
+          "minWords": 50,
+          "model": "A sodium atom (2,8,1) transfers its single outer electron to a chlorine atom (2,8,7). The sodium atom becomes a positive ion, Na⁺, with the arrangement 2,8, and the chlorine atom becomes a negative chloride ion, Cl⁻, with the arrangement 2,8,8. Both ions now have a full outer shell. The oppositely charged ions attract each other strongly and form a giant ionic lattice. Sodium chloride has a high melting point because a lot of energy is needed to overcome the strong electrostatic attraction between the many ions in the lattice.",
+          "modelFr": "Un atome de sodium (2,8,1) transfère son unique électron externe à un atome de chlore (2,8,7). L'atome de sodium devient un ion positif, Na⁺, de configuration 2,8, et l'atome de chlore devient un ion chlorure négatif, Cl⁻, de configuration 2,8,8. Les deux ions ont maintenant une couche externe complète. Les ions de charges opposées s'attirent fortement et forment un réseau ionique géant. Le chlorure de sodium a un point de fusion élevé car il faut beaucoup d'énergie pour vaincre la forte attraction électrostatique entre les très nombreux ions du réseau.",
+          "checks": [
+            "J'ai décrit le transfert d'UN électron du sodium vers le chlore",
+            "J'ai donné les configurations des ions : Na⁺ (2,8) et Cl⁻ (2,8,8)",
+            "J'ai parlé du réseau géant et de l'attraction entre charges opposées",
+            "J'ai relié le point de fusion élevé à l'énergie nécessaire pour vaincre ces forces"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "chem-02:k1",
+          "f": "ion",
+          "b": "ion (atome qui porte une charge)",
+          "x": "Un atome qui a perdu ou gagné des électrons : il porte donc une charge électrique, positive s'il en a perdu, négative s'il en a gagné.",
+          "e": "A sodium atom loses one electron to become a sodium ion, Na⁺."
+        },
+        {
+          "id": "chem-02:k2",
+          "f": "electron transfer",
+          "b": "transfert d'électrons",
+          "x": "Le passage d'électrons d'un atome à un autre. C'est ce qui forme la liaison ionique, entre un métal (qui donne) et un non-métal (qui reçoit).",
+          "e": "Ionic bonding involves electron transfer from a metal to a non-metal."
+        },
+        {
+          "id": "chem-02:k3",
+          "f": "dot-and-cross diagram",
+          "b": "schéma points-croix",
+          "x": "Un schéma où les électrons d'un atome sont des points et ceux de l'autre des croix, pour voir d'où vient chaque électron.",
+          "e": "The dot-and-cross diagram shows sodium's electron moving to chlorine."
+        },
+        {
+          "id": "chem-02:k4",
+          "f": "ionic bond",
+          "b": "liaison ionique",
+          "x": "La forte attraction électrostatique entre des ions de charges opposées. Elle se forme entre un métal et un non-métal.",
+          "e": "Sodium chloride is held together by ionic bonds."
+        },
+        {
+          "id": "chem-02:k5",
+          "f": "molten",
+          "b": "fondu (liquide après chauffage)",
+          "x": "Se dit d'un solide devenu liquide sous l'effet de la chaleur : « molten rock » (roche en fusion). Ancien participe passé de « to melt ».",
+          "e": "Molten sodium chloride conducts electricity."
+        },
+        {
+          "id": "chem-02:k6",
+          "f": "giant ionic lattice",
+          "b": "réseau ionique géant",
+          "x": "Un assemblage régulier, en trois dimensions, d'un très grand nombre d'ions positifs et négatifs qui alternent.",
+          "e": "Sodium chloride forms a giant ionic lattice."
+        },
+        {
+          "id": "chem-02:k7",
+          "f": "electrostatic attraction",
+          "b": "attraction électrostatique",
+          "x": "La force qui attire l'une vers l'autre des charges opposées (+ et −). Plus les charges sont grandes, plus elle est forte.",
+          "e": "Strong electrostatic attraction holds the ions together."
+        }
+      ]
+    }
+  ]
+}

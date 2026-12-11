@@ -1,0 +1,743 @@
+{
+  "id": "s08",
+  "n": 8,
+  "blocks": [
+    {
+      "id": "en-08",
+      "subject": "english",
+      "title": "Characterisation: how writers reveal a character",
+      "titleFr": "Le portrait : comment l'auteur révèle un personnage",
+      "minutes": 25,
+      "goalsFr": [
+        "Distinguer « dire » et « montrer » un trait de caractère",
+        "Interpréter les paroles, les gestes et les réactions des autres",
+        "Analyser l'évolution du regard du narrateur"
+      ],
+      "text": {
+        "title": "Mr Hale",
+        "body": "Mr Hale did not so much enter a classroom as occupy it. He moved slowly, as though every step had been approved, and his chalk never squeaked; it would not have dared.\nHe had a way of saying “Interesting” that made it clear nothing was. Answers he liked earned a single nod. Answers he did not like earned silence, which was worse. When he joked, we laughed dutifully, a beat too late.\nWe assumed he had been born at the age of sixty, fully formed and faintly disappointed.\nThen, one wet afternoon, I went back for a forgotten bag and found him alone, marking. He did not hear me. He was reading someone's essay and smiling: not the thin, rationed smile we knew, but something unguarded, almost boyish.\nI left without the bag.\nThe next morning, he said “Interesting” about my answer. I chose to believe him.",
+        "gloss": [
+          {
+            "w": "occupy",
+            "fr": "occuper, prendre possession de",
+            "k": "en-08:k1"
+          },
+          {
+            "w": "squeaked",
+            "fr": "grinçait, crissait",
+            "x": "« To squeak » : émettre un petit bruit aigu, comme une craie sur un tableau, une porte mal huilée ou une souris."
+          },
+          {
+            "w": "nod",
+            "fr": "signe de tête",
+            "x": "Un hochement de tête de haut en bas, pour dire oui ou approuver. Verbe : « to nod »."
+          },
+          {
+            "w": "dutifully",
+            "fr": "par devoir, par politesse",
+            "x": "Parce qu'on se sent obligé, pas par envie. « We laughed dutifully » : on riait parce qu'il le fallait."
+          },
+          {
+            "w": "a beat too late",
+            "fr": "un temps trop tard",
+            "x": "« A beat » : un temps, une pulsation (en musique). Rire « un temps trop tard », c'est rire par politesse, sans spontanéité."
+          },
+          {
+            "w": "assumed",
+            "fr": "supposions, pensions",
+            "k": "en-08:k7"
+          },
+          {
+            "w": "faintly",
+            "fr": "légèrement, vaguement",
+            "k": "en-08:k3"
+          },
+          {
+            "w": "marking",
+            "fr": "en train de corriger des copies",
+            "x": "En anglais britannique, « to mark » : corriger et noter un travail. « Marking » : la correction des copies. Les Américains disent « to grade »."
+          },
+          {
+            "w": "rationed",
+            "fr": "rationné, distribué au compte-gouttes",
+            "k": "en-08:k4"
+          },
+          {
+            "w": "unguarded",
+            "fr": "spontané, sans défense",
+            "k": "en-08:k5"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "type": "card",
+          "id": "en-08-c1",
+          "title": "Showing, not telling",
+          "titleFr": "Montrer plutôt que dire",
+          "en": "Writers rarely state that a character is strict or kind: that would be **telling**. Instead, they **show** it through what the character **says** and **does**, how they **look**, and how **others react**, and they leave us to infer the rest. Every detail is a clue: read it the way a detective would.",
+          "fr": "Les auteurs disent rarement qu'un personnage est sévère ou gentil : ce serait **dire** (telling). Ils le **montrent** (showing) par ce que le personnage **dit** et **fait**, son **apparence**, et la **réaction des autres**, et nous laissent déduire le reste. Chaque détail est un indice : lis-le comme un détective.",
+          "keywords": [
+            [
+              "characterisation",
+              "caractérisation, portrait"
+            ],
+            [
+              "to show / to tell",
+              "montrer / dire"
+            ],
+            [
+              "clue",
+              "indice"
+            ]
+          ]
+        },
+        {
+          "type": "card",
+          "id": "en-08-c2",
+          "title": "Whose eyes? The narrator's perspective",
+          "titleFr": "Quel regard ? Le point de vue du narrateur",
+          "en": "A **first-person narrator** shows us a character through one pair of eyes, which may be **limited** or **biased**. Watch for the moment when that view **changes**: it is often the heart of the text, and the key to the writer's purpose.",
+          "fr": "Un **narrateur à la première personne** nous montre un personnage à travers un seul regard, qui peut être **limité** ou **partial**. Guette le moment où ce regard **change** : c'est souvent le cœur du texte, et la clé de l'intention de l'auteur.",
+          "keywords": [
+            [
+              "first-person narrator",
+              "narrateur à la première personne"
+            ],
+            [
+              "biased",
+              "partial"
+            ],
+            [
+              "perspective",
+              "point de vue"
+            ]
+          ]
+        },
+        {
+          "type": "read",
+          "id": "en-08-r1"
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q1",
+          "ref": "text",
+          "quote": "“Mr Hale did not so much enter a classroom as occupy it.”",
+          "q": "What does the verb “occupy” suggest about Mr Hale?",
+          "qFr": "Que suggère le verbe « occupy » à propos de M. Hale ?",
+          "options": [
+            "He takes over the room, like an army seizing territory.",
+            "He is always busy, with far too much work to do.",
+            "He spends almost all of his day in that one classroom.",
+            "He fills the room because he is a very large man."
+          ],
+          "answer": 0,
+          "explain": "An army occupies a country: it takes control of it. The verb suggests that his presence dominates the room the moment he arrives. Careful: to say you are busy, use “busy”, not “occupied”.",
+          "explainFr": "Une armée « occupe » un pays : elle en prend le contrôle. Le verbe suggère que sa présence domine la salle dès son arrivée. Attention : « je suis occupé » se dit « I'm busy ».",
+          "lex": [
+            "en-08:k1"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q2",
+          "ref": "text",
+          "quote": "“…his chalk never squeaked; it would not have dared.”",
+          "q": "What is the effect of this personification?",
+          "qFr": "Quel est l'effet de cette personnification ?",
+          "options": [
+            "It comically exaggerates his authority: even objects seem afraid of him.",
+            "It shows how precise and careful his work always is.",
+            "It suggests that he is afraid of making any noise himself.",
+            "It suggests that the students admire his neat, careful handwriting."
+          ],
+          "answer": 0,
+          "explain": "Chalk cannot feel fear, so this is comic hyperbole. If even the chalk is too afraid to squeak, the reader can imagine how the students feel.",
+          "explainFr": "Une craie ne peut pas avoir peur : c'est une exagération comique. Si même la craie n'ose pas grincer, le lecteur imagine sans peine ce que ressentent les élèves.",
+          "lex": [
+            "w:squeaked"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q3",
+          "ref": "text",
+          "quote": "“He had a way of saying ‘Interesting’ that made it clear nothing was.”",
+          "q": "What does this sentence tell us?",
+          "qFr": "Que nous apprend cette phrase ?",
+          "options": [
+            "He uses it ironically: he is rarely impressed.",
+            "He genuinely finds almost every answer his students give fascinating.",
+            "He cannot think of any other word to say.",
+            "He is interested only in the topics he chooses himself."
+          ],
+          "answer": 0,
+          "explain": "His tone contradicts the word: “Interesting” really means “not interesting at all”. This verbal irony lets him be cutting while remaining perfectly polite.",
+          "explainFr": "Son ton contredit le mot : « Interesting » veut en réalité dire « pas intéressant du tout ». Cette ironie verbale lui permet d'être cinglant tout en restant parfaitement poli."
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q4",
+          "ref": "text",
+          "quote": "“…we laughed dutifully, a beat too late.”",
+          "q": "What does this reveal about the students' laughter?",
+          "qFr": "Que révèle ce détail sur le rire des élèves ?",
+          "options": [
+            "It is forced: they laugh because they feel they must.",
+            "His jokes are so clever that they take time to understand.",
+            "The students are secretly mocking his jokes behind his back.",
+            "The students find his rare jokes funnier than anyone else's."
+          ],
+          "answer": 0,
+          "explain": "“Dutifully” means out of a sense of duty, not pleasure, and “a beat too late” shows the laughter is forced. The students respect, or fear, him more than they enjoy his company.",
+          "explainFr": "« Dutifully » veut dire par devoir, pas par plaisir, et « a beat too late » (un temps trop tard) montre que le rire est forcé. Les élèves le respectent, ou le craignent, plus qu'ils n'apprécient sa compagnie.",
+          "lex": [
+            "w:dutifully",
+            "w:a beat too late"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q5",
+          "ref": "text",
+          "quote": "“We assumed he had been born at the age of sixty, fully formed and faintly disappointed.”",
+          "q": "What does this exaggeration suggest about how the students see him?",
+          "qFr": "Que suggère cette exagération sur la façon dont les élèves le voient ?",
+          "options": [
+            "They cannot imagine him young, or ever pleased.",
+            "They see him as a mature, highly experienced teacher.",
+            "They think he is disappointed with his own career.",
+            "They feel sorry for him because he seems lonely."
+          ],
+          "answer": 0,
+          "explain": "Nobody is born sixty: the hyperbole shows that the students see him as permanently old and unchanging. “Faintly disappointed” suggests a mild disappointment that never quite lifts.",
+          "explainFr": "Personne ne naît à soixante ans : l'hyperbole montre que les élèves le voient comme éternellement vieux et immuable. « Faintly disappointed » suggère une légère déception qui ne disparaît jamais.",
+          "lex": [
+            "en-08:k3",
+            "en-08:k7"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q6",
+          "ref": "text",
+          "quote": "“…not the thin, rationed smile we knew, but something unguarded, almost boyish.”",
+          "q": "What does the contrast between the two smiles reveal?",
+          "qFr": "Que révèle le contraste entre les deux sourires ?",
+          "options": [
+            "Alone, he shows a warmth that he normally keeps under strict control.",
+            "He only smiles at essays that agree with his own opinions.",
+            "He is laughing at a student's mistakes where nobody can see.",
+            "He is pretending to be happy so that the narrator will leave."
+          ],
+          "answer": 0,
+          "explain": "“Rationed” suggests smiles handed out in small, controlled portions. “Unguarded” shows he has dropped his defences: alone, he reveals real delight, even youthfulness, in a student's work.",
+          "explainFr": "« Rationed » suggère des sourires distribués en petites portions contrôlées. « Unguarded » montre qu'il a baissé sa garde : seul, il laisse voir un vrai plaisir, presque juvénile, devant le travail d'un élève.",
+          "lex": [
+            "en-08:k4",
+            "en-08:k5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q7",
+          "ref": "text",
+          "quote": "“I left without the bag.”",
+          "q": "Why does the narrator leave without the bag?",
+          "qFr": "Pourquoi le narrateur repart-il sans son sac ?",
+          "options": [
+            "They do not want to intrude on a private moment.",
+            "They are afraid Mr Hale will punish them for coming back.",
+            "They suddenly realise that the forgotten bag is not theirs.",
+            "They are so surprised that they forget why they came back."
+          ],
+          "answer": 0,
+          "explain": "This one-line paragraph marks a turning point. Having glimpsed his hidden self, the narrator slips away out of respect, perhaps even embarrassment, rather than break the moment.",
+          "explainFr": "Ce paragraphe d'une ligne marque un tournant. Après avoir entrevu sa vraie nature, le narrateur s'éclipse par respect, peut-être même par gêne, plutôt que de briser ce moment."
+        },
+        {
+          "type": "mcq",
+          "id": "en-08-q8",
+          "ref": "text",
+          "quote": "“The next morning, he said ‘Interesting’ about my answer. I chose to believe him.”",
+          "q": "What does the final sentence suggest?",
+          "qFr": "Que suggère la dernière phrase ?",
+          "options": [
+            "The narrator now sees warmth behind his manner, and trusts it.",
+            "The narrator is certain that Mr Hale was being sarcastic again.",
+            "The narrator has no choice but to accept whatever Mr Hale says.",
+            "Mr Hale has finally started to praise all of his students."
+          ],
+          "answer": 0,
+          "explain": "The same word returns, but the narrator reads it differently. “Chose” shows a deliberate decision: having seen his hidden warmth, the narrator interprets him generously. What has changed is the narrator, not Mr Hale.",
+          "explainFr": "Le même mot revient, mais le narrateur le lit autrement. « Chose » montre une décision délibérée : après avoir vu sa chaleur cachée, le narrateur l'interprète avec bienveillance. Ce qui a changé, c'est le narrateur, pas M. Hale."
+        },
+        {
+          "type": "match",
+          "id": "en-08-m1",
+          "ref": "text",
+          "q": "Match each method of characterisation to an example from the text.",
+          "qFr": "Associe chaque procédé de caractérisation à un exemple du texte.",
+          "pairs": [
+            [
+              "Action",
+              "“He moved slowly”"
+            ],
+            [
+              "Speech",
+              "“Interesting”"
+            ],
+            [
+              "Others' reactions",
+              "“we laughed dutifully”"
+            ],
+            [
+              "Expression",
+              "“the thin, rationed smile”"
+            ]
+          ],
+          "explain": "Writers build a character from several kinds of evidence. Combining them, and noticing when they contradict each other, leads to a richer interpretation.",
+          "explainFr": "Les auteurs construisent un personnage à partir de plusieurs types d'indices. Les croiser, et remarquer quand ils se contredisent, mène à une interprétation plus riche."
+        },
+        {
+          "type": "card",
+          "id": "en-08-c3",
+          "title": "Writing about a character",
+          "titleFr": "Écrire sur un personnage",
+          "en": "Use a precise adjective, then prove it: “Mr Hale is presented as **formidable**: the verb ‘occupy’ suggests…”. Useful words: **austere** (severe, without warmth), **aloof** (distant), **guarded** (hiding his feelings), **exacting** (very demanding). Then show how our impression **develops**.",
+          "fr": "Utilise un adjectif précis, puis prouve-le : « Mr Hale is presented as formidable: the verb ‘occupy’ suggests… ». Mots utiles : **austere** (austère, sévère), **aloof** (distant), **guarded** (réservé, qui cache ses sentiments), **exacting** (très exigeant). Puis montre comment notre impression **évolue**. Faux ami : **formidable** veut dire redoutable, impressionnant.",
+          "keywords": [
+            [
+              "formidable",
+              "redoutable (faux ami)"
+            ],
+            [
+              "aloof",
+              "distant"
+            ],
+            [
+              "exacting",
+              "très exigeant"
+            ]
+          ]
+        },
+        {
+          "type": "write",
+          "id": "en-08-w1",
+          "ref": "text",
+          "q": "How is Mr Hale presented, and how does the narrator's view of him change? (5–6 sentences)",
+          "qFr": "Comment M. Hale est-il présenté, et comment le regard du narrateur sur lui évolue-t-il ? (5 ou 6 phrases)",
+          "hint": "First impression → turning point → new impression.",
+          "minWords": 60,
+          "model": "At first, Mr Hale is presented as a formidable, aloof teacher. The verb “occupy” suggests that he takes control of a room like an army, and the claim that his chalk “would not have dared” to squeak comically shows how much he intimidates his students. His “rationed” smile suggests a man who keeps his feelings under strict control. However, the text turns at “Then, one wet afternoon”, when the narrator sees a smile that is “unguarded, almost boyish”. This glimpse of hidden warmth changes everything: in the end, the narrator “chose to believe him”.",
+          "modelFr": "Au début, M. Hale apparaît comme un professeur redoutable et distant. Le verbe « occupy » suggère qu'il prend le contrôle de la salle comme une armée, et l'idée que sa craie « would not have dared » grincer montre avec humour à quel point il intimide ses élèves. Son sourire « rationed » suggère un homme qui contrôle strictement ses émotions. Cependant, le texte bascule avec « Then, one wet afternoon », quand le narrateur découvre un sourire « unguarded, almost boyish ». Cet aperçu d'une chaleur cachée change tout : à la fin, le narrateur « chose to believe him ».",
+          "checks": [
+            "J'ai donné une première impression (adjectif + citation)",
+            "J'ai repéré le tournant du texte",
+            "J'ai expliqué ce que révèle le sourire « unguarded »",
+            "J'ai expliqué la dernière phrase"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "en-08:k1",
+          "f": "to occupy",
+          "b": "occuper (un lieu), en prendre possession",
+          "x": "Remplir un espace ou en prendre le contrôle, comme une armée qui occupe un pays. Attention : « je suis occupé » se dit « I'm busy », pas « I'm occupied ».",
+          "e": "Mr Hale did not so much enter a classroom as occupy it."
+        },
+        {
+          "id": "en-08:k2",
+          "f": "formidable",
+          "b": "redoutable, impressionnant (faux ami)",
+          "x": "En anglais, « formidable » veut dire impressionnant au point d'inspirer la crainte ou le respect. Faux ami : « c'est formidable ! » se dit « it's great! ».",
+          "e": "Mr Hale was a formidable teacher."
+        },
+        {
+          "id": "en-08:k3",
+          "f": "faintly",
+          "b": "légèrement, vaguement",
+          "x": "D'une façon faible, à peine perceptible : « faintly amused » (vaguement amusé). De « faint » : faible, pâle.",
+          "e": "He seemed fully formed and faintly disappointed."
+        },
+        {
+          "id": "en-08:k4",
+          "f": "rationed",
+          "b": "rationné, distribué avec parcimonie",
+          "x": "Distribué en petites quantités strictement limitées, comme la nourriture en temps de guerre. Un sourire « rationné » est rare et contrôlé.",
+          "e": "Not the thin, rationed smile we knew."
+        },
+        {
+          "id": "en-08:k5",
+          "f": "unguarded",
+          "b": "spontané, qui baisse sa garde",
+          "x": "Qui ne se surveille pas et laisse voir ses vrais sentiments, souvent parce qu'il se croit seul. Le contraire de « guarded » (réservé, sur ses gardes).",
+          "e": "His smile was unguarded, almost boyish."
+        },
+        {
+          "id": "en-08:k6",
+          "f": "aloof",
+          "b": "distant, froid, réservé",
+          "x": "Qui garde ses distances avec les autres et paraît peu chaleureux. « To remain aloof » : rester à l'écart.",
+          "e": "His students found him aloof and severe."
+        },
+        {
+          "id": "en-08:k7",
+          "f": "to assume",
+          "b": "supposer (faux ami : pas « assumer »)",
+          "x": "Supposer, croire sans en avoir la preuve : « I assumed you knew » (je pensais que tu savais). Faux ami : « assumer ses choix » se dit « to stand by your choices ».",
+          "e": "We assumed he had been born at the age of sixty."
+        }
+      ]
+    },
+    {
+      "id": "phys-01",
+      "subject": "physics",
+      "title": "Circuits: symbols, ammeters and voltmeters",
+      "titleFr": "Les circuits : symboles, ampèremètre et voltmètre",
+      "minutes": 25,
+      "goalsFr": [
+        "Reconnaître les symboles des principaux composants",
+        "Savoir où brancher un ampèremètre (en série) et un voltmètre (en dérivation)",
+        "Prévoir le courant et la tension dans un circuit en série ou en dérivation"
+      ],
+      "steps": [
+        {
+          "type": "card",
+          "id": "phys-01-c1",
+          "figure": "symbols",
+          "title": "Circuit symbols",
+          "titleFr": "Les symboles électriques",
+          "en": "Circuit diagrams use standard **symbols**, so that anyone can read them. Learn to recognise each one, and always draw the wires as straight lines with square corners.",
+          "fr": "Les schémas électriques utilisent des **symboles** normalisés, pour que tout le monde puisse les lire. Apprends à reconnaître chacun d'eux, et trace toujours les fils en lignes droites, avec des angles droits.",
+          "keywords": [
+            [
+              "circuit diagram",
+              "schéma électrique"
+            ],
+            [
+              "cell / battery",
+              "pile / batterie de piles"
+            ],
+            [
+              "resistor",
+              "résistance (le composant)"
+            ],
+            [
+              "switch",
+              "interrupteur"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "phys-01-q1",
+          "q": "A student wants to be able to dim a lamp gradually. Which component should she add in series with it?",
+          "qFr": "Une élève veut pouvoir faire baisser progressivement l'éclat d'une lampe. Quel composant doit-elle ajouter en série avec elle ?",
+          "options": [
+            "A variable resistor: a rectangle with an arrow drawn through it",
+            "A switch: a break in the wire with a hinged line",
+            "A fixed resistor: a plain rectangle with a wire at each end",
+            "An ammeter: a circle with the letter A inside it"
+          ],
+          "answer": 0,
+          "explain": "A variable resistor lets you change the resistance, and so the current and the brightness, step by step. A switch only turns the lamp on or off, and a fixed resistor dims it by one set amount.",
+          "explainFr": "Une résistance variable permet de modifier la résistance, donc le courant et l'éclat de la lampe, progressivement. Un interrupteur ne fait qu'allumer ou éteindre, et une résistance fixe diminue l'éclat d'une seule valeur."
+        },
+        {
+          "type": "card",
+          "id": "phys-01-c2",
+          "title": "Current and potential difference",
+          "titleFr": "Intensité et tension",
+          "en": "**Current** (I) is the rate of flow of electric charge around a circuit. It is measured in **amperes** (A) with an **ammeter**. **Potential difference** (p.d., V) is the energy transferred per unit of charge between two points, for example across a lamp. It is measured in **volts** (V) with a **voltmeter**.",
+          "fr": "L'**intensité du courant** (I) est le débit de charge électrique dans le circuit. Elle se mesure en **ampères** (A) avec un **ampèremètre**. La **tension** ou **différence de potentiel** (V) est l'énergie transférée par unité de charge entre deux points, par exemple aux bornes d'une lampe. Elle se mesure en **volts** (V) avec un **voltmètre**.",
+          "keywords": [
+            [
+              "current",
+              "intensité, courant"
+            ],
+            [
+              "potential difference (p.d.)",
+              "tension"
+            ],
+            [
+              "charge",
+              "charge électrique"
+            ]
+          ]
+        },
+        {
+          "type": "card",
+          "id": "phys-01-c3",
+          "figure": "meters",
+          "title": "Connecting the meters",
+          "titleFr": "Brancher les appareils de mesure",
+          "en": "An **ammeter** measures the current **through** a component, so it goes **in series**, in the same loop. It has a very **low resistance**. A **voltmeter** compares two points, so it goes **in parallel**, connected **across** the component. It has a very **high resistance**, so almost no current flows through it.",
+          "fr": "Un **ampèremètre** mesure le courant qui **traverse** un composant : il se branche **en série**, dans la même boucle. Sa **résistance** est très **faible**. Un **voltmètre** compare deux points : il se branche **en dérivation**, **aux bornes** du composant. Sa résistance est très **élevée** : presque aucun courant ne le traverse.",
+          "keywords": [
+            [
+              "in series",
+              "en série"
+            ],
+            [
+              "in parallel",
+              "en dérivation"
+            ],
+            [
+              "across",
+              "aux bornes de"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "phys-01-q2",
+          "q": "A student wants to measure the current through a lamp. How should she connect the ammeter?",
+          "qFr": "Une élève veut mesurer le courant qui traverse une lampe. Comment doit-elle brancher l'ampèremètre ?",
+          "options": [
+            "In series with the lamp, so that the same current flows through both.",
+            "In parallel across the lamp, so that it compares the lamp's two ends.",
+            "In parallel across the cell, so that it measures the supply directly.",
+            "Either way: an ammeter gives the same reading in series or in parallel."
+          ],
+          "answer": 0,
+          "explain": "Current is measured through a component, so the ammeter must be in the same loop. In parallel, its very low resistance would create a short circuit, and the reading would be meaningless.",
+          "explainFr": "Le courant se mesure à travers un composant : l'ampèremètre doit être dans la même boucle. En dérivation, sa résistance très faible créerait un court-circuit, et la mesure n'aurait aucun sens.",
+          "lex": [
+            "phys-01:k3",
+            "phys-01:k5"
+          ]
+        },
+        {
+          "type": "tf",
+          "id": "phys-01-t1",
+          "q": "True or false? To measure the potential difference across a resistor, a voltmeter is connected to both ends of that resistor.",
+          "qFr": "Vrai ou faux ? Pour mesurer la tension aux bornes d'une résistance, on branche le voltmètre aux deux extrémités de cette résistance.",
+          "answer": true,
+          "explain": "True. A voltmeter measures the energy transferred per unit of charge between two points, so it is connected across the component, in parallel with it.",
+          "explainFr": "Vrai. Un voltmètre mesure l'énergie transférée par unité de charge entre deux points : il se branche aux bornes du composant, en dérivation.",
+          "lex": [
+            "phys-01:k4",
+            "phys-01:k7"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "phys-01-q3",
+          "q": "By mistake, a student connects a voltmeter in series with a lamp and a cell. What will happen?",
+          "qFr": "Par erreur, un élève branche un voltmètre en série avec une lampe et une pile. Que va-t-il se passer ?",
+          "options": [
+            "The lamp stays off: the voltmeter lets almost no current through.",
+            "The lamp will glow more brightly, because the voltmeter adds energy.",
+            "The lamp will glow normally, and the voltmeter will read zero.",
+            "The voltmeter will break, because too much current flows through it."
+          ],
+          "answer": 0,
+          "explain": "A voltmeter has a very high resistance. In series, it blocks almost all the current, so the lamp stays off, and the voltmeter reads almost the full p.d. of the cell.",
+          "explainFr": "Un voltmètre a une résistance très élevée. En série, il bloque presque tout le courant : la lampe reste éteinte, et le voltmètre affiche presque toute la tension de la pile.",
+          "lex": [
+            "phys-01:k4"
+          ]
+        },
+        {
+          "type": "match",
+          "id": "phys-01-m1",
+          "q": "Match each item to the correct description.",
+          "qFr": "Associe chaque élément à la bonne description.",
+          "pairs": [
+            [
+              "Current",
+              "Unit: the ampere (A)"
+            ],
+            [
+              "Potential difference",
+              "Unit: the volt (V)"
+            ],
+            [
+              "Ammeter",
+              "Goes in series"
+            ],
+            [
+              "Voltmeter",
+              "Goes in parallel"
+            ]
+          ],
+          "explain": "Current, in amperes, is measured through a component with an ammeter in series; p.d., in volts, is measured across it with a voltmeter in parallel.",
+          "explainFr": "Le courant, en ampères, se mesure à travers un composant, avec un ampèremètre en série ; la tension, en volts, se mesure à ses bornes, avec un voltmètre en dérivation.",
+          "lex": [
+            "phys-01:k1",
+            "phys-01:k2"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "phys-01-c4",
+          "title": "Series and parallel circuits",
+          "titleFr": "Circuits en série et en dérivation",
+          "en": "Two ways to connect components:",
+          "fr": "Deux façons de brancher des composants :",
+          "points": [
+            "**Series**: one single loop. The **current is the same** everywhere",
+            "Series: the supply p.d. is **shared** between the components",
+            "**Parallel**: separate branches. Each branch gets the **full** supply p.d.",
+            "Parallel: the current **splits**; the branch currents **add up** to the total"
+          ],
+          "pointsFr": [
+            "**Série** : une seule boucle. Le **courant est le même** partout",
+            "Série : la tension du générateur se **partage** entre les composants",
+            "**Dérivation** : des branches séparées. Chaque branche reçoit **toute** la tension",
+            "Dérivation : le courant se **divise** ; les courants des branches **s'additionnent**"
+          ],
+          "keywords": [
+            [
+              "branch",
+              "branche"
+            ],
+            [
+              "to split",
+              "se diviser"
+            ],
+            [
+              "to add up",
+              "s'additionner"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "phys-01-q4",
+          "q": "In a series circuit, ammeter A₁ is placed before a lamp and ammeter A₂ after it. A₁ reads 0.2 A. What does A₂ read?",
+          "qFr": "Dans un circuit en série, l'ampèremètre A₁ est placé avant une lampe et A₂ après. A₁ indique 0,2 A. Qu'indique A₂ ?",
+          "options": [
+            "0.2 A, because the current is the same everywhere in series.",
+            "0 A, because the lamp uses up all of the current.",
+            "0.1 A, because the lamp uses up half of the current.",
+            "0.4 A, because the lamp adds some current of its own."
+          ],
+          "answer": 0,
+          "explain": "Current is not used up: the same charge flows all the way round. The lamp transfers energy, not charge, so both ammeters read 0.2 A.",
+          "explainFr": "Le courant ne s'use pas : la même charge fait tout le tour du circuit. La lampe transfère de l'énergie, pas de la charge : les deux ampèremètres indiquent 0,2 A.",
+          "lex": [
+            "phys-01:k5"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "phys-01-i1",
+          "numeric": true,
+          "q": "Two identical lamps are connected in series to a 6 V battery. What is the potential difference across each lamp, in volts?",
+          "qFr": "Deux lampes identiques sont branchées en série sur une pile de 6 V. Quelle est la tension aux bornes de chaque lampe, en volts ?",
+          "answers": [
+            "3"
+          ],
+          "explain": "In series, the supply p.d. is shared between the components. The lamps are identical, so they share it equally: 6 ÷ 2 = 3 V each.",
+          "explainFr": "En série, la tension du générateur se partage entre les composants. Les lampes sont identiques : elles se la partagent à égalité, 6 ÷ 2 = 3 V chacune.",
+          "lex": [
+            "phys-01:k5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "phys-01-q5",
+          "q": "The same two lamps are now connected in parallel to the 6 V battery. What is the p.d. across each lamp?",
+          "qFr": "Les deux mêmes lampes sont maintenant branchées en dérivation sur la pile de 6 V. Quelle est la tension aux bornes de chaque lampe ?",
+          "options": [
+            "6 V, because each branch receives the full supply p.d.",
+            "3 V, because the p.d. is shared between the two lamps.",
+            "12 V, because the two lamps add their p.d. together.",
+            "It depends on which lamp is closer to the battery."
+          ],
+          "answer": 0,
+          "explain": "Each branch of a parallel circuit is connected directly across the battery, so each lamp gets the full 6 V. In series, they would share it: 3 V each.",
+          "explainFr": "Chaque branche d'un circuit en dérivation est reliée directement aux bornes de la pile : chaque lampe reçoit les 6 V. En série, elles se les partageraient : 3 V chacune.",
+          "lex": [
+            "phys-01:k6"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "phys-01-i2",
+          "numeric": true,
+          "q": "Two lamps are in parallel. The ammeter in the main circuit reads 0.9 A, and the ammeter in one branch reads 0.4 A. What is the current in the other branch, in amps?",
+          "qFr": "Deux lampes sont en dérivation. L'ampèremètre du circuit principal indique 0,9 A, et celui d'une branche 0,4 A. Quel est le courant dans l'autre branche, en ampères ?",
+          "answers": [
+            "0.5"
+          ],
+          "explain": "In parallel, the current splits between the branches, and the branch currents add up to the total: 0.9 − 0.4 = 0.5 A.",
+          "explainFr": "En dérivation, le courant se divise entre les branches, et les courants des branches s'additionnent : 0,9 − 0,4 = 0,5 A.",
+          "lex": [
+            "phys-01:k6"
+          ]
+        },
+        {
+          "type": "write",
+          "id": "phys-01-w1",
+          "q": "Explain why an ammeter is connected in series, but a voltmeter in parallel. [4 marks]",
+          "qFr": "Explique pourquoi un ampèremètre se branche en série, mais un voltmètre en dérivation. [4 points]",
+          "hint": "For each meter: what it measures → where it goes → its resistance, and why that matters.",
+          "minWords": 45,
+          "model": "An ammeter measures the current flowing through a component, so it must be connected in series, in the same loop, so that the same current passes through it. It has a very low resistance, so it does not reduce the current it is measuring. A voltmeter measures the potential difference between two points, so it must be connected in parallel, across the component. It has a very high resistance, so hardly any current flows through it and the circuit is not disturbed.",
+          "modelFr": "Un ampèremètre mesure le courant qui traverse un composant : il doit donc être branché en série, dans la même boucle, pour être traversé par le même courant. Sa résistance est très faible, pour ne pas réduire le courant qu'il mesure. Un voltmètre mesure la tension entre deux points : il doit donc être branché en dérivation, aux bornes du composant. Sa résistance est très élevée, si bien que presque aucun courant ne le traverse et que le circuit n'est pas perturbé.",
+          "checks": [
+            "J'ai dit ce que mesure chaque appareil (courant / tension)",
+            "J'ai expliqué pourquoi l'ampèremètre est en série (même courant)",
+            "J'ai expliqué pourquoi le voltmètre est en dérivation (aux bornes)",
+            "J'ai parlé de la résistance de chaque appareil (très faible / très élevée)"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "phys-01:k1",
+          "f": "current",
+          "b": "intensité du courant (en ampères)",
+          "x": "Le débit de charge électrique dans un circuit, noté I. On la mesure en ampères (A) avec un ampèremètre.",
+          "e": "The current through the lamp is 0.2 A."
+        },
+        {
+          "id": "phys-01:k2",
+          "f": "potential difference (p.d.)",
+          "b": "tension, différence de potentiel (en volts)",
+          "x": "L'énergie transférée par unité de charge entre deux points du circuit, notée V. On la mesure en volts avec un voltmètre. On dit aussi « voltage ».",
+          "e": "The p.d. across each lamp is 3 V."
+        },
+        {
+          "id": "phys-01:k3",
+          "f": "ammeter",
+          "b": "ampèremètre",
+          "x": "L'appareil qui mesure l'intensité du courant. Il se branche en série et a une résistance très faible.",
+          "e": "Connect the ammeter in series with the lamp."
+        },
+        {
+          "id": "phys-01:k4",
+          "f": "voltmeter",
+          "b": "voltmètre",
+          "x": "L'appareil qui mesure la tension. Il se branche en dérivation, aux bornes du composant, et a une résistance très élevée.",
+          "e": "The voltmeter is connected across the resistor."
+        },
+        {
+          "id": "phys-01:k5",
+          "f": "in series",
+          "b": "en série",
+          "x": "Branchés les uns à la suite des autres, dans une seule boucle : le même courant les traverse tous.",
+          "e": "In a series circuit, the current is the same everywhere."
+        },
+        {
+          "id": "phys-01:k6",
+          "f": "in parallel",
+          "b": "en dérivation, en parallèle",
+          "x": "Branchés sur des branches séparées, chacune reliée aux bornes du générateur : chaque branche reçoit toute la tension.",
+          "e": "Lamps in parallel each get the full supply p.d."
+        },
+        {
+          "id": "phys-01:k7",
+          "f": "across",
+          "b": "aux bornes de",
+          "x": "En électricité, « across a component » : entre les deux extrémités du composant. C'est ainsi qu'on branche un voltmètre.",
+          "e": "Measure the p.d. across the lamp."
+        }
+      ]
+    }
+  ]
+}

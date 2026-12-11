@@ -1,0 +1,721 @@
+{
+  "id": "s05",
+  "n": 5,
+  "blocks": [
+    {
+      "id": "bio-02",
+      "subject": "biology",
+      "title": "Exercise and breathing: what happens and how to test it",
+      "titleFr": "L'effort et la respiration : comprendre et expérimenter",
+      "minutes": 25,
+      "goalsFr": [
+        "Expliquer pourquoi on respire plus vite et plus profondément pendant l'effort",
+        "Comprendre la respiration anaérobie et la dette d'oxygène",
+        "Concevoir une expérience fiable : variables, répétitions, moyenne"
+      ],
+      "steps": [
+        {
+          "type": "card",
+          "id": "bio-02-c1",
+          "title": "Breathing is not respiration",
+          "titleFr": "Respirer n'est pas la « respiration »",
+          "en": "Two processes are easy to confuse. **Breathing** (or **ventilation**) moves air into and out of the lungs. **Respiration** is a chemical reaction inside every living cell that **releases energy** from glucose. Breathing supplies the oxygen that respiration uses, and removes the carbon dioxide that it produces.",
+          "fr": "Deux processus faciles à confondre. **Breathing** (ou **ventilation**) fait entrer et sortir l'air des poumons. **Respiration**, en biologie, désigne une réaction chimique dans chaque cellule vivante, qui **libère l'énergie** du glucose (la respiration cellulaire). La ventilation apporte l'oxygène que la respiration utilise, et évacue le dioxyde de carbone qu'elle produit. Faux ami : « respirer », au sens courant, se dit « to breathe ».",
+          "keywords": [
+            [
+              "breathing / ventilation",
+              "respirer, la ventilation"
+            ],
+            [
+              "respiration",
+              "respiration cellulaire"
+            ],
+            [
+              "to release energy",
+              "libérer de l'énergie"
+            ]
+          ]
+        },
+        {
+          "type": "tf",
+          "id": "bio-02-t1",
+          "q": "True or false? Respiration takes place only in the lungs.",
+          "qFr": "Vrai ou faux ? La respiration (cellulaire) a lieu uniquement dans les poumons.",
+          "answer": false,
+          "explain": "False. Respiration happens in every living cell, including muscle cells. The lungs are where gas exchange takes place: oxygen in, carbon dioxide out.",
+          "explainFr": "Faux. La respiration cellulaire a lieu dans toutes les cellules vivantes, y compris celles des muscles. Les poumons sont le lieu des échanges gazeux : l'oxygène entre, le CO₂ sort.",
+          "lex": [
+            "bio-02:k1"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "bio-02-c2",
+          "figure": "breathing",
+          "title": "Why exercise makes you breathe harder",
+          "titleFr": "Pourquoi l'effort fait respirer plus fort",
+          "en": "During exercise, muscles contract harder and more often, so they need more energy from **aerobic respiration**: glucose + oxygen → carbon dioxide + water. Respiration speeds up, and more CO₂ enters the blood. The **brain detects** the rising CO₂ concentration and makes you breathe **faster** and **more deeply**: more oxygen in, more CO₂ out.",
+          "fr": "Pendant l'effort, les muscles se contractent plus fort et plus souvent : ils ont besoin de plus d'énergie, fournie par la **respiration aérobie** (glucose + oxygène → dioxyde de carbone + eau). La respiration s'accélère et plus de CO₂ passe dans le sang. Le **cerveau détecte** cette hausse et te fait respirer **plus vite** et **plus profondément** : plus d'oxygène entre, plus de CO₂ sort.",
+          "keywords": [
+            [
+              "aerobic respiration",
+              "respiration aérobie (avec oxygène)"
+            ],
+            [
+              "breathing rate",
+              "fréquence respiratoire"
+            ],
+            [
+              "depth of breathing",
+              "amplitude respiratoire"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bio-02-q1",
+          "q": "Which statement correctly explains why breathing rate rises during a race?",
+          "qFr": "Quelle affirmation explique correctement pourquoi la fréquence respiratoire augmente pendant une course ?",
+          "options": [
+            "Muscles respire faster, so blood CO₂ rises and the brain responds.",
+            "The lungs need more energy, so they respire faster than the muscles.",
+            "Blood oxygen rises, and the brain responds by speeding up breathing.",
+            "Faster breathing releases energy directly into the muscles."
+          ],
+          "answer": 0,
+          "explain": "Working muscles respire faster and release more CO₂ into the blood; the brain detects it and increases the rate and depth of breathing. Breathing itself releases no energy: respiration does, inside the cells.",
+          "explainFr": "Les muscles au travail respirent plus vite et rejettent plus de CO₂ dans le sang ; le cerveau le détecte et augmente la fréquence et l'amplitude respiratoires. Respirer ne libère pas d'énergie : c'est la respiration cellulaire qui le fait.",
+          "lex": [
+            "bio-02:k1",
+            "bio-02:k2"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "bio-02-i1",
+          "numeric": true,
+          "q": "After two minutes of skipping, Dana counts 9 breaths in 15 seconds. What is her breathing rate in breaths per minute?",
+          "qFr": "Après deux minutes de corde à sauter, Dana compte 9 respirations en 15 secondes. Quelle est sa fréquence respiratoire, en respirations par minute ?",
+          "answers": [
+            "36"
+          ],
+          "explain": "There are four lots of 15 seconds in a minute, so 9 × 4 = 36 breaths per minute. Counting for 15 seconds is quicker, but less precise than counting for a full minute.",
+          "explainFr": "Une minute contient quatre fois 15 secondes : 9 × 4 = 36 respirations par minute. Compter pendant 15 secondes est plus rapide, mais moins précis que compter pendant une minute entière.",
+          "lex": [
+            "bio-02:k2"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "bio-02-c3",
+          "title": "When oxygen runs short",
+          "titleFr": "Quand l'oxygène vient à manquer",
+          "en": "In a sprint, oxygen cannot reach the muscles fast enough, so they also respire **anaerobically**: glucose → **lactic acid**. This releases far less energy, and lactic acid builds up, causing **fatigue**. After exercise, you keep breathing fast and deeply to take in the extra oxygen needed to break the lactic acid down: this is the **oxygen debt**.",
+          "fr": "Pendant un sprint, l'oxygène n'arrive pas assez vite aux muscles : ils respirent aussi de façon **anaérobie**, sans oxygène (glucose → **acide lactique**). Cela libère beaucoup moins d'énergie, et l'acide lactique s'accumule, ce qui provoque la **fatigue** musculaire. Après l'effort, tu continues à respirer vite et profondément pour absorber l'oxygène nécessaire à la décomposition de l'acide lactique : c'est la **dette d'oxygène**.",
+          "keywords": [
+            [
+              "anaerobic",
+              "anaérobie (sans oxygène)"
+            ],
+            [
+              "lactic acid",
+              "acide lactique"
+            ],
+            [
+              "oxygen debt",
+              "dette d'oxygène"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bio-02-q2",
+          "q": "After a 400 m race, an athlete is standing still, yet she keeps panting for several minutes. Why?",
+          "qFr": "Après un 400 m, une athlète est immobile, mais elle continue à haleter pendant plusieurs minutes. Pourquoi ?",
+          "options": [
+            "She is repaying an oxygen debt by breaking down lactic acid.",
+            "Her muscles are still respiring anaerobically to cool her down.",
+            "She is breathing out the lactic acid that built up in her muscles.",
+            "Her lungs must replace the carbon dioxide she lost in the race."
+          ],
+          "answer": 0,
+          "explain": "Panting supplies the extra oxygen needed to break down the lactic acid made during the race. Lactic acid is not breathed out: it is broken down, mainly in the liver.",
+          "explainFr": "Haleter apporte l'oxygène supplémentaire nécessaire pour décomposer l'acide lactique produit pendant la course. L'acide lactique n'est pas expiré : il est décomposé, surtout dans le foie.",
+          "lex": [
+            "bio-02:k4",
+            "bio-02:k7"
+          ]
+        },
+        {
+          "type": "match",
+          "id": "bio-02-m1",
+          "q": "Match each term to its description.",
+          "qFr": "Associe chaque terme à sa description.",
+          "pairs": [
+            [
+              "Aerobic respiration",
+              "Uses oxygen; releases the most energy"
+            ],
+            [
+              "Anaerobic respiration",
+              "No oxygen; produces lactic acid"
+            ],
+            [
+              "Oxygen debt",
+              "Extra oxygen needed after exercise"
+            ],
+            [
+              "Recovery time",
+              "Time to return to the resting rate"
+            ]
+          ],
+          "explain": "Aerobic respiration releases far more energy than anaerobic respiration. The oxygen debt is repaid after exercise, and the recovery time shows how quickly breathing returns to normal.",
+          "explainFr": "La respiration aérobie libère bien plus d'énergie que la respiration anaérobie. La dette d'oxygène se rembourse après l'effort, et le temps de récupération montre la vitesse du retour à la normale.",
+          "lex": [
+            "bio-02:k3",
+            "bio-02:k4",
+            "bio-02:k5"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "bio-02-c4",
+          "title": "Investigating exercise and breathing",
+          "titleFr": "Expérience : l'effort et la respiration",
+          "en": "To test how exercise affects breathing, change ONE thing and measure its effect:",
+          "fr": "Pour tester l'effet de l'effort sur la respiration, change UNE seule chose et mesure son effet :",
+          "points": [
+            "**Independent variable** (what you change): e.g. the duration of exercise",
+            "**Dependent variable** (what you measure): breaths per minute",
+            "**Control variables** (kept the same): same person, same exercise, same rest",
+            "**Repeat** each test, ignore **anomalous results** and calculate a **mean**"
+          ],
+          "pointsFr": [
+            "**Variable indépendante** (ce que tu changes) : par ex. la durée de l'effort",
+            "**Variable dépendante** (ce que tu mesures) : les respirations par minute",
+            "**Variables contrôlées** (identiques) : même personne, même exercice, même repos",
+            "**Répète** chaque test, écarte les **résultats aberrants** et calcule une **moyenne**"
+          ],
+          "keywords": [
+            [
+              "fair test",
+              "test équitable"
+            ],
+            [
+              "anomalous result",
+              "résultat aberrant"
+            ],
+            [
+              "mean",
+              "moyenne"
+            ]
+          ]
+        },
+        {
+          "type": "order",
+          "id": "bio-02-o1",
+          "q": "Put the steps of this method in the correct order.",
+          "qFr": "Remets les étapes de ce protocole dans l'ordre.",
+          "items": [
+            "Rest, then count breaths for one minute",
+            "Do star jumps for exactly two minutes",
+            "Count breaths again straight after stopping",
+            "Count every minute until the resting rate returns"
+          ],
+          "explain": "Measure the resting rate first, so that you have something to compare with. Then exercise, measure at once and track the recovery. Finally, repeat the whole test and calculate a mean.",
+          "explainFr": "On mesure d'abord la fréquence au repos, pour avoir un point de comparaison. Puis l'effort, la mesure immédiate et le suivi de la récupération. Enfin, on répète tout le test et on calcule une moyenne."
+        },
+        {
+          "type": "mcq",
+          "id": "bio-02-q3",
+          "q": "Sami wants to find out whether running speed affects breathing rate. Which variable must he keep the same?",
+          "qFr": "Sami veut savoir si la vitesse de course influence la fréquence respiratoire. Quelle variable doit-il garder identique ?",
+          "options": [
+            "How long he runs for at each speed",
+            "The speed at which he runs on each trial",
+            "His breathing rate measured straight after each run",
+            "How quickly his breathing returns to normal"
+          ],
+          "answer": 0,
+          "explain": "Speed is what he changes (independent variable) and breathing rate is what he measures (dependent variable). For a fair test, everything else, such as how long he runs, must stay the same.",
+          "explainFr": "La vitesse est ce qu'il fait varier (variable indépendante) et la fréquence respiratoire ce qu'il mesure (variable dépendante). Pour un test équitable, tout le reste, comme la durée de la course, doit rester identique."
+        },
+        {
+          "type": "input",
+          "id": "bio-02-i2",
+          "numeric": true,
+          "q": "Three trials gave breathing rates of 32, 46 and 34 breaths per minute after exercise. Ignoring the anomalous result, calculate the mean.",
+          "qFr": "Trois essais ont donné 32, 46 et 34 respirations par minute après l'effort. Sans tenir compte du résultat aberrant, calcule la moyenne.",
+          "answers": [
+            "33"
+          ],
+          "explain": "46 is far from the other two results, so it is anomalous (perhaps a miscount, or not enough rest). Mean = (32 + 34) ÷ 2 = 33 breaths per minute.",
+          "explainFr": "46 est très éloigné des deux autres : c'est un résultat aberrant (erreur de comptage, repos trop court ?). Moyenne = (32 + 34) ÷ 2 = 33 respirations par minute.",
+          "lex": [
+            "bio-02:k6"
+          ]
+        },
+        {
+          "type": "tf",
+          "id": "bio-02-t2",
+          "q": "True or false? After the same exercise, the person whose breathing returns to normal sooner is likely to be fitter.",
+          "qFr": "Vrai ou faux ? Après le même effort, la personne dont la respiration revient le plus vite à la normale est probablement la plus en forme.",
+          "answer": true,
+          "explain": "True. A fitter person delivers oxygen to the muscles more efficiently, so they build up a smaller oxygen debt and have a shorter recovery time.",
+          "explainFr": "Vrai. Une personne entraînée apporte l'oxygène aux muscles plus efficacement : sa dette d'oxygène est plus petite et son temps de récupération plus court.",
+          "lex": [
+            "bio-02:k5"
+          ]
+        },
+        {
+          "type": "write",
+          "id": "bio-02-w1",
+          "q": "Explain why a person breathes faster and more deeply during exercise, and why this continues for a while afterwards. [5 marks]",
+          "qFr": "Explique pourquoi une personne respire plus vite et plus profondément pendant l'effort, et pourquoi cela continue un moment après. [5 points]",
+          "hint": "Muscles → respiration → CO₂ → brain → breathing. Then: anaerobic respiration → lactic acid → oxygen debt.",
+          "minWords": 50,
+          "model": "During exercise, the muscles contract more, so they need more energy and respire faster. This produces more carbon dioxide, which raises its concentration in the blood. The brain detects this and increases the rate and depth of breathing, so that more oxygen is taken in and the extra carbon dioxide is removed. If oxygen cannot reach the muscles fast enough, they also respire anaerobically and produce lactic acid. After exercise, fast and deep breathing continues to supply the extra oxygen needed to break down the lactic acid: this repays the oxygen debt.",
+          "modelFr": "Pendant l'effort, les muscles se contractent davantage : ils ont besoin de plus d'énergie et respirent plus vite. Cela produit plus de dioxyde de carbone, dont la concentration augmente dans le sang. Le cerveau le détecte et augmente la fréquence et l'amplitude respiratoires : on absorbe plus d'oxygène et on élimine le CO₂ en trop. Si l'oxygène n'arrive pas assez vite aux muscles, ils respirent aussi de façon anaérobie et produisent de l'acide lactique. Après l'effort, la respiration rapide et profonde continue pour apporter l'oxygène nécessaire à la décomposition de l'acide lactique : c'est le remboursement de la dette d'oxygène.",
+          "checks": [
+            "J'ai relié l'effort à une respiration cellulaire plus rapide et à plus de CO₂",
+            "J'ai dit que le cerveau détecte le CO₂ et augmente la fréquence ET l'amplitude",
+            "J'ai expliqué l'acide lactique et la dette d'oxygène après l'effort",
+            "J'ai bien distingué breathing (ventilation) et respiration (dans les cellules)"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "bio-02:k1",
+          "f": "respiration",
+          "b": "respiration cellulaire (faux ami : pas « respirer »)",
+          "x": "En biologie, « respiration » est la réaction chimique qui libère l'énergie du glucose dans chaque cellule. Le fait de respirer se dit « breathing » ou « ventilation ».",
+          "e": "Respiration releases energy from glucose in every living cell."
+        },
+        {
+          "id": "bio-02:k2",
+          "f": "breathing rate",
+          "b": "fréquence respiratoire (respirations par minute)",
+          "x": "Le nombre de respirations par minute : environ 12 à 20 au repos chez un adolescent, beaucoup plus pendant l'effort.",
+          "e": "Her breathing rate rose from 14 to 36 breaths per minute."
+        },
+        {
+          "id": "bio-02:k3",
+          "f": "lactic acid",
+          "b": "acide lactique",
+          "x": "Le produit de la respiration anaérobie dans les muscles. Il s'accumule pendant un effort intense et provoque la fatigue musculaire.",
+          "e": "Lactic acid builds up in the muscles during a sprint."
+        },
+        {
+          "id": "bio-02:k4",
+          "f": "oxygen debt",
+          "b": "dette d'oxygène",
+          "x": "L'oxygène supplémentaire dont le corps a besoin après l'effort pour décomposer l'acide lactique. C'est pour la « rembourser » qu'on reste essoufflé.",
+          "e": "Panting after a race repays the oxygen debt."
+        },
+        {
+          "id": "bio-02:k5",
+          "f": "recovery time",
+          "b": "temps de récupération",
+          "x": "Le temps nécessaire pour que la respiration (ou le rythme cardiaque) revienne à sa valeur de repos. Plus il est court, meilleure est la condition physique.",
+          "e": "A fitter person has a shorter recovery time."
+        },
+        {
+          "id": "bio-02:k6",
+          "f": "anomalous result",
+          "b": "résultat aberrant (qui ne suit pas la tendance)",
+          "x": "Une mesure qui s'écarte nettement des autres, souvent à cause d'une erreur. On l'écarte avant de calculer la moyenne, et on refait l'essai si possible.",
+          "e": "46 was an anomalous result, so we left it out of the mean."
+        },
+        {
+          "id": "bio-02:k7",
+          "f": "to pant",
+          "b": "haleter",
+          "x": "Respirer vite et fort, souvent bouche ouverte, après un effort ou à cause de la chaleur. « Panting » : haletant, essoufflé.",
+          "e": "She kept panting for several minutes after the race."
+        }
+      ]
+    },
+    {
+      "id": "en-05",
+      "subject": "english",
+      "title": "Tone: irony and the writer's attitude",
+      "titleFr": "Le ton : l'ironie et le regard de l'auteur",
+      "minutes": 25,
+      "goalsFr": [
+        "Identifier le ton d'un texte et repérer quand il change",
+        "Expliquer l'ironie, l'exagération et l'autodérision",
+        "Déduire l'attitude et l'intention de l'auteur"
+      ],
+      "text": {
+        "title": "Unplugged (for a Fee)",
+        "body": "The brochure promised ‘a journey back to yourself’. For a mere four thousand dirhams, I would surrender my phone at the gate of a desert retreat and spend a weekend rediscovering the lost art of being bored.\nThe first hour was bliss. The second was bearable. By the third, I had developed a nervous habit of patting my empty pocket, like a smoker in a no-smoking zone.\nOur guide, a man of almost suspicious serenity, urged us to ‘notice the sand’. We noticed it. It was in our shoes, our hair and, by Saturday, our souls.\nYet something shifted. With no screens to hide behind, strangers actually talked over dinner — tentatively at first, then as if a dam had burst. In one evening, I learned more about the people beside me than I had about my friends in years of ‘liking’ their holiday photos.\nOn Sunday, I reclaimed my phone. Forty-three notifications. Not one of them had missed me.",
+        "gloss": [
+          {
+            "w": "mere",
+            "fr": "simple, seulement (insiste sur la petitesse)",
+            "k": "en-05:k3"
+          },
+          {
+            "w": "surrender",
+            "fr": "remettre, rendre (comme on rend les armes)",
+            "k": "en-05:k4"
+          },
+          {
+            "w": "retreat",
+            "fr": "lieu de retraite, de ressourcement",
+            "x": "Un endroit calme où l'on se retire quelques jours pour se reposer ou réfléchir. Faux ami : la retraite (fin de carrière) se dit « retirement »."
+          },
+          {
+            "w": "bliss",
+            "fr": "bonheur parfait, félicité",
+            "x": "Un bonheur total, presque paradisiaque. « It was bliss! » : c'était le paradis."
+          },
+          {
+            "w": "bearable",
+            "fr": "supportable",
+            "x": "Qu'on peut supporter, sans plus. De « to bear » (supporter). Le contraire : « unbearable » (insupportable)."
+          },
+          {
+            "w": "patting",
+            "fr": "tapotant",
+            "x": "« To pat » : donner de petites tapes légères du plat de la main, comme quand on tapote sa poche pour vérifier qu'on a ses clés."
+          },
+          {
+            "w": "serenity",
+            "fr": "sérénité, calme parfait",
+            "x": "Un calme profond et paisible. « Suspicious serenity » : un calme si parfait qu'il en devient suspect."
+          },
+          {
+            "w": "souls",
+            "fr": "âmes",
+            "x": "« Soul » : l'âme, ce qu'il y a de plus profond en nous. Ici, l'auteur exagère : le sable serait entré jusqu'au fond d'eux-mêmes."
+          },
+          {
+            "w": "tentatively",
+            "fr": "timidement, de façon hésitante",
+            "k": "en-02:k6"
+          },
+          {
+            "w": "dam",
+            "fr": "barrage",
+            "x": "Un barrage qui retient l'eau d'une rivière. « As if a dam had burst » : comme si un barrage avait cédé, et que tout débordait d'un coup."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "type": "card",
+          "id": "en-05-c1",
+          "title": "Tone: hearing the writer's voice",
+          "titleFr": "Le ton : entendre la voix de l'auteur",
+          "en": "**Tone** is the writer's attitude, conveyed through word choice, much as a speaker's attitude comes through in their tone of voice. Name it precisely: **wry** (dryly amused), **scathing** (harshly critical), **earnest** (sincere and serious), **nostalgic** (longing for the past), **self-deprecating** (mocking oneself). Tone often **shifts**: notice where, and ask why.",
+          "fr": "Le **ton**, c'est l'attitude de l'auteur, transmise par le choix des mots, comme le ton de la voix à l'oral. Nomme-le avec précision : **wry** (ironique, pince-sans-rire), **scathing** (cinglant), **earnest** (sincère et sérieux), **nostalgic** (nostalgique), **self-deprecating** (qui pratique l'autodérision). Le ton **change** souvent : repère où, et demande-toi pourquoi.",
+          "keywords": [
+            [
+              "tone",
+              "ton"
+            ],
+            [
+              "scathing",
+              "cinglant"
+            ],
+            [
+              "earnest",
+              "sincère, sérieux"
+            ],
+            [
+              "to shift",
+              "changer, basculer"
+            ]
+          ]
+        },
+        {
+          "type": "card",
+          "id": "en-05-c2",
+          "title": "Irony, exaggeration and anticlimax",
+          "titleFr": "Ironie, exagération et chute",
+          "en": "Humorous writers rarely say exactly what they mean:",
+          "fr": "Les auteurs humoristiques disent rarement exactement ce qu'ils pensent :",
+          "points": [
+            "**Verbal irony**: saying the opposite of what you mean → “Lovely weather!” in a storm",
+            "**Hyperbole**: deliberate exaggeration → “I've told you a million times”",
+            "**Anticlimax**: a build-up that falls flat → “brave, loyal and slightly damp”",
+            "**Scare quotes**: quotation marks that distance the writer from a word"
+          ],
+          "pointsFr": [
+            "**Ironie verbale** : dire le contraire de ce qu'on pense → « Quel beau temps ! » sous l'orage",
+            "**Hyperbole** : exagération volontaire → « Je te l'ai dit un million de fois »",
+            "**Chute (anticlimax)** : une montée qui retombe → « courageux, loyal et un peu humide »",
+            "**Guillemets ironiques** : des guillemets qui montrent que l'auteur prend ses distances avec un mot"
+          ]
+        },
+        {
+          "type": "read",
+          "id": "en-05-r1"
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q1",
+          "ref": "text",
+          "quote": "“For a mere four thousand dirhams, I would surrender my phone…”",
+          "q": "What is the effect of the word “mere” here?",
+          "qFr": "Quel est l'effet du mot « mere » ici ?",
+          "options": [
+            "It is ironic: calling the price small mocks how expensive it is.",
+            "It shows that the writer thinks the retreat is good value.",
+            "It suggests that the retreat costs less than a normal holiday.",
+            "It shows that the writer is too wealthy to notice the price."
+          ],
+          "answer": 0,
+          "explain": "“Mere” stresses how small something is. Used for 4,000 dirhams, a large sum for a weekend without a phone, it is plainly ironic: the writer mocks the price from the very first lines.",
+          "explainFr": "« Mere » souligne la petitesse d'une chose. Appliqué à 4 000 dirhams pour un week-end sans téléphone, il est clairement ironique : l'auteur se moque du prix dès les premières lignes.",
+          "lex": [
+            "en-05:k3"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q2",
+          "ref": "text",
+          "quote": "“…I would surrender my phone at the gate…”",
+          "q": "What does the verb “surrender” suggest that “hand in” would not?",
+          "qFr": "Que suggère le verbe « surrender » que « hand in » (remettre) ne suggérerait pas ?",
+          "options": [
+            "Defeat: like a soldier reluctantly giving up a weapon.",
+            "Generosity: the writer is happy to give the phone away.",
+            "Danger: the phone could be stolen at the gate.",
+            "Speed: the writer hands the phone over without a thought."
+          ],
+          "answer": 0,
+          "explain": "Soldiers surrender to an enemy. The military connotation turns a simple handover into a reluctant defeat, comically exaggerating how attached the writer is to the phone.",
+          "explainFr": "Les soldats « surrender » (se rendent) à l'ennemi. Cette connotation militaire transforme un simple dépôt en défaite à contrecœur, et exagère avec humour l'attachement de l'auteur à son téléphone.",
+          "lex": [
+            "en-05:k4"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q3",
+          "ref": "text",
+          "quote": "“The first hour was bliss. The second was bearable.”",
+          "q": "What does the change from “bliss” to “bearable” show?",
+          "qFr": "Que montre le passage de « bliss » à « bearable » ?",
+          "options": [
+            "The writer's delight is fading fast: “bearable” means only just tolerable.",
+            "The writer is enjoying the retreat more and more.",
+            "The desert heat is becoming harder and harder to bear.",
+            "The writer has quickly got used to life without a phone."
+          ],
+          "answer": 0,
+          "explain": "“Bliss” is perfect happiness; “bearable” means you can just about put up with something. The drop after only one hour is a comic anticlimax, and the short sentences make the decline feel rapid.",
+          "explainFr": "« Bliss » est le bonheur parfait ; « bearable » veut dire qu'on supporte tout juste. La chute après une heure seulement est comique, et les phrases courtes rendent ce déclin très rapide.",
+          "lex": [
+            "w:bliss",
+            "w:bearable"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q4",
+          "ref": "text",
+          "quote": "“…patting my empty pocket, like a smoker in a no-smoking zone.”",
+          "q": "What does this simile suggest about the writer's relationship with the phone?",
+          "qFr": "Que suggère cette comparaison sur la relation de l'auteur avec son téléphone ?",
+          "options": [
+            "It is less a habit than an addiction: a physical craving.",
+            "The writer is secretly planning to break the retreat's strict rules.",
+            "The writer feels like an unwelcome outsider among the other guests.",
+            "The writer has managed to hide the phone in a pocket."
+          ],
+          "answer": 0,
+          "explain": "A smoker who cannot smoke feels a physical craving and fidgets. The simile presents the writer's need for the phone as a dependency, and the writer laughs at it: a self-deprecating touch.",
+          "explainFr": "Un fumeur privé de cigarette ressent un manque physique et s'agite. La comparaison présente le besoin du téléphone comme une dépendance, et l'auteur s'en moque lui-même : c'est de l'autodérision.",
+          "lex": [
+            "w:patting",
+            "en-05:k5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q5",
+          "ref": "text",
+          "quote": "“It was in our shoes, our hair and, by Saturday, our souls.”",
+          "q": "Why is this list funny?",
+          "qFr": "Pourquoi cette énumération est-elle drôle ?",
+          "options": [
+            "It climbs from the literal to the absurd, exaggerating the irritation.",
+            "It shows that a sandstorm made several of the guests ill.",
+            "It suggests the guide's spiritual advice finally worked on the guests.",
+            "It shows how much the guests enjoyed playing in the sand."
+          ],
+          "answer": 0,
+          "explain": "Sand really gets into shoes and hair, but not into souls. The absurd final item is hyperbole, and it mocks the retreat's spiritual promises: the only thing that reached their souls was sand.",
+          "explainFr": "Le sable entre vraiment dans les chaussures et les cheveux, mais pas dans l'âme. Ce dernier élément absurde est une hyperbole, qui se moque des promesses spirituelles du séjour : seul le sable a atteint leur âme.",
+          "lex": [
+            "w:souls",
+            "en-05:k6"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q6",
+          "ref": "text",
+          "quote": "“…strangers actually talked over dinner…”",
+          "q": "What does “actually” add to this sentence?",
+          "qFr": "Qu'apporte « actually » à cette phrase ?",
+          "options": [
+            "Surprise: real conversation was the last thing the writer expected.",
+            "Time: the conversations were taking place at that very moment.",
+            "Delay: the strangers spoke only after a very long silence.",
+            "Politeness: the strangers talked only to be well-mannered."
+          ],
+          "answer": 0,
+          "explain": "“Actually” stresses that something really happened, often against expectations. Here it marks the writer's surprise. False friend: it never means “currently” or “at the moment”.",
+          "explainFr": "« Actually » insiste sur le fait que quelque chose s'est vraiment produit, souvent contre toute attente. Ici, il marque la surprise de l'auteur. Faux ami : il ne veut jamais dire « actuellement » (currently).",
+          "lex": [
+            "en-05:k7"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q7",
+          "ref": "text",
+          "quote": "“…tentatively at first, then as if a dam had burst.”",
+          "q": "What does this image suggest about the conversation?",
+          "qFr": "Que suggère cette image à propos de la conversation ?",
+          "options": [
+            "Hesitant at first, it then flowed freely, as if long held back.",
+            "It became heated and ended in a loud, furious argument.",
+            "It stopped suddenly when one of the guests burst into tears.",
+            "It stayed slow, polite and awkward for the rest of the evening."
+          ],
+          "answer": 0,
+          "explain": "“Tentatively” means hesitantly. A dam holds back water under pressure; when it bursts, everything floods out. The guests had been longing to talk without knowing it.",
+          "explainFr": "« Tentatively » veut dire de façon hésitante. Un barrage retient l'eau sous pression ; quand il cède, tout déborde. Les invités avaient besoin de parler sans le savoir.",
+          "lex": [
+            "en-02:k6",
+            "w:dam"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-05-q8",
+          "ref": "text",
+          "quote": "“Forty-three notifications. Not one of them had missed me.”",
+          "q": "What is the effect of this ending?",
+          "qFr": "Quel est l'effet de cette fin ?",
+          "options": [
+            "Wry but poignant: online, the writer was not needed at all.",
+            "Relieved: the writer is glad that nothing urgent happened while away.",
+            "Boastful: forty-three notifications prove how popular the writer is online.",
+            "Bitter: the writer blames friends for ignoring them all weekend."
+          ],
+          "answer": 0,
+          "explain": "Forty-three notifications sound like being in demand, but notifications cannot “miss” anyone. The personification exposes an uncomfortable truth: the screen the writer craved did not need them at all.",
+          "explainFr": "Quarante-trois notifications donnent l'impression d'être très demandé, mais une notification ne peut « manquer » à personne. La personnification révèle une vérité gênante : l'écran dont l'auteur avait tant besoin n'avait pas besoin de lui."
+        },
+        {
+          "type": "tf",
+          "id": "en-05-t1",
+          "ref": "text",
+          "q": "True or false? The quotation marks around ‘liking’ suggest that the writer sees online friendship as shallow.",
+          "qFr": "Vrai ou faux ? Les guillemets autour de « liking » suggèrent que l'auteur trouve les amitiés en ligne superficielles.",
+          "answer": true,
+          "explain": "True. These scare quotes distance the writer from the word: tapping ‘like’ on a photo is not real liking, unlike one evening of genuine conversation.",
+          "explainFr": "Vrai. Ces guillemets ironiques marquent une distance : cliquer sur « like » n'est pas vraiment aimer, contrairement à une soirée de vraie conversation."
+        },
+        {
+          "type": "card",
+          "id": "en-05-c3",
+          "title": "Tracking a shift in tone",
+          "titleFr": "Repérer un changement de ton",
+          "en": "Tone rarely stays fixed. Look for **turning words** (yet, but, still, however), a change of **register**, or a sudden change in sentence length. Then explain the shift: “The tone moves from **mocking** to **reflective** when…, which suggests that…”.",
+          "fr": "Le ton reste rarement le même. Cherche les **mots charnières** (yet, but, still, however : pourtant, mais, cependant), un changement de **registre** ou de longueur de phrase. Puis explique le changement : « The tone moves from mocking to reflective when…, which suggests that… » (le ton passe de moqueur à réfléchi quand…, ce qui suggère que…).",
+          "keywords": [
+            [
+              "turning word",
+              "mot charnière"
+            ],
+            [
+              "register",
+              "registre de langue"
+            ],
+            [
+              "reflective",
+              "réfléchi, méditatif"
+            ]
+          ]
+        },
+        {
+          "type": "write",
+          "id": "en-05-w1",
+          "ref": "text",
+          "q": "How does the writer use humour to make a point about phones? Use TWO quotations. (5–6 sentences)",
+          "qFr": "Comment l'auteur utilise-t-il l'humour pour faire passer un message sur les téléphones ? Utilise DEUX citations. (5 ou 6 phrases)",
+          "hint": "Tone word → quotation → irony or exaggeration → where the tone shifts, and why.",
+          "minWords": 60,
+          "model": "The writer adopts a wry, self-deprecating tone to show how dependent we are on our phones. Calling the fee “a mere four thousand dirhams” is ironic: the writer mocks the absurdity of paying a fortune to be parted from a screen. Patting an empty pocket “like a smoker in a no-smoking zone” presents the habit as an addiction. However, the tone shifts at “Yet something shifted”, when the writer sincerely admits that real conversation felt richer than ‘liking’ photos. The final line, “Not one of them had missed me”, is funny but poignant: the online world does not need us at all.",
+          "modelFr": "L'auteur adopte un ton ironique, plein d'autodérision pour montrer à quel point nous dépendons de nos téléphones. Qualifier le prix de « a mere four thousand dirhams » est ironique : l'auteur se moque de l'absurdité de payer une fortune pour être séparé d'un écran. La poche vide qu'on tapote « like a smoker in a no-smoking zone » présente l'habitude comme une addiction. Cependant, le ton change avec « Yet something shifted », quand l'auteur admet sincèrement que la vraie conversation était plus riche que les « likes ». La dernière phrase, « Not one of them had missed me », est drôle mais émouvante : le monde en ligne n'a pas du tout besoin de nous.",
+          "checks": [
+            "J'ai nommé le ton avec un mot précis (wry…)",
+            "J'ai analysé deux citations (ironie, exagération)",
+            "J'ai indiqué où le ton change, et pourquoi",
+            "J'ai expliqué le message sur les téléphones"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "en-05:k1",
+          "f": "tone",
+          "b": "le ton (l'attitude de l'auteur)",
+          "x": "L'attitude de l'auteur envers son sujet ou son lecteur, perçue à travers ses mots : ironique, sérieuse, nostalgique, critique… Comme le ton de la voix à l'oral.",
+          "e": "The writer's tone shifts from mocking to reflective."
+        },
+        {
+          "id": "en-05:k2",
+          "f": "wry",
+          "b": "ironique, pince-sans-rire",
+          "x": "Se dit d'un humour sec et discret, souvent un peu désabusé : on sourit en coin. « A wry smile » : un sourire en coin.",
+          "e": "The column opens in a wry tone."
+        },
+        {
+          "id": "en-05:k3",
+          "f": "mere",
+          "b": "simple, ne… que (insiste sur la petitesse)",
+          "x": "Souligne qu'une chose est petite ou sans importance : « a mere child » (un simple enfant). Employé pour une grosse somme, il devient ironique.",
+          "e": "For a mere four thousand dirhams, I would surrender my phone."
+        },
+        {
+          "id": "en-05:k4",
+          "f": "to surrender",
+          "b": "se rendre, rendre, remettre (à contrecœur)",
+          "x": "Rendre les armes, capituler ; ou remettre ce qu'on est obligé de céder. Le mot suggère qu'on cède à contrecœur, comme dans une défaite.",
+          "e": "I would surrender my phone at the gate."
+        },
+        {
+          "id": "en-05:k5",
+          "f": "self-deprecating",
+          "b": "qui pratique l'autodérision",
+          "x": "Qui se moque de soi-même avec humour. L'autodérision rend l'auteur sympathique et désamorce les critiques.",
+          "e": "Patting an empty pocket is a self-deprecating detail."
+        },
+        {
+          "id": "en-05:k6",
+          "f": "hyperbole",
+          "b": "hyperbole, exagération volontaire",
+          "x": "Une exagération délibérée, pour faire rire ou pour insister. Se prononce « haï-PEUR-bo-li ».",
+          "e": "Sand in “our souls” is comic hyperbole."
+        },
+        {
+          "id": "en-05:k7",
+          "f": "actually",
+          "b": "vraiment, en fait (faux ami : pas « actuellement »)",
+          "x": "Insiste sur ce qui est réellement vrai, souvent contre toute attente. Faux ami : « actuellement » se dit « currently » ou « at the moment ».",
+          "e": "With no screens to hide behind, strangers actually talked over dinner."
+        }
+      ]
+    }
+  ]
+}

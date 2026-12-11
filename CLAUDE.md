@@ -64,7 +64,7 @@ All question types (`mcq`, `tf`, `input`, `match`, `order`) accept `lex: [ids]`:
 | `order` | `q`, `qFr`, `items` in the CORRECT order (≤5), `explain`, `explainFr` |
 | `write` | `q`, `qFr`, `hint`, `minWords`, `model`, `modelFr`, `checks` (3–4 self-check lines, in French) |
 
-Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee` (the P–E–E–L paragraph; add new SVGs to `FIG` in `index.html`).
+Figures available: `alveolus`, `airway`, `ptable`, `atomsize`, `liability`, `pee` (the P–E–E–L paragraph), `breathing` (breathing rate: rest, exercise, recovery), `ionic` (dot-and-cross NaCl), `symbols` (8 circuit symbols), `meters` (ammeter in series, voltmeter across a lamp). Add new SVGs to `FIG` in `index.html`.
 
 ## Pedagogy rules
 

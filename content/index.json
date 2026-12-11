@@ -1,6 +1,6 @@
 {
-  "v": "2026-12-09.3",
-  "updated": "2026-12-09",
+  "v": "2026-12-11.1",
+  "updated": "2026-12-11",
   "sessions": [
     {"id": "s01", "n": 1, "file": "sessions/s01.json", "blocks": [
       {"id": "bio-01", "subj": "biology", "title": "Gas exchange: how the alveoli are adapted", "titleFr": "Les échanges gazeux", "min": 25},
@@ -17,6 +17,22 @@
     {"id": "s04", "n": 4, "file": "sessions/s04.json", "blocks": [
       {"id": "en-04", "subj": "english", "title": "Writing an analytical paragraph", "titleFr": "Le paragraphe d'analyse (P–E–E–L)", "min": 25},
       {"id": "math-01", "subj": "maths", "title": "Indices and rearranging formulae", "titleFr": "Puissances et formules", "min": 25}
+    ]},
+    {"id": "s05", "n": 5, "file": "sessions/s05.json", "blocks": [
+      {"id": "bio-02", "subj": "biology", "title": "Exercise and breathing: what happens and how to test it", "titleFr": "L'effort et la respiration", "min": 25},
+      {"id": "en-05", "subj": "english", "title": "Tone: irony and the writer's attitude", "titleFr": "Le ton et l'ironie", "min": 25}
+    ]},
+    {"id": "s06", "n": 6, "file": "sessions/s06.json", "blocks": [
+      {"id": "en-06", "subj": "english", "title": "Explaining in your own words", "titleFr": "Reformuler avec ses mots", "min": 25},
+      {"id": "chem-02", "subj": "chemistry", "title": "Ionic bonding: transferring electrons", "titleFr": "La liaison ionique", "min": 25}
+    ]},
+    {"id": "s07", "n": 7, "file": "sessions/s07.json", "blocks": [
+      {"id": "bus-02", "subj": "business", "title": "Business objectives and stakeholders", "titleFr": "Objectifs et parties prenantes", "min": 25},
+      {"id": "en-07", "subj": "english", "title": "Building tension: sentence forms and pace", "titleFr": "Créer la tension", "min": 25}
+    ]},
+    {"id": "s08", "n": 8, "file": "sessions/s08.json", "blocks": [
+      {"id": "en-08", "subj": "english", "title": "Characterisation: how writers reveal a character", "titleFr": "Le portrait d'un personnage", "min": 25},
+      {"id": "phys-01", "subj": "physics", "title": "Circuits: symbols, ammeters and voltmeters", "titleFr": "Ampèremètre et voltmètre", "min": 25}
     ]}
   ]
 }

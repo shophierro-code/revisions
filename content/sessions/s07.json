@@ -1,0 +1,699 @@
+{
+  "id": "s07",
+  "n": 7,
+  "blocks": [
+    {
+      "id": "bus-02",
+      "subject": "business",
+      "title": "Business objectives and stakeholders",
+      "titleFr": "Les objectifs et les parties prenantes",
+      "minutes": 25,
+      "goalsFr": [
+        "Connaître les objectifs d'une entreprise, et pourquoi ils changent",
+        "Identifier les parties prenantes internes et externes, et ce qu'elles attendent",
+        "Analyser un conflit d'intérêts entre parties prenantes"
+      ],
+      "steps": [
+        {
+          "type": "card",
+          "id": "bus-02-c1",
+          "title": "What is a business aiming for?",
+          "titleFr": "Que cherche une entreprise ?",
+          "en": "Every business sets **objectives**: targets that guide its decisions. They change as the business develops:",
+          "fr": "Toute entreprise se fixe des **objectifs** : des cibles qui guident ses décisions. Ils évoluent avec l'entreprise :",
+          "points": [
+            "**Survival**: the first aim of a new business, or of any business in a crisis",
+            "**Profit**: income must be greater than costs",
+            "**Growth** and **market share**: getting bigger, and winning a larger share of the market's total sales",
+            "**Social objectives**: helping the community or the environment"
+          ],
+          "pointsFr": [
+            "**Survie** : le premier objectif d'une jeune entreprise, ou de toute entreprise en crise",
+            "**Profit** : les recettes doivent dépasser les coûts",
+            "**Croissance** et **part de marché** : grandir, et gagner une plus grande part des ventes totales du marché",
+            "**Objectifs sociaux** : aider la collectivité ou l'environnement"
+          ],
+          "keywords": [
+            [
+              "objective",
+              "objectif"
+            ],
+            [
+              "market share",
+              "part de marché"
+            ],
+            [
+              "rival",
+              "concurrent"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bus-02-q1",
+          "q": "A café opened in Abu Dhabi three months ago. Which objective is most likely to be its priority?",
+          "qFr": "Un café a ouvert à Abou Dhabi il y a trois mois. Quel objectif est probablement sa priorité ?",
+          "options": [
+            "Survival: covering its costs while it builds a customer base.",
+            "Market share: winning customers from the big coffee chains.",
+            "Profit: paying high dividends to its shareholders straight away.",
+            "Growth: opening new branches in other Gulf countries this year."
+          ],
+          "answer": 0,
+          "explain": "Most new businesses struggle to cover their costs at first, so survival comes first. Growth and market share become realistic aims only once the café has loyal customers.",
+          "explainFr": "La plupart des jeunes entreprises ont du mal à couvrir leurs coûts au début : la survie passe en premier. La croissance et la part de marché deviennent réalistes une fois que le café a des clients fidèles."
+        },
+        {
+          "type": "input",
+          "id": "bus-02-i1",
+          "numeric": true,
+          "q": "Customers in a city spend 10 million dirhams a year on coffee. One chain's coffee sales total 2.5 million dirhams. What is its market share, as a percentage?",
+          "qFr": "Les clients d'une ville dépensent 10 millions de dirhams par an en café. Les ventes de café d'une chaîne s'élèvent à 2,5 millions de dirhams. Quelle est sa part de marché, en pourcentage ?",
+          "answers": [
+            "25"
+          ],
+          "explain": "Market share = the business's sales ÷ total sales in the market × 100 = 2.5 ÷ 10 × 100 = 25%.",
+          "explainFr": "Part de marché = ventes de l'entreprise ÷ ventes totales du marché × 100 = 2,5 ÷ 10 × 100 = 25 %.",
+          "lex": [
+            "bus-02:k3"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bus-02-q2",
+          "q": "During an economic downturn, sales at a large hotel chain fall sharply. Which change of objective is most sensible?",
+          "qFr": "Pendant un ralentissement économique, les ventes d'une grande chaîne d'hôtels chutent fortement. Quel changement d'objectif est le plus raisonnable ?",
+          "options": [
+            "From growth to survival: cutting costs to avoid heavy losses.",
+            "From survival to growth: opening several new hotels at once.",
+            "From profit to market share, whatever the cost.",
+            "From profit to social objectives alone."
+          ],
+          "answer": 0,
+          "explain": "When demand falls, ambitious plans become risky. Protecting cash and cutting costs to survive the downturn comes first; growth can resume when the economy recovers.",
+          "explainFr": "Quand la demande baisse, les projets ambitieux deviennent risqués. Préserver la trésorerie et réduire les coûts pour traverser la crise passe en premier ; la croissance reprendra avec l'économie.",
+          "lex": [
+            "bus-02:k6"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "bus-02-c2",
+          "title": "Stakeholders: inside and outside",
+          "titleFr": "Les parties prenantes : dedans et dehors",
+          "en": "A **stakeholder** is any person or group with an interest in a business, because its decisions affect them. **Internal** stakeholders are inside it: **owners** or **shareholders**, **managers** and **employees**. **External** stakeholders are outside it: **customers**, **suppliers**, **lenders** such as banks, the **government** and the **local community**.",
+          "fr": "Une **partie prenante** (stakeholder) est une personne ou un groupe concerné par une entreprise, parce que ses décisions le touchent. Les parties prenantes **internes** sont dans l'entreprise : **propriétaires** ou **actionnaires**, **dirigeants** et **salariés**. Les parties prenantes **externes** sont à l'extérieur : **clients**, **fournisseurs**, **prêteurs** comme les banques, l'**État** et la **population locale**.",
+          "keywords": [
+            [
+              "stakeholder",
+              "partie prenante"
+            ],
+            [
+              "supplier",
+              "fournisseur"
+            ],
+            [
+              "lender",
+              "prêteur"
+            ],
+            [
+              "local community",
+              "population locale"
+            ]
+          ]
+        },
+        {
+          "type": "tf",
+          "id": "bus-02-t1",
+          "q": "True or false? “Stakeholder” is simply another word for “shareholder”.",
+          "qFr": "Vrai ou faux ? « Stakeholder » est simplement un autre mot pour « shareholder ».",
+          "answer": false,
+          "explain": "False. Shareholders own part of a company, and they are only one group of stakeholders. Employees, customers, suppliers and local residents are stakeholders too, but they own no shares.",
+          "explainFr": "Faux. Les actionnaires (shareholders) possèdent une partie de l'entreprise, et ne sont qu'un groupe de parties prenantes parmi d'autres. Salariés, clients, fournisseurs et habitants sont aussi des parties prenantes, sans posséder d'actions.",
+          "lex": [
+            "bus-02:k2",
+            "bus-01:k4"
+          ]
+        },
+        {
+          "type": "match",
+          "id": "bus-02-m1",
+          "q": "Match each stakeholder group to what it most wants from a business.",
+          "qFr": "Associe chaque groupe de parties prenantes à ce qu'il attend le plus d'une entreprise.",
+          "pairs": [
+            [
+              "Shareholders",
+              "High dividends and a rising share price"
+            ],
+            [
+              "Employees",
+              "Fair pay and job security"
+            ],
+            [
+              "Customers",
+              "Good quality at a fair price"
+            ],
+            [
+              "Local community",
+              "Jobs, without noise or pollution"
+            ]
+          ],
+          "explain": "Each group judges the business by a different yardstick. Knowing what each one wants is the key to analysing who gains and who loses from a decision.",
+          "explainFr": "Chaque groupe juge l'entreprise selon un critère différent. Savoir ce que chacun veut est la clé pour analyser qui gagne et qui perd à une décision.",
+          "lex": [
+            "bus-02:k4",
+            "bus-02:k5"
+          ]
+        },
+        {
+          "type": "card",
+          "id": "bus-02-c3",
+          "title": "When objectives conflict",
+          "titleFr": "Quand les objectifs s'opposent",
+          "en": "Stakeholders often want **opposite** things, so a business cannot please everyone. If a factory replaces workers with machines, **shareholders** may gain (lower costs, higher profit) while **employees** lose their jobs. To **analyse**, follow each consequence through to the end; to **evaluate**, decide whose interests matter most, and why.",
+          "fr": "Les parties prenantes veulent souvent des choses **opposées** : l'entreprise ne peut pas satisfaire tout le monde. Si une usine remplace des ouvriers par des machines, les **actionnaires** peuvent y gagner (coûts plus bas, profit plus élevé), tandis que les **salariés** perdent leur emploi. Pour **analyser**, suis chaque conséquence jusqu'au bout ; pour **évaluer**, décide quels intérêts comptent le plus, et pourquoi.",
+          "keywords": [
+            [
+              "conflict of interest",
+              "conflit d'intérêts"
+            ],
+            [
+              "to analyse",
+              "analyser"
+            ],
+            [
+              "to evaluate",
+              "évaluer, porter un jugement"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bus-02-q3",
+          "q": "A cement factory near Al Ain plans to run 24 hours a day to meet rising demand. Which two groups are most likely to be in conflict?",
+          "qFr": "Une cimenterie près d'Al Aïn prévoit de tourner 24 h sur 24 pour répondre à une demande croissante. Quels deux groupes risquent le plus d'entrer en conflit ?",
+          "options": [
+            "Shareholders, who expect more profit, and residents, who want quiet nights.",
+            "Customers, who want more cement, and suppliers, who want more orders.",
+            "Managers, who planned it, and shareholders, who will lose dividends.",
+            "Employees paid for overtime and customers who want faster deliveries."
+          ],
+          "answer": 0,
+          "explain": "Customers, suppliers and workers on overtime all gain from extra production. Shareholders gain profit, but neighbours pay the price in noise, dust and lorries at night: their interests clash.",
+          "explainFr": "Clients, fournisseurs et salariés en heures supplémentaires profitent tous de la production en plus. Les actionnaires gagnent en profit, mais les riverains en paient le prix : bruit, poussière et camions la nuit. Leurs intérêts s'opposent."
+        },
+        {
+          "type": "mcq",
+          "id": "bus-02-q4",
+          "q": "Which statement about stakeholders is correct?",
+          "qFr": "Quelle affirmation sur les parties prenantes est correcte ?",
+          "options": [
+            "One person can belong to several stakeholder groups at once.",
+            "Only internal stakeholders can influence a business's decisions.",
+            "A successful business always satisfies all of its stakeholders.",
+            "The government is an internal stakeholder because it collects taxes."
+          ],
+          "answer": 0,
+          "explain": "A cashier at a local supermarket may also shop there and live nearby: employee, customer and resident at once. External groups, such as customers or the government, can strongly influence decisions too.",
+          "explainFr": "Une caissière d'un supermarché de quartier peut aussi y faire ses courses et habiter à côté : salariée, cliente et habitante à la fois. Les groupes externes, comme les clients ou l'État, peuvent aussi beaucoup influencer les décisions.",
+          "lex": [
+            "bus-02:k2"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "bus-02-q5",
+          "q": "A Dubai company sells refillable water bottles and spends part of its profit on clean-water projects. What does this show?",
+          "qFr": "Une entreprise de Dubaï vend des gourdes réutilisables et consacre une partie de ses bénéfices à des projets d'eau potable. Que cela montre-t-il ?",
+          "options": [
+            "It pursues a social objective alongside a profit objective.",
+            "It is a charity, so it does not try to make a profit.",
+            "It is in the public sector, owned by the government.",
+            "Its only objective is to increase its market share."
+          ],
+          "answer": 0,
+          "explain": "This is a social enterprise: it aims to make a profit, but also sets social and environmental objectives. A charity does not aim for profit, and a public-sector business is owned by the state.",
+          "explainFr": "C'est une entreprise sociale : elle cherche à faire du profit, mais se fixe aussi des objectifs sociaux et environnementaux. Une association caritative ne cherche pas le profit, et une entreprise publique appartient à l'État.",
+          "lex": [
+            "bus-02:k7"
+          ]
+        },
+        {
+          "type": "write",
+          "id": "bus-02-w1",
+          "q": "A supermarket chain plans to replace half of its cashiers with self-service checkouts. Analyse how this decision could affect TWO stakeholder groups. [6 marks]",
+          "qFr": "Une chaîne de supermarchés prévoit de remplacer la moitié de ses caissiers par des caisses automatiques. Analyse comment cette décision pourrait toucher DEUX groupes de parties prenantes. [6 points]",
+          "hint": "For each group: what changes for them → consequence (“This means that… so…”). End with who gains most, and on what condition.",
+          "minWords": 60,
+          "model": "Shareholders are likely to benefit from the decision. The supermarket will save on wages, which lowers its costs, so its profit and the dividends it pays could rise. However, the cashiers who lose their jobs will be badly affected. They will lose their income, and the remaining employees may fear for their own job security, which could lower their motivation and the quality of customer service. Overall, shareholders gain most in the short term, but if customers dislike the new checkouts or staff morale falls, sales could suffer, which would eventually hurt shareholders too.",
+          "modelFr": "Les actionnaires profiteront probablement de cette décision. Le supermarché économisera sur les salaires, ce qui réduira ses coûts : son profit et les dividendes versés pourraient augmenter. En revanche, les caissiers qui perdent leur emploi seront durement touchés. Ils perdront leur revenu, et les salariés restants pourraient craindre pour leur propre emploi, ce qui risque de réduire leur motivation et la qualité du service. Au final, les actionnaires y gagnent le plus à court terme, mais si les clients n'aiment pas les caisses automatiques ou si le moral du personnel baisse, les ventes pourraient en souffrir, ce qui finirait par nuire aussi aux actionnaires.",
+          "checks": [
+            "J'ai choisi deux groupes et dit clairement qui gagne et qui perd",
+            "Pour chaque groupe, j'ai enchaîné les conséquences (this means that… so…)",
+            "J'ai utilisé le cas : salaires, caisses automatiques, service client",
+            "J'ai fini par un jugement : qui y gagne le plus, et à quelle condition"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "bus-02:k1",
+          "f": "lender",
+          "b": "prêteur (une banque, par exemple)",
+          "x": "Une personne ou un organisme qui prête de l'argent, comme une banque. Le verbe : « to lend » (prêter) ; celui qui emprunte : « a borrower ».",
+          "e": "A bank is a lender: it wants its loan repaid on time."
+        },
+        {
+          "id": "bus-02:k2",
+          "f": "stakeholder",
+          "b": "partie prenante",
+          "x": "Toute personne ou tout groupe concerné par les décisions d'une entreprise : salariés, clients, fournisseurs, habitants, État… À ne pas confondre avec « shareholder » (actionnaire).",
+          "e": "Customers and employees are both stakeholders."
+        },
+        {
+          "id": "bus-02:k3",
+          "f": "market share",
+          "b": "part de marché",
+          "x": "Le pourcentage des ventes totales d'un marché réalisé par une entreprise : ventes de l'entreprise ÷ ventes du marché × 100.",
+          "e": "The chain has a 25% share of the city's coffee market."
+        },
+        {
+          "id": "bus-02:k4",
+          "f": "dividend",
+          "b": "dividende",
+          "x": "La part du bénéfice versée aux actionnaires, pour chaque action qu'ils possèdent.",
+          "e": "Shareholders want high dividends."
+        },
+        {
+          "id": "bus-02:k5",
+          "f": "job security",
+          "b": "sécurité de l'emploi",
+          "x": "L'assurance de garder son emploi. Les salariés y tiennent souvent autant qu'à leur salaire.",
+          "e": "Self-service checkouts threaten the cashiers' job security."
+        },
+        {
+          "id": "bus-02:k6",
+          "f": "downturn",
+          "b": "ralentissement, repli de l'activité économique",
+          "x": "Une période où l'activité économique baisse : les clients dépensent moins et les ventes chutent.",
+          "e": "During a downturn, survival becomes the priority."
+        },
+        {
+          "id": "bus-02:k7",
+          "f": "social enterprise",
+          "b": "entreprise sociale",
+          "x": "Une entreprise qui cherche à faire du profit tout en poursuivant des objectifs sociaux ou environnementaux.",
+          "e": "The water-bottle company is a social enterprise."
+        }
+      ]
+    },
+    {
+      "id": "en-07",
+      "subject": "english",
+      "title": "Building tension: sentence forms and pace",
+      "titleFr": "Créer la tension : formes de phrases et rythme",
+      "minutes": 25,
+      "goalsFr": [
+        "Repérer les phrases courtes, les fragments et les paragraphes d'une ligne",
+        "Expliquer comment l'auteur ralentit ou accélère le temps",
+        "Analyser l'effet d'une forme de phrase dans son contexte"
+      ],
+      "text": {
+        "title": "The Wings",
+        "body": "Ninety seconds.\nFrom the wings, Mira could see a slice of the stage and the microphone waiting at its centre, like a question. Beyond the lights, the audience was a single dark animal, breathing.\nSixty.\nHer mouth had gone dry. The lyrics she had sung a thousand times had scattered like startled birds. She reached for the first line. Nothing. A hum. Her own pulse.\nThirty.\nSomeone laughed: not at her, surely not at her.\nTen.\nShe could leave. Nobody would blame her. The fire exit was right there, its green sign glowing with treacherous kindness.\nThe lights dipped. Her name sounded like a stranger's.\nMira stepped out.",
+        "gloss": [
+          {
+            "w": "wings",
+            "fr": "coulisses",
+            "k": "en-07:k1"
+          },
+          {
+            "w": "slice",
+            "fr": "tranche, petite partie",
+            "x": "Une tranche (de pain, de gâteau). Ici, une étroite partie de la scène, vue depuis le côté."
+          },
+          {
+            "w": "scattered",
+            "fr": "s'étaient éparpillées",
+            "k": "en-07:k2"
+          },
+          {
+            "w": "startled",
+            "fr": "effrayés, surpris",
+            "x": "Surpris et effrayé d'un coup, par un bruit ou un mouvement soudain. Un oiseau « startled » s'envole aussitôt."
+          },
+          {
+            "w": "hum",
+            "fr": "bourdonnement, fredonnement",
+            "x": "Un son grave et continu (un moteur, un frigo), ou un air chantonné bouche fermée. Verbe : « to hum » (fredonner)."
+          },
+          {
+            "w": "pulse",
+            "fr": "pouls",
+            "x": "Les battements du cœur qu'on sent au poignet ou dans le cou. Ici, elle n'entend plus que son propre cœur."
+          },
+          {
+            "w": "surely",
+            "fr": "quand même pas (pour se rassurer)",
+            "k": "en-07:k3"
+          },
+          {
+            "w": "treacherous",
+            "fr": "traître, perfide",
+            "k": "en-07:k4"
+          },
+          {
+            "w": "dipped",
+            "fr": "ont baissé",
+            "x": "« To dip » : baisser un peu, plonger brièvement. Au théâtre, la lumière baisse juste avant le début du spectacle."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "type": "card",
+          "id": "en-07-c1",
+          "title": "Sentence forms and their effects",
+          "titleFr": "Les formes de phrases et leurs effets",
+          "en": "Sentence length and shape are choices, and each one creates an effect:",
+          "fr": "La longueur et la forme des phrases sont des choix, et chacun crée un effet :",
+          "points": [
+            "**Short sentence**: impact, shock or finality",
+            "**Fragment** (no main verb): panic, broken thoughts",
+            "**Long sentence with a list**: build-up, overwhelming detail",
+            "**One-line paragraph**: isolates a moment and makes it stand out"
+          ],
+          "pointsFr": [
+            "**Phrase courte** : impact, choc ou effet de fin",
+            "**Fragment** (sans verbe principal) : panique, pensées brisées",
+            "**Phrase longue avec énumération** : montée, accumulation de détails",
+            "**Paragraphe d'une ligne** : isole un moment et le met en relief"
+          ],
+          "keywords": [
+            [
+              "sentence form",
+              "forme de phrase"
+            ],
+            [
+              "fragment",
+              "fragment, phrase nominale"
+            ],
+            [
+              "to stand out",
+              "ressortir"
+            ]
+          ]
+        },
+        {
+          "type": "card",
+          "id": "en-07-c2",
+          "title": "Pace: speeding time up, slowing it down",
+          "titleFr": "Le rythme : accélérer ou ralentir le temps",
+          "en": "Writers control **pace**. Short sentences and quick actions speed a story up; zooming in on tiny details slows it down. In moments of fear, time often seems to **stretch**: a cough, a laugh or a sign above a door suddenly feels enormous.",
+          "fr": "L'auteur contrôle le **rythme**. Les phrases courtes et les actions rapides accélèrent le récit ; le zoom sur de petits détails le ralentit. Dans les moments de peur, le temps semble souvent s'**étirer** : une toux, un rire ou un panneau au-dessus d'une porte prennent soudain une importance énorme.",
+          "keywords": [
+            [
+              "pace",
+              "rythme"
+            ],
+            [
+              "to zoom in",
+              "faire un gros plan"
+            ],
+            [
+              "to stretch",
+              "s'étirer"
+            ]
+          ]
+        },
+        {
+          "type": "read",
+          "id": "en-07-r1"
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q1",
+          "ref": "text",
+          "q": "Why does the writer set out the countdown (“Ninety seconds.”, “Sixty.”…) as separate paragraphs?",
+          "qFr": "Pourquoi l'auteur présente-t-il le compte à rebours (« Ninety seconds. », « Sixty. »…) en paragraphes séparés ?",
+          "options": [
+            "To make time feel short and relentless, tightening the tension.",
+            "To show that Mira is counting the people in the audience.",
+            "To suggest that the show is running very late.",
+            "To slow the story down so that the reader can relax."
+          ],
+          "answer": 0,
+          "explain": "Each one-line paragraph is like the tick of a clock. The shrinking numbers impose a deadline the reader feels too, and the white space around them isolates each moment of Mira's panic.",
+          "explainFr": "Chaque paragraphe d'une ligne est comme le tic-tac d'une horloge. Les nombres qui diminuent imposent une échéance que le lecteur ressent aussi, et le blanc autour isole chaque moment de panique."
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q2",
+          "ref": "text",
+          "quote": "“…the audience was a single dark animal, breathing.”",
+          "q": "What does this metaphor suggest?",
+          "qFr": "Que suggère cette métaphore ?",
+          "options": [
+            "The crowd feels like one faceless creature that might turn on her.",
+            "The audience is noisy, restless and behaving badly, like a wild animal.",
+            "It simply means that the audience is sitting in a darkened theatre.",
+            "The audience is bored, breathing slowly as if falling asleep."
+          ],
+          "answer": 0,
+          "explain": "Merging the crowd into “a single dark animal” makes it faceless and threatening, and “breathing” makes it alive and waiting. We see the audience as Mira's fear sees it.",
+          "explainFr": "Fondre la foule en « a single dark animal » la rend anonyme et menaçante, et « breathing » la rend vivante, à l'affût. On voit le public comme la peur de Mira le voit."
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q3",
+          "ref": "text",
+          "quote": "“…had scattered like startled birds.”",
+          "q": "What does this simile convey about the lyrics?",
+          "qFr": "Que traduit cette comparaison à propos des paroles ?",
+          "options": [
+            "They vanished suddenly, in all directions, impossible to catch again.",
+            "She had sung them far too quickly in rehearsal.",
+            "The words are still there, just jumbled into the wrong order.",
+            "She has been slowly forgetting them over many weeks of rehearsal."
+          ],
+          "answer": 0,
+          "explain": "Startled birds take off all at once and in every direction. The simile captures how panic empties her memory instantly, and how hopeless it feels to gather the words back.",
+          "explainFr": "Des oiseaux effrayés s'envolent tous d'un coup, dans toutes les directions. La comparaison montre comment la panique vide sa mémoire en un instant, et combien il semble impossible de rassembler les mots.",
+          "lex": [
+            "en-07:k2",
+            "w:startled"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q4",
+          "ref": "text",
+          "quote": "“She reached for the first line. Nothing. A hum. Her own pulse.”",
+          "q": "Why does the writer use these fragments?",
+          "qFr": "Pourquoi l'auteur utilise-t-il ces fragments ?",
+          "options": [
+            "They mirror her panicking mind: thoughts broken into pieces.",
+            "They show that Mira is calmly humming the tune to warm up.",
+            "They are careless mistakes that make the passage less clear.",
+            "They show that Mira has decided to give up singing."
+          ],
+          "answer": 0,
+          "explain": "When she searches for the first line, all she finds are fragments. The verbless phrases mirror her empty mind, and “Her own pulse” suggests that fear is all she can hear.",
+          "explainFr": "Quand elle cherche la première ligne, elle ne trouve que des fragments. Ces phrases sans verbe reflètent son esprit vide, et « Her own pulse » suggère qu'elle n'entend plus que sa peur.",
+          "lex": [
+            "en-07:k6",
+            "w:pulse"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q5",
+          "ref": "text",
+          "quote": "“Someone laughed: not at her, surely not at her.”",
+          "q": "What does the repetition with “surely” reveal?",
+          "qFr": "Que révèle la répétition avec « surely » ?",
+          "options": [
+            "She is reassuring herself, which betrays her fear of the opposite.",
+            "She is completely certain that nobody there would ever laugh at her.",
+            "She is annoyed that someone is laughing during her big moment.",
+            "She is laughing along with the others to hide her nerves."
+          ],
+          "answer": 0,
+          "explain": "In English, “surely” often signals doubt: we use it to convince ourselves (“Surely he won't forget?”). The repetition betrays anxiety, not certainty.",
+          "explainFr": "En anglais, « surely » exprime souvent un doute : on l'emploie pour se convaincre (« Surely he won't forget? » : il ne va quand même pas oublier ?). La répétition trahit l'angoisse, pas la certitude.",
+          "lex": [
+            "en-07:k3"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q6",
+          "ref": "text",
+          "quote": "“…its green sign glowing with treacherous kindness.”",
+          "q": "Why is “treacherous kindness” such a powerful phrase?",
+          "qFr": "Pourquoi « treacherous kindness » est-elle une expression si forte ?",
+          "options": [
+            "The exit seems kind, but escaping would betray her dream.",
+            "The fire exit is dangerous because its broken door might trap her.",
+            "A kind member of staff has secretly betrayed Mira's trust.",
+            "The green light is the signal that the show can begin."
+          ],
+          "answer": 0,
+          "explain": "This oxymoron joins opposites. The glowing sign seems kind, offering an easy way out, but it is treacherous: escaping would betray everything she has worked for.",
+          "explainFr": "Cet oxymore associe des contraires. Le panneau lumineux semble bienveillant, offrant une porte de sortie facile, mais il est traître : fuir trahirait tout ce pour quoi elle a travaillé.",
+          "lex": [
+            "en-07:k4",
+            "en-07:k5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q7",
+          "ref": "text",
+          "quote": "“The lights dipped. Her name sounded like a stranger's.”",
+          "q": "What does this suggest about Mira at this moment?",
+          "qFr": "Que suggère cette phrase sur Mira à ce moment-là ?",
+          "options": [
+            "Panic makes her feel detached, as if she were someone else.",
+            "Her name has been mispronounced, so it sounds foreign to her.",
+            "She is too focused on the lyrics to hear it properly.",
+            "She does not recognise the voice of the person calling her name."
+          ],
+          "answer": 0,
+          "explain": "Hearing your own name as a stranger's suggests a moment of unreality: panic puts distance between Mira and herself. It may also hint that she is about to become someone new on stage.",
+          "explainFr": "Entendre son propre nom comme celui d'une inconnue suggère un instant d'irréalité : la panique crée une distance entre Mira et elle-même. Cela peut aussi annoncer qu'elle va devenir quelqu'un d'autre sur scène."
+        },
+        {
+          "type": "match",
+          "id": "en-07-m1",
+          "ref": "text",
+          "q": "Match each detail to what it suggests.",
+          "qFr": "Associe chaque détail à ce qu'il suggère.",
+          "pairs": [
+            [
+              "“sung a thousand times”",
+              "She has rehearsed endlessly"
+            ],
+            [
+              "“Her mouth had gone dry.”",
+              "A physical sign of fear"
+            ],
+            [
+              "“Nobody would blame her.”",
+              "She is tempted to give up"
+            ],
+            [
+              "“The lights dipped.”",
+              "The moment can no longer be put off"
+            ]
+          ],
+          "explain": "Physical details, private thoughts and changes in the setting all tighten the tension as the countdown runs out.",
+          "explainFr": "Les détails physiques, les pensées intimes et les changements du décor resserrent la tension à mesure que le compte à rebours s'épuise."
+        },
+        {
+          "type": "mcq",
+          "id": "en-07-q8",
+          "ref": "text",
+          "quote": "“Mira stepped out.”",
+          "q": "Why is this an effective ending?",
+          "qFr": "Pourquoi cette fin est-elle efficace ?",
+          "options": [
+            "The short sentence shows her courage, but leaves the outcome open.",
+            "It reveals that she finally slipped out through the fire exit.",
+            "It proves that her performance turned out to be a great success.",
+            "It suggests she will forget the lyrics again on stage."
+          ],
+          "answer": 0,
+          "explain": "After the fragments of panic comes one complete, decisive sentence: she chooses to go on. “Stepped out” means onto the stage, not out of the building. We never learn how she sings, so the tension lingers.",
+          "explainFr": "Après les fragments de panique vient une phrase complète et décidée : elle choisit d'entrer en scène. « Stepped out » veut dire sur la scène, pas hors du bâtiment. On ne saura jamais comment elle chante : la tension demeure."
+        },
+        {
+          "type": "card",
+          "id": "en-07-c3",
+          "title": "Writing about sentence forms",
+          "titleFr": "Écrire sur les formes de phrases",
+          "en": "Never just label a sentence (“The writer uses a short sentence”). Explain what its form does **here**: “The fragment ‘Nothing.’ mirrors Mira's empty mind: like her memory, the sentence is incomplete.” Link the form to the meaning, and the meaning to the reader's feelings.",
+          "fr": "Ne te contente jamais de nommer (« The writer uses a short sentence »). Explique ce que la forme fait **ici** : « Le fragment ‘Nothing.’ reflète l'esprit vide de Mira : comme sa mémoire, la phrase est incomplète. » Relie la forme au sens, et le sens à ce que ressent le lecteur.",
+          "keywords": [
+            [
+              "to label",
+              "étiqueter, nommer"
+            ],
+            [
+              "to mirror",
+              "refléter"
+            ]
+          ]
+        },
+        {
+          "type": "write",
+          "id": "en-07-w1",
+          "ref": "text",
+          "q": "How does the writer build tension in this extract? Write about the sentence forms and ONE image. (5–6 sentences)",
+          "qFr": "Comment l'auteur crée-t-il la tension dans cet extrait ? Parle des formes de phrases et d'UNE image. (5 ou 6 phrases)",
+          "hint": "Countdown, fragments → their effect HERE → one image (“a single dark animal”, “treacherous kindness”…) → how the reader feels.",
+          "minWords": 60,
+          "model": "The writer builds tension with a countdown set out in one-word paragraphs, such as “Sixty.” and “Ten.”, which tick like a clock as the deadline closes in. When Mira's memory fails, the sentences break into fragments: “Nothing. A hum. Her own pulse.” These verbless phrases mirror her blank, panicking mind. The audience, “a single dark animal, breathing”, seems faceless and predatory. Finally, the short sentence “Mira stepped out.” shows her courage, but since we never see her sing, the reader is left in suspense.",
+          "modelFr": "L'auteur crée la tension avec un compte à rebours en paragraphes d'un seul mot, comme « Sixty. » et « Ten. », qui font tic-tac comme une horloge à mesure que l'échéance approche. Quand la mémoire de Mira lâche, les phrases se brisent en fragments : « Nothing. A hum. Her own pulse. » Ces phrases sans verbe reflètent son esprit vide et paniqué. Le public, « a single dark animal, breathing », paraît anonyme et menaçant. Enfin, la phrase courte « Mira stepped out. » montre son courage, mais comme on ne la voit jamais chanter, le lecteur reste en suspens.",
+          "checks": [
+            "J'ai parlé du compte à rebours (paragraphes d'une ligne) et de son effet",
+            "J'ai analysé au moins un fragment ou une phrase courte DANS son contexte",
+            "J'ai analysé une image (métaphore, comparaison ou oxymore)",
+            "J'ai expliqué ce que ressent le lecteur (tension, suspense)"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "en-07:k1",
+          "f": "the wings",
+          "b": "les coulisses (sur les côtés de la scène)",
+          "x": "Les côtés de la scène, cachés du public, d'où les artistes entrent. « To wait in the wings » : attendre son tour, prêt à intervenir.",
+          "e": "From the wings, Mira could see a slice of the stage."
+        },
+        {
+          "id": "en-07:k2",
+          "f": "to scatter",
+          "b": "(s')éparpiller, (se) disperser",
+          "x": "Partir dans toutes les directions d'un coup, comme des oiseaux effrayés ou des billes qui tombent.",
+          "e": "The lyrics had scattered like startled birds."
+        },
+        {
+          "id": "en-07:k3",
+          "f": "surely",
+          "b": "quand même (souvent un doute, pas une certitude)",
+          "x": "Sert souvent à se rassurer ou à marquer sa surprise : « Surely you're joking! » (Tu plaisantes, j'espère !). Attention : « sûrement pas » est catégorique ; « surely not » exprime un espoir inquiet.",
+          "e": "Someone laughed: not at her, surely not at her."
+        },
+        {
+          "id": "en-07:k4",
+          "f": "treacherous",
+          "b": "traître, perfide ; dangereux",
+          "x": "Qui trahit, ou qui semble sûr mais cache un danger : « treacherous roads » (routes dangereuses). De « treachery » (trahison).",
+          "e": "The green sign glowed with treacherous kindness."
+        },
+        {
+          "id": "en-07:k5",
+          "f": "oxymoron",
+          "b": "oxymore (deux mots de sens opposé)",
+          "x": "Figure qui associe deux idées contradictoires : « a deafening silence », « treacherous kindness ». Elle révèle une tension ou un sentiment ambigu.",
+          "e": "“Treacherous kindness” is an oxymoron."
+        },
+        {
+          "id": "en-07:k6",
+          "f": "fragment",
+          "b": "fragment, phrase sans verbe principal",
+          "x": "Une « phrase » incomplète, souvent sans verbe : « Nothing. A hum. » Elle peut traduire la panique ou une pensée brisée, ou créer un choc.",
+          "e": "The fragments mirror her panic: “Nothing. A hum.”"
+        },
+        {
+          "id": "en-07:k7",
+          "f": "pace",
+          "b": "rythme (d'un récit)",
+          "x": "La vitesse à laquelle un récit avance. Des phrases courtes l'accélèrent ; les détails et les descriptions le ralentissent.",
+          "e": "The countdown quickens the pace of the extract."
+        }
+      ]
+    }
+  ]
+}

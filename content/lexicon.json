@@ -1,5 +1,5 @@
 {
- "v": "2026-12-09.3",
+ "v": "2026-12-11.1",
  "words": {
   "thicken": {
    "en": "to thicken",
@@ -155,6 +155,171 @@
    "en": "the tide",
    "fr": "la marée",
    "x": "Le mouvement de la mer qui monte et descend. « Low tide » : marée basse."
+  },
+  "lost art": {
+   "en": "a lost art",
+   "fr": "un art perdu, un savoir-faire oublié",
+   "x": "Une habileté que presque plus personne ne pratique. Ici, c'est ironique : s'ennuyer est présenté comme un art précieux."
+  },
+  "habit": {
+   "en": "a habit",
+   "fr": "une habitude",
+   "x": "Un geste ou un comportement qu'on répète souvent. Faux ami : des habits (vêtements) se disent « clothes »."
+  },
+  "nervous": {
+   "en": "nervous",
+   "fr": "anxieux, tendu",
+   "x": "Qui a peur ou se sent tendu. « A nervous habit » : un tic, un geste qu'on fait sans y penser quand on est anxieux."
+  },
+  "urge": {
+   "en": "to urge",
+   "fr": "pousser à, exhorter",
+   "x": "Encourager quelqu'un avec insistance à faire quelque chose : « He urged us to rest » (il nous a vivement conseillé de nous reposer)."
+  },
+  "notice": {
+   "en": "to notice",
+   "fr": "remarquer",
+   "x": "Remarquer, s'apercevoir de quelque chose. Faux ami : une notice (mode d'emploi) se dit « instructions »."
+  },
+  "shift": {
+   "en": "to shift",
+   "fr": "changer, bouger, basculer",
+   "x": "Changer de position ou de direction. « Something shifted » : quelque chose a changé, discrètement mais vraiment."
+  },
+  "burst": {
+   "en": "to burst",
+   "fr": "éclater, céder",
+   "x": "Se rompre brusquement sous la pression : un ballon, une bulle, un barrage. « To burst into tears » : fondre en larmes."
+  },
+  "reclaim": {
+   "en": "to reclaim",
+   "fr": "récupérer, reprendre",
+   "x": "Reprendre possession de ce qu'on avait laissé ou perdu : « to reclaim your luggage » (récupérer ses bagages). Faux ami : « réclamer » (exiger) se dit « to demand »."
+  },
+  "stranger": {
+   "en": "a stranger",
+   "fr": "un inconnu, une inconnue",
+   "x": "Une personne qu'on ne connaît pas. Faux ami : un étranger (d'un autre pays) se dit « a foreigner »."
+  },
+  "broad": {
+   "en": "broad",
+   "fr": "large",
+   "x": "Large, étendu : « broad shoulders » (des épaules larges)."
+  },
+  "pinch": {
+   "en": "to pinch",
+   "fr": "pincer",
+   "x": "Serrer entre deux doigts ou entre deux surfaces. Ici, une pince ferme le nez du plongeur pour que l'eau n'entre pas."
+  },
+  "turtle": {
+   "en": "a turtle",
+   "fr": "une tortue (de mer)",
+   "x": "Une tortue, surtout de mer. « Turtle shell » : carapace de tortue, utilisée autrefois pour fabriquer de petits objets."
+  },
+  "dawn": {
+   "en": "dawn",
+   "fr": "l'aube",
+   "x": "Le lever du jour. « From dawn until dusk » : de l'aube au crépuscule."
+  },
+  "debt": {
+   "en": "a debt",
+   "fr": "une dette",
+   "x": "Une somme qu'on doit à quelqu'un. Le « b » ne se prononce pas : on dit « dett »."
+  },
+  "oyster": {
+   "en": "an oyster",
+   "fr": "une huître",
+   "x": "Le coquillage dans lequel peut se former une perle."
+  },
+  "shop-bought": {
+   "en": "shop-bought",
+   "fr": "acheté en magasin",
+   "x": "Acheté dans un magasin, par opposition à fait maison ou trouvé dans la nature."
+  },
+  "string": {
+   "en": "a string (of pearls)",
+   "fr": "un rang (de perles), une ficelle",
+   "x": "Une ficelle ; « a string of pearls » : un rang de perles, un collier."
+  },
+  "complain": {
+   "en": "to complain",
+   "fr": "se plaindre",
+   "x": "Exprimer son mécontentement ou sa souffrance. « To complain about something » : se plaindre de quelque chose."
+  },
+  "dive": {
+   "en": "to dive",
+   "fr": "plonger",
+   "x": "Plonger ; aussi, descendre sous l'eau pour y chercher quelque chose : « to dive for pearls » (pêcher les perles en plongée). Passé : « dived » (britannique) ou « dove » (américain)."
+  },
+  "lyrics": {
+   "en": "lyrics",
+   "fr": "les paroles (d'une chanson)",
+   "x": "Les paroles d'une chanson, presque toujours au pluriel (« a lyric » : un vers). À ne pas confondre avec « lyrique » (lyrical)."
+  },
+  "blame": {
+   "en": "to blame",
+   "fr": "reprocher, rendre responsable",
+   "x": "Rendre quelqu'un responsable d'une faute : « Nobody would blame her » (personne ne lui en voudrait)."
+  },
+  "fire exit": {
+   "en": "a fire exit",
+   "fr": "une sortie de secours",
+   "x": "La porte de secours d'un bâtiment, signalée par un panneau vert lumineux."
+  },
+  "glow": {
+   "en": "to glow",
+   "fr": "luire, briller doucement",
+   "x": "Émettre une lumière douce et continue, comme des braises ou un panneau lumineux."
+  },
+  "approve": {
+   "en": "to approve",
+   "fr": "approuver, valider",
+   "x": "Donner son accord officiel. Ici, chaque pas semble avoir été « validé », comme par un comité."
+  },
+  "earn": {
+   "en": "to earn",
+   "fr": "gagner, mériter",
+   "x": "Gagner (de l'argent) ou mériter (une récompense, une punition). Ici, une réponse « obtient » un signe de tête… ou un silence."
+  },
+  "fully formed": {
+   "en": "fully formed",
+   "fr": "complètement formé, achevé",
+   "x": "Déjà entièrement développé, sans étape de croissance. Ici, comme s'il n'avait jamais été enfant."
+  },
+  "wet": {
+   "en": "wet",
+   "fr": "mouillé ; pluvieux",
+   "x": "Mouillé. Pour le temps : pluvieux. « A wet afternoon » : un après-midi de pluie."
+  },
+  "essay": {
+   "en": "an essay",
+   "fr": "une rédaction, une dissertation",
+   "x": "Un devoir écrit et argumenté. Faux ami : un essai (une tentative) se dit « an attempt » ou « a try »."
+  },
+  "boyish": {
+   "en": "boyish",
+   "fr": "juvénile, de jeune garçon",
+   "x": "Qui rappelle un jeune garçon : spontané, enthousiaste, plein de jeunesse."
+  },
+  "disappointed": {
+   "en": "disappointed",
+   "fr": "déçu",
+   "x": "Déçu. C'est le mot courant en anglais ; « désappointé » existe en français mais il est rare."
+  },
+  "breathe": {
+   "en": "to breathe",
+   "fr": "respirer",
+   "x": "Faire entrer et sortir l'air des poumons. « A single dark animal, breathing » : un animal qui respire. Le nom : « breath » (le souffle)."
+  },
+  "shell": {
+   "en": "a shell",
+   "fr": "une coquille, une carapace",
+   "x": "L'enveloppe dure d'un œuf, d'un coquillage ou d'une tortue : « turtle shell » (carapace de tortue). En chimie, « shell » désigne aussi une couche d'électrons."
+  },
+  "right": {
+   "en": "right (right there)",
+   "fr": "juste, tout (pour insister)",
+   "x": "Ici, « right » renforce le mot qui suit : « right there » (juste là, tout près), « right now » (tout de suite). Ailleurs, il peut vouloir dire droit (« a right »), correct ou à droite."
   }
  }
 }
